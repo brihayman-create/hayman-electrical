@@ -1,0 +1,492 @@
+{
+  "trade": "309A",
+  "name": "Construction and Maintenance Electrician",
+  "source": "Skilled Trades Ontario, Electrical Trades Curriculum, December 22 2023",
+  "scope": "Four levels; Level 1 outcome topic paraphrases; Levels 2-4 subject-level only",
+  "levels": [
+    {
+      "level": 1,
+      "hours": 270,
+      "subjects": [
+        {
+          "level": 1,
+          "code": "3365",
+          "title": "Communication and Documentation",
+          "hours": 27,
+          "outcomes": [
+            {
+              "id": "3365.01",
+              "topic": "Workplace communication",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3365.02",
+              "topic": "Electronic communication tools",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3365.03",
+              "topic": "Office and computer applications",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3365.04",
+              "topic": "Workplace documentation and forms",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3365.05",
+              "topic": "Professional responsibilities and attitudes",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3365.06",
+              "topic": "Mentoring and learning strategies",
+              "status": "not_yet_available",
+              "lesson_url": null
+            }
+          ],
+          "detail_status": "outcome_map"
+        },
+        {
+          "level": 1,
+          "code": "3366",
+          "title": "Introduction to the Canadian Electrical Code",
+          "hours": 36,
+          "outcomes": [
+            {
+              "id": "3366.01",
+              "topic": "CEC terminology",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3366.02",
+              "topic": "CEC purpose, structure and navigation",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3366.03",
+              "topic": "Rule interpretation",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3366.04",
+              "topic": "Navigate and apply code rules",
+              "status": "not_yet_available",
+              "lesson_url": null
+            }
+          ],
+          "detail_status": "outcome_map"
+        },
+        {
+          "level": 1,
+          "code": "3367",
+          "title": "Trade Practices",
+          "hours": 36,
+          "outcomes": [
+            {
+              "id": "3367.01",
+              "topic": "Occupational Health and Safety Act",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3367.02",
+              "topic": "Safe work practices and hazards",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3367.03",
+              "topic": "Lockout and hazardous-energy control",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3367.04",
+              "topic": "PPE and safety equipment",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3367.05",
+              "topic": "Regulatory PPE requirements",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3367.06",
+              "topic": "Working conditions and environments",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3367.07",
+              "topic": "Tools and measuring equipment",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3367.08",
+              "topic": "Access equipment",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3367.09",
+              "topic": "Hoisting, rigging and lifting",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3367.10",
+              "topic": "Knot tying",
+              "status": "not_yet_available",
+              "lesson_url": null
+            }
+          ],
+          "detail_status": "outcome_map"
+        },
+        {
+          "level": 1,
+          "code": "3368",
+          "title": "Installation and Maintenance Methods",
+          "hours": 54,
+          "outcomes": [
+            {
+              "id": "3368.01",
+              "topic": "Electrical circuits and schematics",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3368.02",
+              "topic": "Grounding and bonding",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3368.03",
+              "topic": "Terminating conductors on devices",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3368.04",
+              "topic": "Raceways, cables and enclosures",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3368.05",
+              "topic": "Single-phase service and distribution",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3368.06",
+              "topic": "Branch circuits and wiring devices",
+              "status": "not_yet_available",
+              "lesson_url": null
+            }
+          ],
+          "detail_status": "outcome_map"
+        },
+        {
+          "level": 1,
+          "code": "3369",
+          "title": "Electrical Fundamentals",
+          "hours": 81,
+          "outcomes": [
+            {
+              "id": "3369.01",
+              "topic": "Electrical mathematics",
+              "status": "beta_available",
+              "lesson_url": "/math/"
+            },
+            {
+              "id": "3369.02",
+              "topic": "Atomic theory and conductivity",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3369.03",
+              "topic": "Sources of electricity",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3369.04",
+              "topic": "Resistors and colour coding",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3369.05",
+              "topic": "Basic electrical circuits",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3369.06",
+              "topic": "DC circuit laws",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3369.07",
+              "topic": "Measure circuit parameters",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3369.08",
+              "topic": "Build and measure DC circuits",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3369.09",
+              "topic": "Work, power and energy",
+              "status": "not_yet_available",
+              "lesson_url": null
+            }
+          ],
+          "detail_status": "outcome_map"
+        },
+        {
+          "level": 1,
+          "code": "3370",
+          "title": "Drawings, Specifications and Standards Fundamentals",
+          "hours": 36,
+          "outcomes": [
+            {
+              "id": "3370.01",
+              "topic": "Interpret drawings, schematics and specifications",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3370.02",
+              "topic": "Metric and imperial units",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3370.03",
+              "topic": "Drawing types and views",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3370.04",
+              "topic": "Schedules, symbols and notes",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3370.05",
+              "topic": "Site documentation and panel schedules",
+              "status": "not_yet_available",
+              "lesson_url": null
+            },
+            {
+              "id": "3370.06",
+              "topic": "Single-phase distribution equipment",
+              "status": "not_yet_available",
+              "lesson_url": null
+            }
+          ],
+          "detail_status": "outcome_map"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "hours": 270,
+      "subjects": [
+        {
+          "level": 2,
+          "code": "3371",
+          "title": "Electrical Systems",
+          "hours": 72,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 2,
+          "code": "3372",
+          "title": "Electronic Fundamentals",
+          "hours": 36,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 2,
+          "code": "3373",
+          "title": "Drawings, Specifications and Standards Intermediate",
+          "hours": 36,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 2,
+          "code": "3374",
+          "title": "Motor Controls and Devices",
+          "hours": 45,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 2,
+          "code": "3375",
+          "title": "Communication and Monitoring Systems",
+          "hours": 45,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 2,
+          "code": "3376",
+          "title": "Canadian Electrical Code II",
+          "hours": 36,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "hours": 270,
+      "subjects": [
+        {
+          "level": 3,
+          "code": "3377",
+          "title": "Renewable Energy Generating and Storage Systems",
+          "hours": 27,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 3,
+          "code": "3378",
+          "title": "Electrical Theory and Applications",
+          "hours": 72,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 3,
+          "code": "3379",
+          "title": "PLC Fundamentals",
+          "hours": 27,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 3,
+          "code": "3380",
+          "title": "Power Electronics",
+          "hours": 36,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 3,
+          "code": "3381",
+          "title": "Drawings, Specifications and Standards Advanced",
+          "hours": 36,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 3,
+          "code": "3382",
+          "title": "Introduction to Instrumentation",
+          "hours": 36,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 3,
+          "code": "3383",
+          "title": "Canadian Electrical Code III",
+          "hours": 36,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "hours": 240,
+      "subjects": [
+        {
+          "level": 4,
+          "code": "3384",
+          "title": "Building Automation Systems",
+          "hours": 32,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 4,
+          "code": "3385",
+          "title": "Professionalism and Ethics",
+          "hours": 16,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 4,
+          "code": "3386",
+          "title": "Power Conditioning",
+          "hours": 24,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 4,
+          "code": "3387",
+          "title": "Advanced Motors and Generators",
+          "hours": 40,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 4,
+          "code": "3390",
+          "title": "High Voltage Service and Operation",
+          "hours": 40,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 4,
+          "code": "3392",
+          "title": "Specialty Installations",
+          "hours": 40,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        },
+        {
+          "level": 4,
+          "code": "3393",
+          "title": "Canadian Electrical Code IV",
+          "hours": 48,
+          "outcomes": [],
+          "detail_status": "subject_map_only"
+        }
+      ]
+    }
+  ]
+}
