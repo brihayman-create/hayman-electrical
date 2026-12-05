@@ -1,0 +1,1348 @@
+{
+  "models": [
+    {
+      "id": "TW-12",
+      "category": "two-wire closed loop",
+      "description": "Two-wire DC source, one resistive load and two equal return-path conductor resistances",
+      "parameters": {
+        "V": 12,
+        "Rload": 6,
+        "Rline": "1/2"
+      },
+      "expected": {
+        "I": "12/7",
+        "Vload": "72/7",
+        "Vline": "12/7",
+        "Pload": "864/49",
+        "Pline": "144/49",
+        "Psource": "144/7"
+      },
+      "formula": "I=V/(Rload+2Rline); P=I²R",
+      "assumptions": "Ideal DC steady state, no inductance, conductor resistances constant",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "IDEAL RESISTIVE EXAMPLE. Do not extrapolate to real distribution protection or fault behaviour.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "TW-24",
+      "category": "two-wire closed loop",
+      "description": "Two-wire DC source, one resistive load and two equal return-path conductor resistances",
+      "parameters": {
+        "V": 24,
+        "Rload": 12,
+        "Rline": "1/2"
+      },
+      "expected": {
+        "I": "24/13",
+        "Vload": "288/13",
+        "Vline": "24/13",
+        "Pload": "6912/169",
+        "Pline": "576/169",
+        "Psource": "576/13"
+      },
+      "formula": "I=V/(Rload+2Rline); P=I²R",
+      "assumptions": "Ideal DC steady state, no inductance, conductor resistances constant",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "IDEAL RESISTIVE EXAMPLE. Do not extrapolate to real distribution protection or fault behaviour.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "TW-48",
+      "category": "two-wire closed loop",
+      "description": "Two-wire DC source, one resistive load and two equal return-path conductor resistances",
+      "parameters": {
+        "V": 48,
+        "Rload": 12,
+        "Rline": "1/4"
+      },
+      "expected": {
+        "I": "96/25",
+        "Vload": "1152/25",
+        "Vline": "48/25",
+        "Pload": "110592/625",
+        "Pline": "4608/625",
+        "Psource": "4608/25"
+      },
+      "formula": "I=V/(Rload+2Rline); P=I²R",
+      "assumptions": "Ideal DC steady state, no inductance, conductor resistances constant",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "IDEAL RESISTIVE EXAMPLE. Do not extrapolate to real distribution protection or fault behaviour.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "TW-120",
+      "category": "two-wire closed loop",
+      "description": "Two-wire DC source, one resistive load and two equal return-path conductor resistances",
+      "parameters": {
+        "V": 120,
+        "Rload": 60,
+        "Rline": "1/2"
+      },
+      "expected": {
+        "I": "120/61",
+        "Vload": "7200/61",
+        "Vline": "120/61",
+        "Pload": "864000/3721",
+        "Pline": "14400/3721",
+        "Psource": "14400/61"
+      },
+      "formula": "I=V/(Rload+2Rline); P=I²R",
+      "assumptions": "Ideal DC steady state, no inductance, conductor resistances constant",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "IDEAL RESISTIVE EXAMPLE. Do not extrapolate to real distribution protection or fault behaviour.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "TWLEG-10-10",
+      "category": "three-wire balanced/unbalanced",
+      "description": "Ideal 120/240 V split-phase centre-tapped two 120 V resistive legs",
+      "parameters": {
+        "Vleg": 120,
+        "R1": 10,
+        "R2": 10
+      },
+      "expected": {
+        "I1": "12",
+        "I2": "12",
+        "Ineutral": "0",
+        "P1": "1440",
+        "P2": "1440",
+        "Ptotal": "2880"
+      },
+      "formula": "Ineutral=|I1−I2|; Ptotal=P1+P2",
+      "assumptions": "Opposite-phase 120 V legs; purely resistive loads; zero line and neutral impedance",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "IDEAL RESISTIVE EXAMPLE. Do not extrapolate to real distribution protection or fault behaviour.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "TWLEG-10-20",
+      "category": "three-wire balanced/unbalanced",
+      "description": "Ideal 120/240 V split-phase centre-tapped two 120 V resistive legs",
+      "parameters": {
+        "Vleg": 120,
+        "R1": 10,
+        "R2": 20
+      },
+      "expected": {
+        "I1": "12",
+        "I2": "6",
+        "Ineutral": "6",
+        "P1": "1440",
+        "P2": "720",
+        "Ptotal": "2160"
+      },
+      "formula": "Ineutral=|I1−I2|; Ptotal=P1+P2",
+      "assumptions": "Opposite-phase 120 V legs; purely resistive loads; zero line and neutral impedance",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "IDEAL RESISTIVE EXAMPLE. Do not extrapolate to real distribution protection or fault behaviour.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "TWLEG-12-24",
+      "category": "three-wire balanced/unbalanced",
+      "description": "Ideal 120/240 V split-phase centre-tapped two 120 V resistive legs",
+      "parameters": {
+        "Vleg": 120,
+        "R1": 12,
+        "R2": 24
+      },
+      "expected": {
+        "I1": "10",
+        "I2": "5",
+        "Ineutral": "5",
+        "P1": "1200",
+        "P2": "600",
+        "Ptotal": "1800"
+      },
+      "formula": "Ineutral=|I1−I2|; Ptotal=P1+P2",
+      "assumptions": "Opposite-phase 120 V legs; purely resistive loads; zero line and neutral impedance",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "IDEAL RESISTIVE EXAMPLE. Do not extrapolate to real distribution protection or fault behaviour.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "TWLEG-20-10",
+      "category": "three-wire balanced/unbalanced",
+      "description": "Ideal 120/240 V split-phase centre-tapped two 120 V resistive legs",
+      "parameters": {
+        "Vleg": 120,
+        "R1": 20,
+        "R2": 10
+      },
+      "expected": {
+        "I1": "6",
+        "I2": "12",
+        "Ineutral": "6",
+        "P1": "720",
+        "P2": "1440",
+        "Ptotal": "2160"
+      },
+      "formula": "Ineutral=|I1−I2|; Ptotal=P1+P2",
+      "assumptions": "Opposite-phase 120 V legs; purely resistive loads; zero line and neutral impedance",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "IDEAL RESISTIVE EXAMPLE. Do not extrapolate to real distribution protection or fault behaviour.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "OPENNEUTRAL-8",
+      "category": "three-wire open neutral",
+      "description": "Two equal series resistive loads across 240 V with neutral disconnected",
+      "parameters": {
+        "Vline": 240,
+        "R1": 8,
+        "R2": 8
+      },
+      "expected": {
+        "I": "15",
+        "V1": "120",
+        "V2": "120",
+        "Ptotal": "3600"
+      },
+      "formula": "I=240/(R1+R2)",
+      "assumptions": "Ideal series circuit; both loads remain connected; neutral is open, no alternate paths",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "OPEN NEUTRAL IS HAZARDOUS. Virtual voltage-division model only; never reproduce physically.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "OPENNEUTRAL-12",
+      "category": "three-wire open neutral",
+      "description": "Two equal series resistive loads across 240 V with neutral disconnected",
+      "parameters": {
+        "Vline": 240,
+        "R1": 12,
+        "R2": 12
+      },
+      "expected": {
+        "I": "10",
+        "V1": "120",
+        "V2": "120",
+        "Ptotal": "2400"
+      },
+      "formula": "I=240/(R1+R2)",
+      "assumptions": "Ideal series circuit; both loads remain connected; neutral is open, no alternate paths",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "OPEN NEUTRAL IS HAZARDOUS. Virtual voltage-division model only; never reproduce physically.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "OPENNEUTRAL-10-20",
+      "category": "three-wire open neutral",
+      "description": "Two unequal resistive loads in series across 240 V with neutral disconnected",
+      "parameters": {
+        "Vline": 240,
+        "R1": 10,
+        "R2": 20
+      },
+      "expected": {
+        "I": "8",
+        "V1": "80",
+        "V2": "160",
+        "P1": "640",
+        "P2": "1280"
+      },
+      "formula": "I=240/(R1+R2); V1=IR1; V2=IR2",
+      "assumptions": "Ideal split-phase system with open neutral; hazardous condition in real installations; virtual analysis only",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "OPEN NEUTRAL IS HAZARDOUS. Virtual voltage-division model only; never reproduce physically.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "OPENNEUTRAL-20-40",
+      "category": "three-wire open neutral",
+      "description": "Two unequal resistive loads in series across 240 V with neutral disconnected",
+      "parameters": {
+        "Vline": 240,
+        "R1": 20,
+        "R2": 40
+      },
+      "expected": {
+        "I": "4",
+        "V1": "80",
+        "V2": "160",
+        "P1": "320",
+        "P2": "640"
+      },
+      "formula": "I=240/(R1+R2); V1=IR1; V2=IR2",
+      "assumptions": "Ideal split-phase system with open neutral; hazardous condition in real installations; virtual analysis only",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "OPEN NEUTRAL IS HAZARDOUS. Virtual voltage-division model only; never reproduce physically.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "OPENNEUTRAL-15-30",
+      "category": "three-wire open neutral",
+      "description": "Two unequal resistive loads in series across 240 V with neutral disconnected",
+      "parameters": {
+        "Vline": 240,
+        "R1": 15,
+        "R2": 30
+      },
+      "expected": {
+        "I": "16/3",
+        "V1": "80",
+        "V2": "160",
+        "P1": "1280/3",
+        "P2": "2560/3"
+      },
+      "formula": "I=240/(R1+R2); V1=IR1; V2=IR2",
+      "assumptions": "Ideal split-phase system with open neutral; hazardous condition in real installations; virtual analysis only",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "OPEN NEUTRAL IS HAZARDOUS. Virtual voltage-division model only; never reproduce physically.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "FAULT-12",
+      "category": "limited fault model",
+      "description": "Isolated DC source and hypothetical finite-resistance unintended path",
+      "parameters": {
+        "V": 12,
+        "Rsource": "1/2",
+        "Rfault": "1/2"
+      },
+      "expected": {
+        "Ifault": "12",
+        "VsourceDrop": "6",
+        "VfaultPath": "6",
+        "PfaultPath": "72",
+        "Psource": "144"
+      },
+      "formula": "Ifault=V/(Rsource+Rfault)",
+      "assumptions": "Fictional isolated circuit; no protective device dynamics; not installation fault-current prediction",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "FAULT EQUIVALENT ONLY. This calculation is not a prospective fault-current, breaker-sizing, arc-flash or safe-work calculation.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "FAULT-24",
+      "category": "limited fault model",
+      "description": "Isolated DC source and hypothetical finite-resistance unintended path",
+      "parameters": {
+        "V": 24,
+        "Rsource": "1/2",
+        "Rfault": "3/2"
+      },
+      "expected": {
+        "Ifault": "12",
+        "VsourceDrop": "6",
+        "VfaultPath": "18",
+        "PfaultPath": "216",
+        "Psource": "288"
+      },
+      "formula": "Ifault=V/(Rsource+Rfault)",
+      "assumptions": "Fictional isolated circuit; no protective device dynamics; not installation fault-current prediction",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "FAULT EQUIVALENT ONLY. This calculation is not a prospective fault-current, breaker-sizing, arc-flash or safe-work calculation.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "FAULT-48",
+      "category": "limited fault model",
+      "description": "Isolated DC source and hypothetical finite-resistance unintended path",
+      "parameters": {
+        "V": 48,
+        "Rsource": "1",
+        "Rfault": "3"
+      },
+      "expected": {
+        "Ifault": "12",
+        "VsourceDrop": "12",
+        "VfaultPath": "36",
+        "PfaultPath": "432",
+        "Psource": "576"
+      },
+      "formula": "Ifault=V/(Rsource+Rfault)",
+      "assumptions": "Fictional isolated circuit; no protective device dynamics; not installation fault-current prediction",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "FAULT EQUIVALENT ONLY. This calculation is not a prospective fault-current, breaker-sizing, arc-flash or safe-work calculation.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "FAULT-120",
+      "category": "limited fault model",
+      "description": "Isolated DC source and hypothetical finite-resistance unintended path",
+      "parameters": {
+        "V": 120,
+        "Rsource": "2",
+        "Rfault": "4"
+      },
+      "expected": {
+        "Ifault": "20",
+        "VsourceDrop": "40",
+        "VfaultPath": "80",
+        "PfaultPath": "1600",
+        "Psource": "2400"
+      },
+      "formula": "Ifault=V/(Rsource+Rfault)",
+      "assumptions": "Fictional isolated circuit; no protective device dynamics; not installation fault-current prediction",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "FAULT EQUIVALENT ONLY. This calculation is not a prospective fault-current, breaker-sizing, arc-flash or safe-work calculation.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "NEUTRAL-10-10-1/2",
+      "category": "three-wire finite-neutral impedance",
+      "description": "Ideal centre-tapped 120/240 V source with resistive loads and finite neutral return impedance.",
+      "parameters": {
+        "R1": "10",
+        "R2": "10",
+        "Rneutral": "1/2"
+      },
+      "expected": {
+        "Vneutral": "0",
+        "Vleg1": "120",
+        "Vleg2": "120",
+        "Ileg1": "12",
+        "Ileg2": "12",
+        "Ineutral": "0",
+        "Pload1": "1440",
+        "Pload2": "1440",
+        "Pneutral": "0",
+        "Psource": "2880"
+      },
+      "formula": "Nodal analysis and Ohm law; verify Kirchhoff current and power balance.",
+      "assumptions": "L1=+120 V, L2=-120 V, CT=0 V fixed ideal source; resistive loads, neutral only has finite impedance; no protective devices.",
+      "netlist": [
+        {
+          "from": "L1",
+          "to": "N",
+          "type": "resistor",
+          "ohms": "10"
+        },
+        {
+          "from": "N",
+          "to": "L2",
+          "type": "resistor",
+          "ohms": "10"
+        },
+        {
+          "from": "N",
+          "to": "CT",
+          "type": "resistor",
+          "ohms": "1/2"
+        }
+      ],
+      "diagram_type": "topology netlist, not physical wiring instructions",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "IDEAL RESISTIVE EXAMPLE. Do not extrapolate to real distribution protection or fault behaviour.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "NEUTRAL-10-20-1/2",
+      "category": "three-wire finite-neutral impedance",
+      "description": "Ideal centre-tapped 120/240 V source with resistive loads and finite neutral return impedance.",
+      "parameters": {
+        "R1": "10",
+        "R2": "20",
+        "Rneutral": "1/2"
+      },
+      "expected": {
+        "Vneutral": "120/43",
+        "Vleg1": "5040/43",
+        "Vleg2": "5280/43",
+        "Ileg1": "504/43",
+        "Ileg2": "264/43",
+        "Ineutral": "240/43",
+        "Pload1": "2540160/1849",
+        "Pload2": "1393920/1849",
+        "Pneutral": "28800/1849",
+        "Psource": "92160/43"
+      },
+      "formula": "Nodal analysis and Ohm law; verify Kirchhoff current and power balance.",
+      "assumptions": "L1=+120 V, L2=-120 V, CT=0 V fixed ideal source; resistive loads, neutral only has finite impedance; no protective devices.",
+      "netlist": [
+        {
+          "from": "L1",
+          "to": "N",
+          "type": "resistor",
+          "ohms": "10"
+        },
+        {
+          "from": "N",
+          "to": "L2",
+          "type": "resistor",
+          "ohms": "20"
+        },
+        {
+          "from": "N",
+          "to": "CT",
+          "type": "resistor",
+          "ohms": "1/2"
+        }
+      ],
+      "diagram_type": "topology netlist, not physical wiring instructions",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "IDEAL RESISTIVE EXAMPLE. Do not extrapolate to real distribution protection or fault behaviour.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "NEUTRAL-12-24-1",
+      "category": "three-wire finite-neutral impedance",
+      "description": "Ideal centre-tapped 120/240 V source with resistive loads and finite neutral return impedance.",
+      "parameters": {
+        "R1": "12",
+        "R2": "24",
+        "Rneutral": "1"
+      },
+      "expected": {
+        "Vneutral": "40/9",
+        "Vleg1": "1040/9",
+        "Vleg2": "1120/9",
+        "Ileg1": "260/27",
+        "Ileg2": "140/27",
+        "Ineutral": "40/9",
+        "Pload1": "270400/243",
+        "Pload2": "156800/243",
+        "Pneutral": "1600/81",
+        "Psource": "16000/9"
+      },
+      "formula": "Nodal analysis and Ohm law; verify Kirchhoff current and power balance.",
+      "assumptions": "L1=+120 V, L2=-120 V, CT=0 V fixed ideal source; resistive loads, neutral only has finite impedance; no protective devices.",
+      "netlist": [
+        {
+          "from": "L1",
+          "to": "N",
+          "type": "resistor",
+          "ohms": "12"
+        },
+        {
+          "from": "N",
+          "to": "L2",
+          "type": "resistor",
+          "ohms": "24"
+        },
+        {
+          "from": "N",
+          "to": "CT",
+          "type": "resistor",
+          "ohms": "1"
+        }
+      ],
+      "diagram_type": "topology netlist, not physical wiring instructions",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "IDEAL RESISTIVE EXAMPLE. Do not extrapolate to real distribution protection or fault behaviour.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "NEUTRAL-20-10-2",
+      "category": "three-wire finite-neutral impedance",
+      "description": "Ideal centre-tapped 120/240 V source with resistive loads and finite neutral return impedance.",
+      "parameters": {
+        "R1": "20",
+        "R2": "10",
+        "Rneutral": "2"
+      },
+      "expected": {
+        "Vneutral": "-120/13",
+        "Vleg1": "1680/13",
+        "Vleg2": "1440/13",
+        "Ileg1": "84/13",
+        "Ileg2": "144/13",
+        "Ineutral": "-60/13",
+        "Pload1": "141120/169",
+        "Pload2": "207360/169",
+        "Pneutral": "7200/169",
+        "Psource": "27360/13"
+      },
+      "formula": "Nodal analysis and Ohm law; verify Kirchhoff current and power balance.",
+      "assumptions": "L1=+120 V, L2=-120 V, CT=0 V fixed ideal source; resistive loads, neutral only has finite impedance; no protective devices.",
+      "netlist": [
+        {
+          "from": "L1",
+          "to": "N",
+          "type": "resistor",
+          "ohms": "20"
+        },
+        {
+          "from": "N",
+          "to": "L2",
+          "type": "resistor",
+          "ohms": "10"
+        },
+        {
+          "from": "N",
+          "to": "CT",
+          "type": "resistor",
+          "ohms": "2"
+        }
+      ],
+      "diagram_type": "topology netlist, not physical wiring instructions",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "IDEAL RESISTIVE EXAMPLE. Do not extrapolate to real distribution protection or fault behaviour.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "SHUNT-24",
+      "category": "two-wire faulted shunt equivalent",
+      "description": "Fictional isolated two-wire DC source with finite series impedance and parallel unintended path.",
+      "parameters": {
+        "V": "24",
+        "RsourceAndLine": "1",
+        "Rload": "12",
+        "Runintended": "6"
+      },
+      "expected": {
+        "Vload": "96/5",
+        "Isource": "24/5",
+        "Iload": "8/5",
+        "Iunintended": "16/5",
+        "Psource": "576/5",
+        "PsourceLoss": "576/25",
+        "Pload": "768/25",
+        "Punintended": "1536/25"
+      },
+      "formula": "Nodal analysis and Ohm law; verify Kirchhoff current and power balance.",
+      "assumptions": "Fictional low-energy DC model only; source voltage fixed, no protection, no arc, no ground network; not installation fault prediction.",
+      "netlist": [
+        {
+          "from": "SRC",
+          "to": "A",
+          "type": "resistor",
+          "ohms": "1"
+        },
+        {
+          "from": "A",
+          "to": "RET",
+          "type": "resistor",
+          "ohms": "12"
+        },
+        {
+          "from": "A",
+          "to": "RET",
+          "type": "unintended-resistive-path",
+          "ohms": "6"
+        }
+      ],
+      "diagram_type": "topology netlist, not physical wiring instructions",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "FAULT EQUIVALENT ONLY. This calculation is not a prospective fault-current, breaker-sizing, arc-flash or safe-work calculation.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "SHUNT-48",
+      "category": "two-wire faulted shunt equivalent",
+      "description": "Fictional isolated two-wire DC source with finite series impedance and parallel unintended path.",
+      "parameters": {
+        "V": "48",
+        "RsourceAndLine": "2",
+        "Rload": "24",
+        "Runintended": "8"
+      },
+      "expected": {
+        "Vload": "36",
+        "Isource": "6",
+        "Iload": "3/2",
+        "Iunintended": "9/2",
+        "Psource": "288",
+        "PsourceLoss": "72",
+        "Pload": "54",
+        "Punintended": "162"
+      },
+      "formula": "Nodal analysis and Ohm law; verify Kirchhoff current and power balance.",
+      "assumptions": "Fictional low-energy DC model only; source voltage fixed, no protection, no arc, no ground network; not installation fault prediction.",
+      "netlist": [
+        {
+          "from": "SRC",
+          "to": "A",
+          "type": "resistor",
+          "ohms": "2"
+        },
+        {
+          "from": "A",
+          "to": "RET",
+          "type": "resistor",
+          "ohms": "24"
+        },
+        {
+          "from": "A",
+          "to": "RET",
+          "type": "unintended-resistive-path",
+          "ohms": "8"
+        }
+      ],
+      "diagram_type": "topology netlist, not physical wiring instructions",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "FAULT EQUIVALENT ONLY. This calculation is not a prospective fault-current, breaker-sizing, arc-flash or safe-work calculation.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "SHUNT-12",
+      "category": "two-wire faulted shunt equivalent",
+      "description": "Fictional isolated two-wire DC source with finite series impedance and parallel unintended path.",
+      "parameters": {
+        "V": "12",
+        "RsourceAndLine": "1/2",
+        "Rload": "6",
+        "Runintended": "3"
+      },
+      "expected": {
+        "Vload": "48/5",
+        "Isource": "24/5",
+        "Iload": "8/5",
+        "Iunintended": "16/5",
+        "Psource": "288/5",
+        "PsourceLoss": "288/25",
+        "Pload": "384/25",
+        "Punintended": "768/25"
+      },
+      "formula": "Nodal analysis and Ohm law; verify Kirchhoff current and power balance.",
+      "assumptions": "Fictional low-energy DC model only; source voltage fixed, no protection, no arc, no ground network; not installation fault prediction.",
+      "netlist": [
+        {
+          "from": "SRC",
+          "to": "A",
+          "type": "resistor",
+          "ohms": "1/2"
+        },
+        {
+          "from": "A",
+          "to": "RET",
+          "type": "resistor",
+          "ohms": "6"
+        },
+        {
+          "from": "A",
+          "to": "RET",
+          "type": "unintended-resistive-path",
+          "ohms": "3"
+        }
+      ],
+      "diagram_type": "topology netlist, not physical wiring instructions",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "FAULT EQUIVALENT ONLY. This calculation is not a prospective fault-current, breaker-sizing, arc-flash or safe-work calculation.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "3W-SHUNT-5",
+      "category": "three-wire faulted shunt equivalent",
+      "description": "Fictional split-phase source with an additional resistive L1-to-neutral path.",
+      "parameters": {
+        "R1": "20",
+        "R2": "20",
+        "Rneutral": "1",
+        "Runintended": "5"
+      },
+      "expected": {
+        "Vneutral": "240/13",
+        "Vload1": "1320/13",
+        "Vload2": "1800/13",
+        "Iload1": "66/13",
+        "Iunintended": "264/13",
+        "Iload2": "90/13",
+        "Ineutral": "240/13",
+        "Pload1": "87120/169",
+        "Punintended": "348480/169",
+        "Pload2": "162000/169",
+        "Pneutral": "57600/169",
+        "Psource": "50400/13"
+      },
+      "formula": "Nodal analysis and Ohm law; verify Kirchhoff current and power balance.",
+      "assumptions": "Ideal fixed opposite-phase source, finite neutral impedance, no line impedance, no ground fault, no protective device. Purely mathematical isolated model.",
+      "netlist": [
+        {
+          "from": "L1",
+          "to": "N",
+          "type": "resistor",
+          "ohms": "20"
+        },
+        {
+          "from": "L1",
+          "to": "N",
+          "type": "unintended-resistive-path",
+          "ohms": "5"
+        },
+        {
+          "from": "N",
+          "to": "L2",
+          "type": "resistor",
+          "ohms": "20"
+        },
+        {
+          "from": "N",
+          "to": "CT",
+          "type": "resistor",
+          "ohms": "1"
+        }
+      ],
+      "diagram_type": "topology netlist, not physical wiring instructions",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "FAULT EQUIVALENT ONLY. This calculation is not a prospective fault-current, breaker-sizing, arc-flash or safe-work calculation.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "3W-SHUNT-10",
+      "category": "three-wire faulted shunt equivalent",
+      "description": "Fictional split-phase source with an additional resistive L1-to-neutral path.",
+      "parameters": {
+        "R1": "20",
+        "R2": "20",
+        "Rneutral": "1",
+        "Runintended": "10"
+      },
+      "expected": {
+        "Vneutral": "10",
+        "Vload1": "110",
+        "Vload2": "130",
+        "Iload1": "11/2",
+        "Iunintended": "11",
+        "Iload2": "13/2",
+        "Ineutral": "10",
+        "Pload1": "605",
+        "Punintended": "1210",
+        "Pload2": "845",
+        "Pneutral": "100",
+        "Psource": "2760"
+      },
+      "formula": "Nodal analysis and Ohm law; verify Kirchhoff current and power balance.",
+      "assumptions": "Ideal fixed opposite-phase source, finite neutral impedance, no line impedance, no ground fault, no protective device. Purely mathematical isolated model.",
+      "netlist": [
+        {
+          "from": "L1",
+          "to": "N",
+          "type": "resistor",
+          "ohms": "20"
+        },
+        {
+          "from": "L1",
+          "to": "N",
+          "type": "unintended-resistive-path",
+          "ohms": "10"
+        },
+        {
+          "from": "N",
+          "to": "L2",
+          "type": "resistor",
+          "ohms": "20"
+        },
+        {
+          "from": "N",
+          "to": "CT",
+          "type": "resistor",
+          "ohms": "1"
+        }
+      ],
+      "diagram_type": "topology netlist, not physical wiring instructions",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "FAULT EQUIVALENT ONLY. This calculation is not a prospective fault-current, breaker-sizing, arc-flash or safe-work calculation.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    },
+    {
+      "id": "3W-SHUNT-20",
+      "category": "three-wire faulted shunt equivalent",
+      "description": "Fictional split-phase source with an additional resistive L1-to-neutral path.",
+      "parameters": {
+        "R1": "20",
+        "R2": "20",
+        "Rneutral": "1",
+        "Runintended": "20"
+      },
+      "expected": {
+        "Vneutral": "120/23",
+        "Vload1": "2640/23",
+        "Vload2": "2880/23",
+        "Iload1": "132/23",
+        "Iunintended": "132/23",
+        "Iload2": "144/23",
+        "Ineutral": "120/23",
+        "Pload1": "348480/529",
+        "Punintended": "348480/529",
+        "Pload2": "414720/529",
+        "Pneutral": "14400/529",
+        "Psource": "48960/23"
+      },
+      "formula": "Nodal analysis and Ohm law; verify Kirchhoff current and power balance.",
+      "assumptions": "Ideal fixed opposite-phase source, finite neutral impedance, no line impedance, no ground fault, no protective device. Purely mathematical isolated model.",
+      "netlist": [
+        {
+          "from": "L1",
+          "to": "N",
+          "type": "resistor",
+          "ohms": "20"
+        },
+        {
+          "from": "L1",
+          "to": "N",
+          "type": "unintended-resistive-path",
+          "ohms": "20"
+        },
+        {
+          "from": "N",
+          "to": "L2",
+          "type": "resistor",
+          "ohms": "20"
+        },
+        {
+          "from": "N",
+          "to": "CT",
+          "type": "resistor",
+          "ohms": "1"
+        }
+      ],
+      "diagram_type": "topology netlist, not physical wiring instructions",
+      "model_class": "idealized educational resistive equivalent",
+      "not_valid_for": [
+        "Predicting actual prospective short-circuit current",
+        "Selecting circuit breakers, fuses or interrupting ratings",
+        "Evaluating touch/step voltage or ground-fault safety",
+        "Determining arc-flash energy, PPE or safe approach boundaries",
+        "Inferring fault clearing time or protection coordination",
+        "Physical wiring, live fault testing or troubleshooting"
+      ],
+      "omitted_effects": [
+        "Frequency-dependent source impedance and reactance",
+        "Transformer and generator subtransient behaviour",
+        "Conductor heating and resistance variation",
+        "Nonlinear loads, harmonic neutral currents and transient effects",
+        "Protective-device curves and clearing times",
+        "Grounding/bonding network and earth-return impedance",
+        "Arcing impedance and dynamic fault development"
+      ],
+      "display_warning": "FAULT EQUIVALENT ONLY. This calculation is not a prospective fault-current, breaker-sizing, arc-flash or safe-work calculation.",
+      "validation_status": "exact arithmetic and selected Kirchhoff checks passed; independent electrical engineering validation not obtained"
+    }
+  ],
+  "scope": "Idealized virtual distribution analysis only; not real wiring or fault troubleshooting"
+}

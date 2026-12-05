@@ -1,0 +1,1978 @@
+{
+  "lessons": [
+    {
+      "id": "3369.02-01",
+      "outcome": "3369.02",
+      "subject": "Atomic Theory and Conductivity",
+      "title": "Atoms and charge",
+      "explain": "An atom contains a positively charged nucleus and negatively charged electrons.",
+      "visual": "Atomic structure with labelled nucleus and electrons.",
+      "guided": {
+        "id": "HE-3369-02-01-01",
+        "prompt": "Identify the negatively charged particle.",
+        "options": [
+          "Electron",
+          "Proton"
+        ],
+        "correct_index": 0,
+        "explanation": "Electrons carry negative electric charge.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 1
+      },
+      "independent": {
+        "id": "TRANSFER-3369.02-01",
+        "prompt": "A neutral atom gains two electrons. Its net charge becomes?",
+        "options": [
+          "Negative",
+          "Neutral",
+          "Positive"
+        ],
+        "correct_index": 0,
+        "explanation": "Adding negative electrons to a neutral atom produces a negative net charge.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.02-02",
+      "outcome": "3369.02",
+      "subject": "Atomic Theory and Conductivity",
+      "title": "Conductor and insulator",
+      "explain": "Copper is a good electrical conductor. Typical dry plastic insulation resists charge movement.",
+      "visual": "Compare a copper core and insulating jacket.",
+      "guided": {
+        "id": "HE-3369-02-02-01",
+        "prompt": "Which material is commonly used as a conductor?",
+        "options": [
+          "Copper",
+          "Dry PVC insulation"
+        ],
+        "correct_index": 0,
+        "explanation": "Copper has relatively low electrical resistivity.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 2
+      },
+      "independent": {
+        "id": "TRANSFER-3369.02-02",
+        "prompt": "A wire needs low resistivity. Which choice best suits the conducting core?",
+        "options": [
+          "Copper",
+          "Glass",
+          "Rubber"
+        ],
+        "correct_index": 0,
+        "explanation": "A conductor needs mobile charge carriers and relatively low resistivity; copper is a typical conducting core.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.02-03",
+      "outcome": "3369.02",
+      "subject": "Atomic Theory and Conductivity",
+      "title": "Semiconductors",
+      "explain": "Silicon is a semiconductor. Its conductivity can be controlled by doping and other conditions.",
+      "visual": "Show conductor, semiconductor and insulator cards.",
+      "guided": {
+        "id": "HE-3369-02-03-01",
+        "prompt": "Which is a common semiconductor material?",
+        "options": [
+          "Silicon",
+          "Glass"
+        ],
+        "correct_index": 0,
+        "explanation": "Silicon is widely used in semiconductor devices.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 3
+      },
+      "independent": {
+        "id": "TRANSFER-3369.02-03",
+        "prompt": "A controlled-conductivity device needs a doped material. Choose the best candidate.",
+        "options": [
+          "Silicon",
+          "Dry wood",
+          "Air"
+        ],
+        "correct_index": 0,
+        "explanation": "Doping silicon controls charge-carrier concentration, making silicon useful in semiconductors.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.02-04",
+      "outcome": "3369.02",
+      "subject": "Atomic Theory and Conductivity",
+      "title": "Current directions",
+      "explain": "Conventional current is defined in the direction positive charge would flow. Electrons in a metal drift the opposite way.",
+      "visual": "Opposing labelled arrows on one wire.",
+      "guided": {
+        "id": "HE-3369-02-04-01",
+        "prompt": "In a metal wire, electron drift and conventional current point in which directions?",
+        "options": [
+          "Opposite directions",
+          "Same direction"
+        ],
+        "correct_index": 0,
+        "explanation": "Negative electrons drift opposite to conventional current.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 4
+      },
+      "independent": {
+        "id": "TRANSFER-3369.02-04",
+        "prompt": "A diagram shows conventional current left-to-right. In a metal, electron drift is?",
+        "options": [
+          "Right-to-left",
+          "Left-to-right",
+          "No electron motion"
+        ],
+        "correct_index": 0,
+        "explanation": "Electrons have negative charge, so drift opposes the defined direction of conventional current.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.02-05",
+      "outcome": "3369.02",
+      "subject": "Atomic Theory and Conductivity",
+      "title": "Periodic table",
+      "explain": "The periodic table identifies chemical elements by atomic number and symbol. Copper has symbol Cu.",
+      "visual": "Periodic-table tile highlighting Cu.",
+      "guided": {
+        "id": "HE-3369-02-05-01",
+        "prompt": "What is the chemical symbol for copper?",
+        "options": [
+          "Cu",
+          "Co"
+        ],
+        "correct_index": 0,
+        "explanation": "Cu is the symbol for copper; Co is cobalt.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 5
+      },
+      "independent": {
+        "id": "TRANSFER-3369.02-05",
+        "prompt": "An equipment label says Fe. Which element is that?",
+        "options": [
+          "Iron",
+          "Fluorine",
+          "Francium"
+        ],
+        "correct_index": 0,
+        "explanation": "Fe is the chemical symbol for iron on the periodic table.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.03-01",
+      "outcome": "3369.03",
+      "subject": "Sources of Electricity",
+      "title": "Batteries",
+      "explain": "A battery converts stored chemical energy into electrical energy through electrochemical reactions.",
+      "visual": "Battery and energy arrows.",
+      "guided": {
+        "id": "HE-3369-03-01-01",
+        "prompt": "What energy conversion happens in a discharging battery?",
+        "options": [
+          "Chemical to electrical",
+          "Sound to electrical"
+        ],
+        "correct_index": 0,
+        "explanation": "Batteries supply electrical energy from chemical reactions.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 1
+      },
+      "independent": {
+        "id": "TRANSFER-3369.03-01",
+        "prompt": "A torch uses a discharging cell. What stores its energy before discharge?",
+        "options": [
+          "Chemical energy",
+          "Kinetic energy",
+          "Gravitational energy"
+        ],
+        "correct_index": 0,
+        "explanation": "A battery stores energy chemically and converts it during discharge.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.03-02",
+      "outcome": "3369.03",
+      "subject": "Sources of Electricity",
+      "title": "Generators",
+      "explain": "A generator converts mechanical energy into electrical energy using electromagnetic induction.",
+      "visual": "Magnet, coil and rotation arrows.",
+      "guided": {
+        "id": "HE-3369-03-02-01",
+        "prompt": "What input does a conventional rotating generator use?",
+        "options": [
+          "Mechanical motion",
+          "Only sunlight"
+        ],
+        "correct_index": 0,
+        "explanation": "Mechanical rotation supports electromagnetic induction.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 2
+      },
+      "independent": {
+        "id": "TRANSFER-3369.03-02",
+        "prompt": "A wind turbine turns a generator shaft. Which energy form enters the generator?",
+        "options": [
+          "Mechanical energy",
+          "Chemical energy",
+          "Sound energy"
+        ],
+        "correct_index": 0,
+        "explanation": "The wind turns the shaft, providing mechanical energy to the generator.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.03-03",
+      "outcome": "3369.03",
+      "subject": "Sources of Electricity",
+      "title": "Photovoltaics",
+      "explain": "A photovoltaic cell converts incident light into electrical energy.",
+      "visual": "Sunlight reaching PV cell.",
+      "guided": {
+        "id": "HE-3369-03-03-01",
+        "prompt": "Which input is needed for a photovoltaic cell to generate power?",
+        "options": [
+          "Light",
+          "Air pressure alone"
+        ],
+        "correct_index": 0,
+        "explanation": "Photovoltaic devices convert light to electrical energy.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 3
+      },
+      "independent": {
+        "id": "TRANSFER-3369.03-03",
+        "prompt": "A rooftop PV panel is shaded. Which energy input is reduced?",
+        "options": [
+          "Light",
+          "Pressure",
+          "Fuel"
+        ],
+        "correct_index": 0,
+        "explanation": "Photovoltaic cells require incident light to produce electrical power.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.03-04",
+      "outcome": "3369.03",
+      "subject": "Sources of Electricity",
+      "title": "Thermoelectric sources",
+      "explain": "A thermoelectric generator can produce voltage from a temperature difference through the Seebeck effect.",
+      "visual": "Hot and cold junctions.",
+      "guided": {
+        "id": "HE-3369-03-04-01",
+        "prompt": "What is needed for thermoelectric generation?",
+        "options": [
+          "Temperature difference",
+          "Identical temperatures everywhere"
+        ],
+        "correct_index": 0,
+        "explanation": "A temperature gradient is the driving condition.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 4
+      },
+      "independent": {
+        "id": "TRANSFER-3369.03-04",
+        "prompt": "A sensor generates voltage from hot and cold junctions. What effect is involved?",
+        "options": [
+          "Seebeck effect",
+          "Piezoelectric effect",
+          "Electrolysis"
+        ],
+        "correct_index": 0,
+        "explanation": "The Seebeck effect produces voltage when thermoelectric junctions are at different temperatures.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.03-05",
+      "outcome": "3369.03",
+      "subject": "Sources of Electricity",
+      "title": "Piezoelectric sources",
+      "explain": "Some materials generate electric charge when mechanically stressed. This is the piezoelectric effect.",
+      "visual": "Pressed crystal with charge markers.",
+      "guided": {
+        "id": "HE-3369-03-05-01",
+        "prompt": "What can generate charge in a piezoelectric material?",
+        "options": [
+          "Mechanical pressure",
+          "A painted colour"
+        ],
+        "correct_index": 0,
+        "explanation": "Mechanical stress can produce charge separation.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 5
+      },
+      "independent": {
+        "id": "TRANSFER-3369.03-05",
+        "prompt": "A pressure sensor uses a crystal that develops charge when compressed. Identify the effect.",
+        "options": [
+          "Piezoelectric effect",
+          "Photovoltaic effect",
+          "Electromagnetic induction"
+        ],
+        "correct_index": 0,
+        "explanation": "Piezoelectric materials develop electrical charge in response to mechanical stress.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.04-01",
+      "outcome": "3369.04",
+      "subject": "Resistors and Colour Coding",
+      "title": "Resistance",
+      "explain": "Resistance describes how strongly a component opposes current. Its SI unit is the ohm.",
+      "visual": "Resistor symbol and Ω label.",
+      "guided": {
+        "id": "HE-3369-04-01-01",
+        "prompt": "Which unit measures resistance?",
+        "options": [
+          "Ohm (Ω)",
+          "Ampere (A)"
+        ],
+        "correct_index": 0,
+        "explanation": "Resistance is measured in ohms.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 1
+      },
+      "independent": {
+        "id": "TRANSFER-3369.04-01",
+        "prompt": "Two equal resistors have different voltages across them. Which carries greater current?",
+        "options": [
+          "Higher-voltage resistor",
+          "Lower-voltage resistor",
+          "Both equal regardless of voltage"
+        ],
+        "correct_index": 0,
+        "explanation": "For equal resistance, I=V/R, so the resistor with greater applied voltage carries greater current.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.04-02",
+      "outcome": "3369.04",
+      "subject": "Resistors and Colour Coding",
+      "title": "Colour bands",
+      "explain": "In a standard four-band resistor, the first two bands give digits, the third is a multiplier and the fourth gives tolerance.",
+      "visual": "Four-band resistor with numbered band positions.",
+      "guided": {
+        "id": "HE-3369-04-02-01",
+        "prompt": "What does the third band indicate on a standard four-band resistor?",
+        "options": [
+          "Multiplier",
+          "Current direction"
+        ],
+        "correct_index": 0,
+        "explanation": "The third band sets the power-of-ten multiplier.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 2
+      },
+      "independent": {
+        "id": "TRANSFER-3369.04-02",
+        "prompt": "Four-band code: red-red-brown-gold. Nominal resistance?",
+        "options": [
+          "220 Ω",
+          "22 Ω",
+          "2.2 kΩ"
+        ],
+        "correct_index": 0,
+        "explanation": "Red is 2, red is 2 and brown is ×10, so 22×10=220 Ω; gold indicates ±5%.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.04-03",
+      "outcome": "3369.04",
+      "subject": "Resistors and Colour Coding",
+      "title": "Tolerance",
+      "explain": "A 100 Ω resistor with ±5% tolerance has a nominal range of 95 Ω to 105 Ω.",
+      "visual": "Number line from 95 to 105 Ω.",
+      "guided": {
+        "id": "HE-3369-04-03-01",
+        "prompt": "What is the minimum value of a 100 Ω ±5% resistor?",
+        "options": [
+          "95 Ω",
+          "90 Ω"
+        ],
+        "correct_index": 0,
+        "explanation": "Five percent of 100 is 5; 100 − 5 = 95 Ω.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 3
+      },
+      "independent": {
+        "id": "TRANSFER-3369.04-03",
+        "prompt": "A 200 Ω resistor is ±10%. What is its maximum nominal-tolerance limit?",
+        "options": [
+          "220 Ω",
+          "180 Ω",
+          "2000 Ω"
+        ],
+        "correct_index": 0,
+        "explanation": "Ten percent of 200 Ω is 20 Ω; maximum is 200+20=220 Ω.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-164",
+        "outcome": "3369.04",
+        "topic": "Tolerance maximum",
+        "prompt": "470 Ω resistor ±5%: maximum resistance?",
+        "answer": {
+          "numerator": 987,
+          "denominator": 2
+        },
+        "unit": "Ω",
+        "working": "470×(1+5/100)=987/2 Ω.",
+        "kind": "tolmax",
+        "inputs": {
+          "nom": 470,
+          "pct": 5
+        },
+        "review_status": "exact arithmetic checked; independent publication pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.04-04",
+      "outcome": "3369.04",
+      "subject": "Resistors and Colour Coding",
+      "title": "Power rating",
+      "explain": "A resistor power rating limits how much power it can dissipate under specified conditions.",
+      "visual": "Compare 0.25 W and 1 W labels.",
+      "guided": {
+        "id": "HE-3369-04-04-01",
+        "prompt": "Which unit is used for a resistor power rating?",
+        "options": [
+          "Watt (W)",
+          "Volt (V)"
+        ],
+        "correct_index": 0,
+        "explanation": "Resistor power ratings are specified in watts.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 4
+      },
+      "independent": {
+        "id": "TRANSFER-3369.04-04",
+        "prompt": "A 10 Ω resistor carries 2 A. What is the ideal dissipation?",
+        "options": [
+          "40 W",
+          "5 W",
+          "20 W"
+        ],
+        "correct_index": 0,
+        "explanation": "P=I²R=(2 A)²×10 Ω=40 W.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.04-05",
+      "outcome": "3369.04",
+      "subject": "Resistors and Colour Coding",
+      "title": "Construction",
+      "explain": "Fixed resistors may use metal film, carbon film or wirewound construction; properties vary by type.",
+      "visual": "Three resistor construction cards.",
+      "guided": {
+        "id": "HE-3369-04-05-01",
+        "prompt": "Which is a resistor construction type?",
+        "options": [
+          "Metal film",
+          "Photovoltaic cell"
+        ],
+        "correct_index": 0,
+        "explanation": "Metal film is a common fixed-resistor construction.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 5
+      },
+      "independent": {
+        "id": "TRANSFER-3369.04-05",
+        "prompt": "A wirewound resistor is selected for a high-power load. What is the resistance element made from?",
+        "options": [
+          "Resistive wire",
+          "Silicon wafer",
+          "Liquid electrolyte"
+        ],
+        "correct_index": 0,
+        "explanation": "Wirewound resistors use a length of resistive wire as their resistance element.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.05-01",
+      "outcome": "3369.05",
+      "subject": "Basic Electrical Circuits",
+      "title": "Complete path",
+      "explain": "A simple circuit needs an energy source, conducting path and load, with a complete return path for sustained current.",
+      "visual": "Source-switch-lamp loop, open/closed comparison.",
+      "guided": {
+        "id": "HE-3369-05-01-01",
+        "prompt": "What happens when the only current path opens?",
+        "options": [
+          "Current in that path stops",
+          "Current always doubles"
+        ],
+        "correct_index": 0,
+        "explanation": "An open path interrupts current through that branch.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 1
+      },
+      "independent": {
+        "id": "TRANSFER-3369.05-01",
+        "prompt": "A lamp is off because a series switch is open. What is missing?",
+        "options": [
+          "Closed conducting path",
+          "A second power source",
+          "Higher voltage"
+        ],
+        "correct_index": 0,
+        "explanation": "An open series switch interrupts the only current path; closing the path is required for sustained current.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.05-02",
+      "outcome": "3369.05",
+      "subject": "Basic Electrical Circuits",
+      "title": "Voltage",
+      "explain": "Voltage is electric potential difference between two points. It is measured in volts.",
+      "visual": "Two probe markers across a virtual load.",
+      "guided": {
+        "id": "HE-3369-05-02-01",
+        "prompt": "Voltage is measured between how many points?",
+        "options": [
+          "Two points",
+          "Only one point"
+        ],
+        "correct_index": 0,
+        "explanation": "Potential difference compares two points.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 2
+      },
+      "independent": {
+        "id": "TRANSFER-3369.05-02",
+        "prompt": "A 9 V battery and a 3 V source have what potential-difference relationship?",
+        "options": [
+          "9 V is three times 3 V",
+          "9 V equals 3 V",
+          "9 V is one third 3 V"
+        ],
+        "correct_index": 0,
+        "explanation": "9 divided by 3 is 3, so 9 V is three times the potential difference of 3 V.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.05-03",
+      "outcome": "3369.05",
+      "subject": "Basic Electrical Circuits",
+      "title": "Current",
+      "explain": "Electric current is the rate of charge flow. Its SI unit is the ampere.",
+      "visual": "Moving charge dots and A label.",
+      "guided": {
+        "id": "HE-3369-05-03-01",
+        "prompt": "Which unit measures electric current?",
+        "options": [
+          "Ampere",
+          "Ohm"
+        ],
+        "correct_index": 0,
+        "explanation": "Current is measured in amperes.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 3
+      },
+      "independent": {
+        "id": "TRANSFER-3369.05-03",
+        "prompt": "An ideal 18 V supply across 9 Ω gives current?",
+        "options": [
+          "2 A",
+          "9 A",
+          "162 A"
+        ],
+        "correct_index": 0,
+        "explanation": "I=V/R=18/9=2 A.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.05-04",
+      "outcome": "3369.05",
+      "subject": "Basic Electrical Circuits",
+      "title": "Ohm law",
+      "explain": "For an ideal ohmic resistor, current equals voltage divided by resistance: I = V/R.",
+      "visual": "V, R and I formula tiles.",
+      "guided": {
+        "id": "HE-3369-05-04-01",
+        "prompt": "An ideal 12 V source across 6 Ω gives what current?",
+        "options": [
+          "2 A",
+          "72 A"
+        ],
+        "correct_index": 0,
+        "explanation": "I = 12/6 = 2 A.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 4
+      },
+      "independent": {
+        "id": "TRANSFER-3369.05-04",
+        "prompt": "A virtual 15 V circuit draws 3 A. Power?",
+        "options": [
+          "45 W",
+          "5 W",
+          "18 W"
+        ],
+        "correct_index": 0,
+        "explanation": "P=VI=15×3=45 W.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-001",
+        "outcome": "3369.05",
+        "topic": "Ohm law",
+        "prompt": "Ideal DC resistor: 6 V across 2 Ω. Calculate current.",
+        "answer": {
+          "numerator": 3,
+          "denominator": 1
+        },
+        "unit": "A",
+        "working": "I = 6/2 = 3 A.",
+        "kind": "ohm",
+        "inputs": {
+          "V": 6,
+          "R": 2
+        },
+        "review_status": "formula_recomputed_exactly; published_source_review_pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.05-05",
+      "outcome": "3369.05",
+      "subject": "Basic Electrical Circuits",
+      "title": "Power",
+      "explain": "For DC circuits, electrical power is P = V × I.",
+      "visual": "Two quantities entering a watt meter.",
+      "guided": {
+        "id": "HE-3369-05-05-01",
+        "prompt": "A 6 V virtual load at 2 A consumes what power?",
+        "options": [
+          "12 W",
+          "3 W"
+        ],
+        "correct_index": 0,
+        "explanation": "P = 6 × 2 = 12 W.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 5
+      },
+      "independent": {
+        "id": "TRANSFER-3369.05-05",
+        "prompt": "A 24 W load runs on 12 V DC. Current?",
+        "options": [
+          "2 A",
+          "0.5 A",
+          "288 A"
+        ],
+        "correct_index": 0,
+        "explanation": "I=P/V=24/12=2 A.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-013",
+        "outcome": "3369.05",
+        "topic": "DC power",
+        "prompt": "Virtual DC load: 9 V and 4 A. Calculate power.",
+        "answer": {
+          "numerator": 36,
+          "denominator": 1
+        },
+        "unit": "W",
+        "working": "P = 9 × 4 = 36 W.",
+        "kind": "power",
+        "inputs": {
+          "V": 9,
+          "I": 4
+        },
+        "review_status": "formula_recomputed_exactly; published_source_review_pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.06-01",
+      "outcome": "3369.06",
+      "subject": "DC Circuit Theory",
+      "title": "Series",
+      "explain": "In a series circuit, the same current flows through all components in the single path.",
+      "visual": "Single current path and two resistors.",
+      "guided": {
+        "id": "HE-3369-06-01-01",
+        "prompt": "Two 4 Ω resistors in series have what total resistance?",
+        "options": [
+          "8 Ω",
+          "2 Ω"
+        ],
+        "correct_index": 0,
+        "explanation": "Series resistances add: 4 + 4 = 8 Ω.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 1
+      },
+      "independent": {
+        "id": "TRANSFER-3369.06-01",
+        "prompt": "Three resistors of 2, 3 and 5 Ω are in series. Total?",
+        "options": [
+          "10 Ω",
+          "5 Ω",
+          "30 Ω"
+        ],
+        "correct_index": 0,
+        "explanation": "Series resistances add: 2+3+5=10 Ω.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-021",
+        "outcome": "3369.06",
+        "topic": "Series resistance",
+        "prompt": "Series resistors: 5 Ω and 7 Ω. Total?",
+        "answer": {
+          "numerator": 12,
+          "denominator": 1
+        },
+        "unit": "Ω",
+        "working": "R = 5 + 7 = 12 Ω.",
+        "kind": "series",
+        "inputs": {
+          "R1": 5,
+          "R2": 7
+        },
+        "review_status": "formula_recomputed_exactly; published_source_review_pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.06-02",
+      "outcome": "3369.06",
+      "subject": "DC Circuit Theory",
+      "title": "Parallel",
+      "explain": "In a parallel circuit, each branch has the same voltage across its endpoints.",
+      "visual": "Two branches with matching voltage labels.",
+      "guided": {
+        "id": "HE-3369-06-02-01",
+        "prompt": "Two 6 Ω resistors in parallel have what equivalent resistance?",
+        "options": [
+          "3 Ω",
+          "12 Ω"
+        ],
+        "correct_index": 0,
+        "explanation": "1/R = 1/6 + 1/6; R = 3 Ω.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 2
+      },
+      "independent": {
+        "id": "TRANSFER-3369.06-02",
+        "prompt": "A 24 V loop has 8 V and 7 V drops. Remaining drop?",
+        "options": [
+          "9 V",
+          "15 V",
+          "39 V"
+        ],
+        "correct_index": 0,
+        "explanation": "Kirchhoff voltage law: 24−8−7=9 V.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-027",
+        "outcome": "3369.06",
+        "topic": "Parallel resistance",
+        "prompt": "Parallel resistors: 2 Ω and 2 Ω. Equivalent?",
+        "answer": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "Ω",
+        "working": "R = (2×2)/(2+2) = 1 Ω.",
+        "kind": "parallel",
+        "inputs": {
+          "R1": 2,
+          "R2": 2
+        },
+        "review_status": "formula_recomputed_exactly; published_source_review_pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.06-03",
+      "outcome": "3369.06",
+      "subject": "DC Circuit Theory",
+      "title": "Kirchhoff current law",
+      "explain": "At a junction, total current entering equals total current leaving, reflecting charge conservation.",
+      "visual": "Junction with incoming and outgoing arrows.",
+      "guided": {
+        "id": "HE-3369-06-03-01",
+        "prompt": "If 5 A enters and 2 A leaves one branch, how much leaves the other?",
+        "options": [
+          "3 A",
+          "7 A"
+        ],
+        "correct_index": 0,
+        "explanation": "5 = 2 + 3 A.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 3
+      },
+      "independent": {
+        "id": "TRANSFER-3369.06-03",
+        "prompt": "Two identical 8 Ω resistors in parallel. Equivalent resistance?",
+        "options": [
+          "4 Ω",
+          "16 Ω",
+          "64 Ω"
+        ],
+        "correct_index": 0,
+        "explanation": "Two equal 8 Ω resistors in parallel have equivalent resistance 8/2=4 Ω.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-049",
+        "outcome": "3369.06",
+        "topic": "Kirchhoff current law",
+        "prompt": "9 A enters a junction, 4 A leaves one branch. Other branch?",
+        "answer": {
+          "numerator": 5,
+          "denominator": 1
+        },
+        "unit": "A",
+        "working": "9 - 4 = 5 A.",
+        "kind": "kcl",
+        "inputs": {
+          "incoming": 9,
+          "branch": 4
+        },
+        "review_status": "formula_recomputed_exactly; published_source_review_pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.06-04",
+      "outcome": "3369.06",
+      "subject": "DC Circuit Theory",
+      "title": "Kirchhoff voltage law",
+      "explain": "Around a closed loop, the algebraic sum of voltage changes is zero.",
+      "visual": "Loop with 12 V source and voltage drops.",
+      "guided": {
+        "id": "HE-3369-06-04-01",
+        "prompt": "A 12 V source supplies two series drops; one is 5 V. What is the other?",
+        "options": [
+          "7 V",
+          "17 V"
+        ],
+        "correct_index": 0,
+        "explanation": "12 − 5 − 7 = 0 V.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 4
+      },
+      "independent": {
+        "id": "TRANSFER-3369.06-04",
+        "prompt": "At a junction 12 A enters, and 5 A and 3 A leave. Remaining outgoing current?",
+        "options": [
+          "4 A",
+          "20 A",
+          "10 A"
+        ],
+        "correct_index": 0,
+        "explanation": "Kirchhoff current law: 12−5−3=4 A.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-055",
+        "outcome": "3369.06",
+        "topic": "Kirchhoff voltage law",
+        "prompt": "48 V source, one series drop 18 V. Remaining drop?",
+        "answer": {
+          "numerator": 30,
+          "denominator": 1
+        },
+        "unit": "V",
+        "working": "48 - 18 = 30 V.",
+        "kind": "kvl",
+        "inputs": {
+          "source": 48,
+          "drop": 18
+        },
+        "review_status": "formula_recomputed_exactly; published_source_review_pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.06-05",
+      "outcome": "3369.06",
+      "subject": "DC Circuit Theory",
+      "title": "Combination and power",
+      "explain": "Series-parallel networks can be reduced in stages. Total supplied power equals total dissipated power in an ideal steady circuit.",
+      "visual": "Nested circuit branches and watt total.",
+      "guided": {
+        "id": "HE-3369-06-05-01",
+        "prompt": "A 12 V ideal source supplies 2 A. What total power is delivered?",
+        "options": [
+          "24 W",
+          "6 W"
+        ],
+        "correct_index": 0,
+        "explanation": "P = 12 × 2 = 24 W.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 5
+      },
+      "independent": {
+        "id": "TRANSFER-3369.06-05",
+        "prompt": "A 3 Ω series resistor precedes two 6 Ω parallel resistors. Total?",
+        "options": [
+          "6 Ω",
+          "12 Ω",
+          "3 Ω"
+        ],
+        "correct_index": 0,
+        "explanation": "6 Ω in parallel with 6 Ω gives 3 Ω, then add 3 Ω in series for 6 Ω.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.06-06",
+      "outcome": "3369.06",
+      "subject": "DC Circuit Theory",
+      "title": "Line loss",
+      "explain": "A resistive distribution line loses power as heat: P_loss = I²R.",
+      "visual": "Virtual line resistance and heat icon.",
+      "guided": {
+        "id": "HE-3369-06-06-01",
+        "prompt": "At 2 A through a 1 Ω line, what is the loss?",
+        "options": [
+          "4 W",
+          "2 W"
+        ],
+        "correct_index": 0,
+        "explanation": "2² × 1 = 4 W.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 6
+      },
+      "independent": {
+        "id": "TRANSFER-3369.06-06",
+        "prompt": "A 3 A current passes through a 2 Ω conductor. Heating loss?",
+        "options": [
+          "18 W",
+          "6 W",
+          "12 W"
+        ],
+        "correct_index": 0,
+        "explanation": "P=I²R=3²×2=18 W.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-061",
+        "outcome": "3369.06",
+        "topic": "Line loss",
+        "prompt": "Virtual line carries 2 A through 3 Ω. I²R loss?",
+        "answer": {
+          "numerator": 12,
+          "denominator": 1
+        },
+        "unit": "W",
+        "working": "2² × 3 = 12 W.",
+        "kind": "loss",
+        "inputs": {
+          "I": 2,
+          "R": 3
+        },
+        "review_status": "formula_recomputed_exactly; published_source_review_pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.06-07",
+      "outcome": "3369.06",
+      "subject": "DC Circuit Theory",
+      "title": "Efficiency",
+      "explain": "Efficiency equals useful output power divided by input power, multiplied by 100%.",
+      "visual": "Input/output energy bars.",
+      "guided": {
+        "id": "HE-3369-06-07-01",
+        "prompt": "If 90 W reaches the load from 100 W input, efficiency is?",
+        "options": [
+          "90%",
+          "110%"
+        ],
+        "correct_index": 0,
+        "explanation": "90/100 × 100 = 90%.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 7
+      },
+      "independent": {
+        "id": "TRANSFER-3369.06-07",
+        "prompt": "A device receives 200 W and delivers 150 W useful output. Efficiency?",
+        "options": [
+          "75%",
+          "25%",
+          "133%"
+        ],
+        "correct_index": 0,
+        "explanation": "Efficiency=useful/input×100=150/200×100=75%.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-067",
+        "outcome": "3369.06",
+        "topic": "Efficiency",
+        "prompt": "Useful output 75 W, input 100 W. Efficiency?",
+        "answer": {
+          "numerator": 75,
+          "denominator": 1
+        },
+        "unit": "%",
+        "working": "η = 75/100 × 100 = 75%.",
+        "kind": "efficiency",
+        "inputs": {
+          "output": 75,
+          "input": 100
+        },
+        "review_status": "formula_recomputed_exactly; published_source_review_pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.06-08",
+      "outcome": "3369.06",
+      "subject": "DC Circuit Theory",
+      "title": "Balanced and faulted systems",
+      "explain": "Balanced loads share electrical demand symmetrically; unbalanced and faulted conditions require separate analysis. Real faults can be dangerous.",
+      "visual": "Safe simulated three-wire load comparison.",
+      "guided": {
+        "id": "HE-3369-06-08-01",
+        "prompt": "Should an apprentice create a real fault to test a circuit?",
+        "options": [
+          "No",
+          "Yes"
+        ],
+        "correct_index": 0,
+        "explanation": "Faults must be studied virtually or under approved professional procedures.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 8
+      },
+      "independent": {
+        "id": "TRANSFER-3369.06-08",
+        "prompt": "Two opposite-leg 120 V resistive loads each draw 4 A. Ideal neutral current?",
+        "options": [
+          "0 A",
+          "4 A",
+          "8 A"
+        ],
+        "correct_index": 0,
+        "explanation": "Equal opposite-phase resistive currents cancel in the ideal neutral: |4−4|=0 A.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-176",
+        "outcome": "3369.06",
+        "topic": "Virtual fault-path calculation",
+        "prompt": "Fictional isolated 12 V DC model with a fault-path resistance of 2 Ω. Calculate current using I=V/R. Not a real installation fault-current estimate.",
+        "answer": {
+          "numerator": 6,
+          "denominator": 1
+        },
+        "unit": "A",
+        "working": "I=12/2=6 A. Actual faults require source impedance and protection analysis.",
+        "kind": "ideal_fault",
+        "inputs": {
+          "V": 12,
+          "R": 2
+        },
+        "review_status": "exact arithmetic checked; real-world use prohibited"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.07-01",
+      "outcome": "3369.07",
+      "subject": "Electrical Measurements",
+      "title": "Voltage measurement",
+      "explain": "Voltage is measured between two points. A voltmeter is connected across the element in a circuit model.",
+      "visual": "Virtual meter across a resistor.",
+      "guided": {
+        "id": "HE-3369-07-01-01",
+        "prompt": "In a virtual circuit, a voltmeter is placed how?",
+        "options": [
+          "Across two points",
+          "In place of the only conductor"
+        ],
+        "correct_index": 0,
+        "explanation": "A voltmeter measures potential difference between points.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 1
+      },
+      "independent": {
+        "id": "TRANSFER-3369.07-01",
+        "prompt": "A virtual voltmeter across a 6 V load reads?",
+        "options": [
+          "6 V",
+          "0 V",
+          "12 V"
+        ],
+        "correct_index": 0,
+        "explanation": "Voltage across an ideal 6 V load is 6 V in the stated model.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-170",
+        "outcome": "3369.07",
+        "topic": "mV to V",
+        "prompt": "Virtual voltmeter reads 125 mV. Convert to volts.",
+        "answer": {
+          "numerator": 1,
+          "denominator": 8
+        },
+        "unit": "V",
+        "working": "125/1000=1/8 V.",
+        "kind": "mv",
+        "inputs": {
+          "mv": 125
+        },
+        "review_status": "exact arithmetic checked; independent publication pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.07-02",
+      "outcome": "3369.07",
+      "subject": "Electrical Measurements",
+      "title": "Current measurement",
+      "explain": "A current measurement requires an appropriate meter configuration in the current path; incorrect setup can create a hazard.",
+      "visual": "Virtual series meter and warning on wrong position.",
+      "guided": {
+        "id": "HE-3369-07-02-01",
+        "prompt": "Can an ammeter be connected across a supply like a voltmeter?",
+        "options": [
+          "No",
+          "Yes"
+        ],
+        "correct_index": 0,
+        "explanation": "An ammeter may provide a low-resistance path; incorrect connection can be hazardous.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 2
+      },
+      "independent": {
+        "id": "TRANSFER-3369.07-02",
+        "prompt": "A virtual ammeter measures a 2 A series current. What is its display?",
+        "options": [
+          "2 A",
+          "0 A",
+          "20 A"
+        ],
+        "correct_index": 0,
+        "explanation": "The current is 2 A through the single series path, so the ideal ammeter reads 2 A.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.07-03",
+      "outcome": "3369.07",
+      "subject": "Electrical Measurements",
+      "title": "Resistance measurement",
+      "explain": "Resistance measurement normally requires a de-energized, appropriately isolated circuit and awareness of parallel paths.",
+      "visual": "Meter Ω mode with de-energized indicator.",
+      "guided": {
+        "id": "HE-3369-07-03-01",
+        "prompt": "Should resistance mode be used on an energized circuit?",
+        "options": [
+          "No",
+          "Yes"
+        ],
+        "correct_index": 0,
+        "explanation": "Resistance testing on energized circuits is unsafe and can damage equipment.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 3
+      },
+      "independent": {
+        "id": "TRANSFER-3369.07-03",
+        "prompt": "A resistance measurement is planned on a connected energized load. Correct response?",
+        "options": [
+          "Do not measure resistance while energized",
+          "Connect resistance mode across energized source",
+          "Increase range only"
+        ],
+        "correct_index": 0,
+        "explanation": "Resistance measurements require the circuit to be appropriately isolated and verified de-energized.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.07-04",
+      "outcome": "3369.07",
+      "subject": "Electrical Measurements",
+      "title": "Units and range",
+      "explain": "Select a suitable instrument, category rating, range and leads following approved procedures.",
+      "visual": "Meter display changing A to mA.",
+      "guided": {
+        "id": "HE-3369-07-04-01",
+        "prompt": "A reading of 0.5 A equals how many mA?",
+        "options": [
+          "500 mA",
+          "5 mA"
+        ],
+        "correct_index": 0,
+        "explanation": "0.5 × 1000 = 500 mA.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 4
+      },
+      "independent": {
+        "id": "TRANSFER-3369.07-04",
+        "prompt": "Convert 0.075 A into milliamperes.",
+        "options": [
+          "75 mA",
+          "750 mA",
+          "7.5 mA"
+        ],
+        "correct_index": 0,
+        "explanation": "1 A=1000 mA; 0.075×1000=75 mA.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-071",
+        "outcome": "3369.07",
+        "topic": "Meter unit conversion",
+        "prompt": "Virtual meter reads 3/4 A. Convert to mA.",
+        "answer": {
+          "numerator": 750,
+          "denominator": 1
+        },
+        "unit": "mA",
+        "working": "3/4 × 1000 = 750 mA.",
+        "kind": "milli",
+        "inputs": {
+          "A": "3/4"
+        },
+        "review_status": "formula_recomputed_exactly; published_source_review_pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.07-05",
+      "outcome": "3369.07",
+      "subject": "Electrical Measurements",
+      "title": "Power measurement",
+      "explain": "In a virtual DC circuit, power can be calculated from measured voltage and current: P = VI.",
+      "visual": "Voltage and current displays feeding power label.",
+      "guided": {
+        "id": "HE-3369-07-05-01",
+        "prompt": "A virtual 10 V load draws 3 A. Power is?",
+        "options": [
+          "30 W",
+          "13 W"
+        ],
+        "correct_index": 0,
+        "explanation": "10 × 3 = 30 W.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 5
+      },
+      "independent": {
+        "id": "TRANSFER-3369.07-05",
+        "prompt": "A virtual DC load is at 8 V and draws 0.5 A. Power?",
+        "options": [
+          "4 W",
+          "16 W",
+          "8.5 W"
+        ],
+        "correct_index": 0,
+        "explanation": "P=VI=8×0.5=4 W.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.08-01",
+      "outcome": "3369.08",
+      "subject": "Circuit Construction",
+      "title": "Identify components",
+      "explain": "Before constructing a virtual circuit, identify the source, load, conductors and switch.",
+      "visual": "Four component tiles with labels.",
+      "guided": {
+        "id": "HE-3369-08-01-01",
+        "prompt": "Which component supplies electrical energy in a simple circuit?",
+        "options": [
+          "Source",
+          "Open switch"
+        ],
+        "correct_index": 0,
+        "explanation": "The source provides electrical energy.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 1
+      },
+      "independent": {
+        "id": "TRANSFER-3369.08-01",
+        "prompt": "A virtual source and load are present but there is no return conductor. What is the circuit state?",
+        "options": [
+          "Open",
+          "Closed",
+          "Parallel"
+        ],
+        "correct_index": 0,
+        "explanation": "Without a return path the virtual circuit is open.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.08-02",
+      "outcome": "3369.08",
+      "subject": "Circuit Construction",
+      "title": "Virtual series build",
+      "explain": "Connect virtual resistors in a single path and predict total resistance.",
+      "visual": "Snap-together series circuit.",
+      "guided": {
+        "id": "HE-3369-08-02-01",
+        "prompt": "Two 3 Ω virtual resistors in series equal?",
+        "options": [
+          "6 Ω",
+          "1.5 Ω"
+        ],
+        "correct_index": 0,
+        "explanation": "3 + 3 = 6 Ω.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 2
+      },
+      "independent": {
+        "id": "TRANSFER-3369.08-02",
+        "prompt": "A virtual build uses 7 Ω and 5 Ω in series. Total?",
+        "options": [
+          "12 Ω",
+          "2 Ω",
+          "35 Ω"
+        ],
+        "correct_index": 0,
+        "explanation": "Series resistance is 7+5=12 Ω.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-081",
+        "outcome": "3369.08",
+        "topic": "Virtual series build",
+        "prompt": "Connect two 8 Ω resistors in series. Total?",
+        "answer": {
+          "numerator": 16,
+          "denominator": 1
+        },
+        "unit": "Ω",
+        "working": "8 + 8 = 16 Ω.",
+        "kind": "series",
+        "inputs": {
+          "R1": 8,
+          "R2": 8
+        },
+        "review_status": "formula_recomputed_exactly; published_source_review_pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.08-03",
+      "outcome": "3369.08",
+      "subject": "Circuit Construction",
+      "title": "Virtual parallel build",
+      "explain": "Connect virtual resistors between the same two nodes and predict equivalent resistance.",
+      "visual": "Snap-together two-branch circuit.",
+      "guided": {
+        "id": "HE-3369-08-03-01",
+        "prompt": "Two 4 Ω virtual resistors in parallel equal?",
+        "options": [
+          "2 Ω",
+          "8 Ω"
+        ],
+        "correct_index": 0,
+        "explanation": "1/R = 1/4 + 1/4; R = 2 Ω.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 3
+      },
+      "independent": {
+        "id": "TRANSFER-3369.08-03",
+        "prompt": "Two 10 Ω virtual resistors in parallel. Equivalent?",
+        "options": [
+          "5 Ω",
+          "20 Ω",
+          "100 Ω"
+        ],
+        "correct_index": 0,
+        "explanation": "Two equal 10 Ω parallel resistors give 10/2=5 Ω.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-087",
+        "outcome": "3369.08",
+        "topic": "Virtual parallel build",
+        "prompt": "Connect two 12 Ω resistors in parallel. Total?",
+        "answer": {
+          "numerator": 6,
+          "denominator": 1
+        },
+        "unit": "Ω",
+        "working": "12/2 = 6 Ω.",
+        "kind": "parallel",
+        "inputs": {
+          "R1": 12,
+          "R2": 12
+        },
+        "review_status": "formula_recomputed_exactly; published_source_review_pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.08-04",
+      "outcome": "3369.08",
+      "subject": "Circuit Construction",
+      "title": "Virtual combination build",
+      "explain": "Build a simulated series-parallel network, then reduce it one group at a time.",
+      "visual": "Nested branch highlighted then collapsed.",
+      "guided": {
+        "id": "HE-3369-08-04-01",
+        "prompt": "A 2 Ω resistor in series with two 4 Ω parallel resistors totals?",
+        "options": [
+          "4 Ω",
+          "10 Ω"
+        ],
+        "correct_index": 0,
+        "explanation": "4 Ω || 4 Ω = 2 Ω; plus 2 Ω = 4 Ω.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 4
+      },
+      "independent": {
+        "id": "TRANSFER-3369.08-04",
+        "prompt": "A 4 Ω series resistor and two 8 Ω parallel resistors. Total?",
+        "options": [
+          "8 Ω",
+          "16 Ω",
+          "4 Ω"
+        ],
+        "correct_index": 0,
+        "explanation": "Two 8 Ω parallel resistors equal 4 Ω, plus 4 Ω series equals 8 Ω.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.08-05",
+      "outcome": "3369.08",
+      "subject": "Circuit Construction",
+      "title": "Compare prediction and meter",
+      "explain": "In a virtual lab, predict voltage and current, then compare with simulated meter values.",
+      "visual": "Prediction card and virtual meter.",
+      "guided": {
+        "id": "HE-3369-08-05-01",
+        "prompt": "A 12 V ideal source and 4 Ω total resistance gives what current?",
+        "options": [
+          "3 A",
+          "48 A"
+        ],
+        "correct_index": 0,
+        "explanation": "I = 12/4 = 3 A.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 5
+      },
+      "independent": {
+        "id": "TRANSFER-3369.08-05",
+        "prompt": "Predicted current is 4 A; virtual meter shows 4 A. Difference?",
+        "options": [
+          "0 A",
+          "4 A",
+          "8 A"
+        ],
+        "correct_index": 0,
+        "explanation": "Measured minus predicted current is 4−4=0 A.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.08-06",
+      "outcome": "3369.08",
+      "subject": "Circuit Construction",
+      "title": "Physical practice boundaries",
+      "explain": "Real circuit construction and testing require approved equipment, instructor supervision and applicable safe-work procedures.",
+      "visual": "Virtual badge versus supervised practical checklist.",
+      "guided": {
+        "id": "HE-3369-08-06-01",
+        "prompt": "Does virtual completion certify practical wiring competency?",
+        "options": [
+          "No",
+          "Yes"
+        ],
+        "correct_index": 0,
+        "explanation": "Physical competency must be assessed separately under supervision.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 6
+      },
+      "independent": {
+        "id": "TRANSFER-3369.08-06",
+        "prompt": "A virtual circuit passes all checks. What is still required to establish physical competency?",
+        "options": [
+          "Supervised practical assessment",
+          "Nothing further",
+          "Only a screenshot"
+        ],
+        "correct_index": 0,
+        "explanation": "A virtual assessment does not establish hands-on competency; a supervised practical demonstration is still needed.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.09-01",
+      "outcome": "3369.09",
+      "subject": "Work, Power and Energy",
+      "title": "Power and energy",
+      "explain": "Power is energy transferred per unit time. A watt is one joule per second.",
+      "visual": "Energy flow with one-second clock.",
+      "guided": {
+        "id": "HE-3369-09-01-01",
+        "prompt": "One watt equals what?",
+        "options": [
+          "One joule per second",
+          "One joule per hour"
+        ],
+        "correct_index": 0,
+        "explanation": "1 W = 1 J/s.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 1
+      },
+      "independent": {
+        "id": "TRANSFER-3369.09-01",
+        "prompt": "A device transfers 600 J in 3 s. Average power?",
+        "options": [
+          "200 W",
+          "1800 W",
+          "2 W"
+        ],
+        "correct_index": 0,
+        "explanation": "Average power=energy/time=600/3=200 W.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.09-02",
+      "outcome": "3369.09",
+      "subject": "Work, Power and Energy",
+      "title": "Watt-hours",
+      "explain": "Energy in watt-hours equals power in watts multiplied by time in hours.",
+      "visual": "Two 100 Wh blocks.",
+      "guided": {
+        "id": "HE-3369-09-02-01",
+        "prompt": "A 100 W virtual load operates for 2 h. Energy?",
+        "options": [
+          "200 Wh",
+          "50 Wh"
+        ],
+        "correct_index": 0,
+        "explanation": "100 × 2 = 200 Wh.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 2
+      },
+      "independent": {
+        "id": "TRANSFER-3369.09-02",
+        "prompt": "A 60 W lamp operates for 5 h. Energy?",
+        "options": [
+          "300 Wh",
+          "12 Wh",
+          "300 kWh"
+        ],
+        "correct_index": 0,
+        "explanation": "Energy=power×time=60×5=300 Wh.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-089",
+        "outcome": "3369.09",
+        "topic": "Watt-hours",
+        "prompt": "40 W virtual load operates for 2 hours. Energy?",
+        "answer": {
+          "numerator": 80,
+          "denominator": 1
+        },
+        "unit": "Wh",
+        "working": "E = 40 × 2 = 80 Wh.",
+        "kind": "energy",
+        "inputs": {
+          "P": 40,
+          "hours": 2
+        },
+        "review_status": "formula_recomputed_exactly; published_source_review_pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.09-03",
+      "outcome": "3369.09",
+      "subject": "Work, Power and Energy",
+      "title": "Kilowatt-hours",
+      "explain": "One kilowatt-hour equals 1000 watt-hours or 3.6 million joules.",
+      "visual": "kWh and Wh unit scale.",
+      "guided": {
+        "id": "HE-3369-09-03-01",
+        "prompt": "2 kWh equals how many Wh?",
+        "options": [
+          "2000 Wh",
+          "200 Wh"
+        ],
+        "correct_index": 0,
+        "explanation": "2 × 1000 = 2000 Wh.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 3
+      },
+      "independent": {
+        "id": "TRANSFER-3369.09-03",
+        "prompt": "0.75 kWh equals how many Wh?",
+        "options": [
+          "750 Wh",
+          "75 Wh",
+          "7500 Wh"
+        ],
+        "correct_index": 0,
+        "explanation": "0.75 kWh×1000=750 Wh.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-111",
+        "outcome": "3369.09",
+        "topic": "Wh to kWh",
+        "prompt": "50 W for 10 h. Energy in kWh?",
+        "answer": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "unit": "kWh",
+        "working": "50 × 10/1000 = 1/2 kWh.",
+        "kind": "kwh",
+        "inputs": {
+          "P": 50,
+          "hours": 10
+        },
+        "review_status": "formula_recomputed_exactly; published_source_review_pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.09-04",
+      "outcome": "3369.09",
+      "subject": "Work, Power and Energy",
+      "title": "Mechanical work",
+      "explain": "Mechanical work for a constant force parallel to displacement is W = Fd.",
+      "visual": "Force arrow and three-metre displacement.",
+      "guided": {
+        "id": "HE-3369-09-04-01",
+        "prompt": "A 10 N force moves an object 3 m in its direction. Work?",
+        "options": [
+          "30 J",
+          "13 J"
+        ],
+        "correct_index": 0,
+        "explanation": "W = 10 × 3 = 30 J.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 4
+      },
+      "independent": {
+        "id": "TRANSFER-3369.09-04",
+        "prompt": "A 20 N force acts along a 4 m displacement. Work?",
+        "options": [
+          "80 J",
+          "5 J",
+          "16 J"
+        ],
+        "correct_index": 0,
+        "explanation": "Work=force×distance=20×4=80 J when force is along displacement.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-101",
+        "outcome": "3369.09",
+        "topic": "Mechanical work",
+        "prompt": "Constant 12 N force moves an object 2 m in its direction. Work?",
+        "answer": {
+          "numerator": 24,
+          "denominator": 1
+        },
+        "unit": "J",
+        "working": "W = 12 × 2 = 24 J.",
+        "kind": "work",
+        "inputs": {
+          "F": 12,
+          "d": 2
+        },
+        "review_status": "formula_recomputed_exactly; published_source_review_pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.09-05",
+      "outcome": "3369.09",
+      "subject": "Work, Power and Energy",
+      "title": "Energy conversion",
+      "explain": "Energy can change forms. In a resistive heater, electrical energy is converted mainly into thermal energy.",
+      "visual": "Electrical input arrow to heat waves.",
+      "guided": {
+        "id": "HE-3369-09-05-01",
+        "prompt": "An electric resistance heater primarily produces?",
+        "options": [
+          "Heat",
+          "Chemical fuel"
+        ],
+        "correct_index": 0,
+        "explanation": "Resistive heating converts electrical energy to thermal energy.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 5
+      },
+      "independent": {
+        "id": "TRANSFER-3369.09-05",
+        "prompt": "An ideal electric motor changes electrical energy primarily into?",
+        "options": [
+          "Mechanical energy",
+          "Chemical energy",
+          "Nuclear energy"
+        ],
+        "correct_index": 0,
+        "explanation": "An electric motor primarily converts electrical energy to mechanical motion.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": {
+        "id": "NUM-151",
+        "outcome": "3369.09",
+        "topic": "Wh to joules",
+        "prompt": "Convert 10 Wh into joules.",
+        "answer": {
+          "numerator": 36000,
+          "denominator": 1
+        },
+        "unit": "J",
+        "working": "10×3600=36000 J.",
+        "kind": "wh_j",
+        "inputs": {
+          "wh": 10
+        },
+        "review_status": "exact arithmetic checked; independent publication pending"
+      },
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    },
+    {
+      "id": "3369.09-06",
+      "outcome": "3369.09",
+      "subject": "Work, Power and Energy",
+      "title": "Efficiency and loss",
+      "explain": "Efficiency compares useful output with input; losses account for energy not delivered as the intended output.",
+      "visual": "100 unit input split into useful and loss.",
+      "guided": {
+        "id": "HE-3369-09-06-01",
+        "prompt": "A device delivers 80 J useful output from 100 J input. Efficiency?",
+        "options": [
+          "80%",
+          "125%"
+        ],
+        "correct_index": 0,
+        "explanation": "80/100 × 100 = 80%.",
+        "mode": "guided",
+        "source_status": "draft_source_crosscheck_pending",
+        "visual_skill": 6
+      },
+      "independent": {
+        "id": "TRANSFER-3369.09-06",
+        "prompt": "A machine receives 500 J and gives 350 J useful work. Efficiency?",
+        "options": [
+          "70%",
+          "30%",
+          "143%"
+        ],
+        "correct_index": 0,
+        "explanation": "Efficiency=350/500×100=70%.",
+        "mode": "transfer",
+        "verification": "technical rule or arithmetic internally checked; independent expert review pending"
+      },
+      "numeric": null,
+      "visual_status": "text description, not verified technical diagram",
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+    }
+  ],
+  "practical_gate": [
+    "3369.07",
+    "3369.08"
+  ],
+  "source": "STO curriculum 2023 pp.27–29",
+  "status": "45 distinct transfer scenarios with worked explanations; preparatory only"
+}

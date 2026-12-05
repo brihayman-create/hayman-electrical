@@ -1,0 +1,3132 @@
+{
+  "trade": "309A",
+  "subject": "3369 Electrical Fundamentals",
+  "scope": "3369.02-3369.09",
+  "curriculum_source": "Skilled Trades Ontario, Electrical Trades Curriculum, Dec 2023, printed pp. 27-29",
+  "modules": [
+    {
+      "id": "3369.02",
+      "title": "Atomic Theory and Conductivity",
+      "lessons": [
+        {
+          "id": "3369.02-01",
+          "title": "Atoms and charge",
+          "spoken_script": "An atom contains a positively charged nucleus and negatively charged electrons.",
+          "visual_brief": "Atomic structure with labelled nucleus and electrons.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-02-01-01",
+              "prompt": "Identify the negatively charged particle.",
+              "options": [
+                "Electron",
+                "Proton"
+              ],
+              "correct_index": 0,
+              "explanation": "Electrons carry negative electric charge.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-02-01-02",
+              "prompt": "Check your understanding: Identify the negatively charged particle.",
+              "options": [
+                "Proton",
+                "Electron"
+              ],
+              "correct_index": 1,
+              "explanation": "Electrons carry negative electric charge.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-02-01-03",
+              "prompt": "In a new virtual example: Identify the negatively charged particle.",
+              "options": [
+                "Electron",
+                "Proton"
+              ],
+              "correct_index": 0,
+              "explanation": "Electrons carry negative electric charge.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-02-01-04",
+              "prompt": "After reviewing the diagram: Identify the negatively charged particle.",
+              "options": [
+                "Proton",
+                "Electron"
+              ],
+              "correct_index": 1,
+              "explanation": "Electrons carry negative electric charge.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.02-02",
+          "title": "Conductor and insulator",
+          "spoken_script": "Copper is a good electrical conductor. Typical dry plastic insulation resists charge movement.",
+          "visual_brief": "Compare a copper core and insulating jacket.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-02-02-01",
+              "prompt": "Which material is commonly used as a conductor?",
+              "options": [
+                "Copper",
+                "Dry PVC insulation"
+              ],
+              "correct_index": 0,
+              "explanation": "Copper has relatively low electrical resistivity.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-02-02-02",
+              "prompt": "Check your understanding: Which material is commonly used as a conductor?",
+              "options": [
+                "Dry PVC insulation",
+                "Copper"
+              ],
+              "correct_index": 1,
+              "explanation": "Copper has relatively low electrical resistivity.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-02-02-03",
+              "prompt": "In a new virtual example: Which material is commonly used as a conductor?",
+              "options": [
+                "Copper",
+                "Dry PVC insulation"
+              ],
+              "correct_index": 0,
+              "explanation": "Copper has relatively low electrical resistivity.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-02-02-04",
+              "prompt": "After reviewing the diagram: Which material is commonly used as a conductor?",
+              "options": [
+                "Dry PVC insulation",
+                "Copper"
+              ],
+              "correct_index": 1,
+              "explanation": "Copper has relatively low electrical resistivity.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.02-03",
+          "title": "Semiconductors",
+          "spoken_script": "Silicon is a semiconductor. Its conductivity can be controlled by doping and other conditions.",
+          "visual_brief": "Show conductor, semiconductor and insulator cards.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-02-03-01",
+              "prompt": "Which is a common semiconductor material?",
+              "options": [
+                "Silicon",
+                "Glass"
+              ],
+              "correct_index": 0,
+              "explanation": "Silicon is widely used in semiconductor devices.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-02-03-02",
+              "prompt": "Check your understanding: Which is a common semiconductor material?",
+              "options": [
+                "Glass",
+                "Silicon"
+              ],
+              "correct_index": 1,
+              "explanation": "Silicon is widely used in semiconductor devices.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-02-03-03",
+              "prompt": "In a new virtual example: Which is a common semiconductor material?",
+              "options": [
+                "Silicon",
+                "Glass"
+              ],
+              "correct_index": 0,
+              "explanation": "Silicon is widely used in semiconductor devices.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-02-03-04",
+              "prompt": "After reviewing the diagram: Which is a common semiconductor material?",
+              "options": [
+                "Glass",
+                "Silicon"
+              ],
+              "correct_index": 1,
+              "explanation": "Silicon is widely used in semiconductor devices.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.02-04",
+          "title": "Current directions",
+          "spoken_script": "Conventional current is defined in the direction positive charge would flow. Electrons in a metal drift the opposite way.",
+          "visual_brief": "Opposing labelled arrows on one wire.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-02-04-01",
+              "prompt": "In a metal wire, electron drift and conventional current point in which directions?",
+              "options": [
+                "Opposite directions",
+                "Same direction"
+              ],
+              "correct_index": 0,
+              "explanation": "Negative electrons drift opposite to conventional current.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-02-04-02",
+              "prompt": "Check your understanding: In a metal wire, electron drift and conventional current point in which directions?",
+              "options": [
+                "Same direction",
+                "Opposite directions"
+              ],
+              "correct_index": 1,
+              "explanation": "Negative electrons drift opposite to conventional current.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-02-04-03",
+              "prompt": "In a new virtual example: In a metal wire, electron drift and conventional current point in which directions?",
+              "options": [
+                "Opposite directions",
+                "Same direction"
+              ],
+              "correct_index": 0,
+              "explanation": "Negative electrons drift opposite to conventional current.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-02-04-04",
+              "prompt": "After reviewing the diagram: In a metal wire, electron drift and conventional current point in which directions?",
+              "options": [
+                "Same direction",
+                "Opposite directions"
+              ],
+              "correct_index": 1,
+              "explanation": "Negative electrons drift opposite to conventional current.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.02-05",
+          "title": "Periodic table",
+          "spoken_script": "The periodic table identifies chemical elements by atomic number and symbol. Copper has symbol Cu.",
+          "visual_brief": "Periodic-table tile highlighting Cu.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-02-05-01",
+              "prompt": "What is the chemical symbol for copper?",
+              "options": [
+                "Cu",
+                "Co"
+              ],
+              "correct_index": 0,
+              "explanation": "Cu is the symbol for copper; Co is cobalt.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-02-05-02",
+              "prompt": "Check your understanding: What is the chemical symbol for copper?",
+              "options": [
+                "Co",
+                "Cu"
+              ],
+              "correct_index": 1,
+              "explanation": "Cu is the symbol for copper; Co is cobalt.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-02-05-03",
+              "prompt": "In a new virtual example: What is the chemical symbol for copper?",
+              "options": [
+                "Cu",
+                "Co"
+              ],
+              "correct_index": 0,
+              "explanation": "Cu is the symbol for copper; Co is cobalt.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-02-05-04",
+              "prompt": "After reviewing the diagram: What is the chemical symbol for copper?",
+              "options": [
+                "Co",
+                "Cu"
+              ],
+              "correct_index": 1,
+              "explanation": "Cu is the symbol for copper; Co is cobalt.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        }
+      ],
+      "status": "beta_draft_not_professionally_approved",
+      "prerequisite": "3369.01 mathematics foundations recommended"
+    },
+    {
+      "id": "3369.03",
+      "title": "Sources of Electricity",
+      "lessons": [
+        {
+          "id": "3369.03-01",
+          "title": "Batteries",
+          "spoken_script": "A battery converts stored chemical energy into electrical energy through electrochemical reactions.",
+          "visual_brief": "Battery and energy arrows.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-03-01-01",
+              "prompt": "What energy conversion happens in a discharging battery?",
+              "options": [
+                "Chemical to electrical",
+                "Sound to electrical"
+              ],
+              "correct_index": 0,
+              "explanation": "Batteries supply electrical energy from chemical reactions.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-03-01-02",
+              "prompt": "Check your understanding: What energy conversion happens in a discharging battery?",
+              "options": [
+                "Sound to electrical",
+                "Chemical to electrical"
+              ],
+              "correct_index": 1,
+              "explanation": "Batteries supply electrical energy from chemical reactions.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-03-01-03",
+              "prompt": "In a new virtual example: What energy conversion happens in a discharging battery?",
+              "options": [
+                "Chemical to electrical",
+                "Sound to electrical"
+              ],
+              "correct_index": 0,
+              "explanation": "Batteries supply electrical energy from chemical reactions.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-03-01-04",
+              "prompt": "After reviewing the diagram: What energy conversion happens in a discharging battery?",
+              "options": [
+                "Sound to electrical",
+                "Chemical to electrical"
+              ],
+              "correct_index": 1,
+              "explanation": "Batteries supply electrical energy from chemical reactions.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.03-02",
+          "title": "Generators",
+          "spoken_script": "A generator converts mechanical energy into electrical energy using electromagnetic induction.",
+          "visual_brief": "Magnet, coil and rotation arrows.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-03-02-01",
+              "prompt": "What input does a conventional rotating generator use?",
+              "options": [
+                "Mechanical motion",
+                "Only sunlight"
+              ],
+              "correct_index": 0,
+              "explanation": "Mechanical rotation supports electromagnetic induction.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-03-02-02",
+              "prompt": "Check your understanding: What input does a conventional rotating generator use?",
+              "options": [
+                "Only sunlight",
+                "Mechanical motion"
+              ],
+              "correct_index": 1,
+              "explanation": "Mechanical rotation supports electromagnetic induction.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-03-02-03",
+              "prompt": "In a new virtual example: What input does a conventional rotating generator use?",
+              "options": [
+                "Mechanical motion",
+                "Only sunlight"
+              ],
+              "correct_index": 0,
+              "explanation": "Mechanical rotation supports electromagnetic induction.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-03-02-04",
+              "prompt": "After reviewing the diagram: What input does a conventional rotating generator use?",
+              "options": [
+                "Only sunlight",
+                "Mechanical motion"
+              ],
+              "correct_index": 1,
+              "explanation": "Mechanical rotation supports electromagnetic induction.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.03-03",
+          "title": "Photovoltaics",
+          "spoken_script": "A photovoltaic cell converts incident light into electrical energy.",
+          "visual_brief": "Sunlight reaching PV cell.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-03-03-01",
+              "prompt": "Which input is needed for a photovoltaic cell to generate power?",
+              "options": [
+                "Light",
+                "Air pressure alone"
+              ],
+              "correct_index": 0,
+              "explanation": "Photovoltaic devices convert light to electrical energy.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-03-03-02",
+              "prompt": "Check your understanding: Which input is needed for a photovoltaic cell to generate power?",
+              "options": [
+                "Air pressure alone",
+                "Light"
+              ],
+              "correct_index": 1,
+              "explanation": "Photovoltaic devices convert light to electrical energy.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-03-03-03",
+              "prompt": "In a new virtual example: Which input is needed for a photovoltaic cell to generate power?",
+              "options": [
+                "Light",
+                "Air pressure alone"
+              ],
+              "correct_index": 0,
+              "explanation": "Photovoltaic devices convert light to electrical energy.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-03-03-04",
+              "prompt": "After reviewing the diagram: Which input is needed for a photovoltaic cell to generate power?",
+              "options": [
+                "Air pressure alone",
+                "Light"
+              ],
+              "correct_index": 1,
+              "explanation": "Photovoltaic devices convert light to electrical energy.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.03-04",
+          "title": "Thermoelectric sources",
+          "spoken_script": "A thermoelectric generator can produce voltage from a temperature difference through the Seebeck effect.",
+          "visual_brief": "Hot and cold junctions.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-03-04-01",
+              "prompt": "What is needed for thermoelectric generation?",
+              "options": [
+                "Temperature difference",
+                "Identical temperatures everywhere"
+              ],
+              "correct_index": 0,
+              "explanation": "A temperature gradient is the driving condition.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-03-04-02",
+              "prompt": "Check your understanding: What is needed for thermoelectric generation?",
+              "options": [
+                "Identical temperatures everywhere",
+                "Temperature difference"
+              ],
+              "correct_index": 1,
+              "explanation": "A temperature gradient is the driving condition.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-03-04-03",
+              "prompt": "In a new virtual example: What is needed for thermoelectric generation?",
+              "options": [
+                "Temperature difference",
+                "Identical temperatures everywhere"
+              ],
+              "correct_index": 0,
+              "explanation": "A temperature gradient is the driving condition.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-03-04-04",
+              "prompt": "After reviewing the diagram: What is needed for thermoelectric generation?",
+              "options": [
+                "Identical temperatures everywhere",
+                "Temperature difference"
+              ],
+              "correct_index": 1,
+              "explanation": "A temperature gradient is the driving condition.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.03-05",
+          "title": "Piezoelectric sources",
+          "spoken_script": "Some materials generate electric charge when mechanically stressed. This is the piezoelectric effect.",
+          "visual_brief": "Pressed crystal with charge markers.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-03-05-01",
+              "prompt": "What can generate charge in a piezoelectric material?",
+              "options": [
+                "Mechanical pressure",
+                "A painted colour"
+              ],
+              "correct_index": 0,
+              "explanation": "Mechanical stress can produce charge separation.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-03-05-02",
+              "prompt": "Check your understanding: What can generate charge in a piezoelectric material?",
+              "options": [
+                "A painted colour",
+                "Mechanical pressure"
+              ],
+              "correct_index": 1,
+              "explanation": "Mechanical stress can produce charge separation.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-03-05-03",
+              "prompt": "In a new virtual example: What can generate charge in a piezoelectric material?",
+              "options": [
+                "Mechanical pressure",
+                "A painted colour"
+              ],
+              "correct_index": 0,
+              "explanation": "Mechanical stress can produce charge separation.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-03-05-04",
+              "prompt": "After reviewing the diagram: What can generate charge in a piezoelectric material?",
+              "options": [
+                "A painted colour",
+                "Mechanical pressure"
+              ],
+              "correct_index": 1,
+              "explanation": "Mechanical stress can produce charge separation.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        }
+      ],
+      "status": "beta_draft_not_professionally_approved",
+      "prerequisite": "3369.01 mathematics foundations recommended"
+    },
+    {
+      "id": "3369.04",
+      "title": "Resistors and Colour Coding",
+      "lessons": [
+        {
+          "id": "3369.04-01",
+          "title": "Resistance",
+          "spoken_script": "Resistance describes how strongly a component opposes current. Its SI unit is the ohm.",
+          "visual_brief": "Resistor symbol and Ω label.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-04-01-01",
+              "prompt": "Which unit measures resistance?",
+              "options": [
+                "Ohm (Ω)",
+                "Ampere (A)"
+              ],
+              "correct_index": 0,
+              "explanation": "Resistance is measured in ohms.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-04-01-02",
+              "prompt": "Check your understanding: Which unit measures resistance?",
+              "options": [
+                "Ampere (A)",
+                "Ohm (Ω)"
+              ],
+              "correct_index": 1,
+              "explanation": "Resistance is measured in ohms.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-04-01-03",
+              "prompt": "In a new virtual example: Which unit measures resistance?",
+              "options": [
+                "Ohm (Ω)",
+                "Ampere (A)"
+              ],
+              "correct_index": 0,
+              "explanation": "Resistance is measured in ohms.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-04-01-04",
+              "prompt": "After reviewing the diagram: Which unit measures resistance?",
+              "options": [
+                "Ampere (A)",
+                "Ohm (Ω)"
+              ],
+              "correct_index": 1,
+              "explanation": "Resistance is measured in ohms.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.04-02",
+          "title": "Colour bands",
+          "spoken_script": "In a standard four-band resistor, the first two bands give digits, the third is a multiplier and the fourth gives tolerance.",
+          "visual_brief": "Four-band resistor with numbered band positions.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-04-02-01",
+              "prompt": "What does the third band indicate on a standard four-band resistor?",
+              "options": [
+                "Multiplier",
+                "Current direction"
+              ],
+              "correct_index": 0,
+              "explanation": "The third band sets the power-of-ten multiplier.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-04-02-02",
+              "prompt": "Check your understanding: What does the third band indicate on a standard four-band resistor?",
+              "options": [
+                "Current direction",
+                "Multiplier"
+              ],
+              "correct_index": 1,
+              "explanation": "The third band sets the power-of-ten multiplier.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-04-02-03",
+              "prompt": "In a new virtual example: What does the third band indicate on a standard four-band resistor?",
+              "options": [
+                "Multiplier",
+                "Current direction"
+              ],
+              "correct_index": 0,
+              "explanation": "The third band sets the power-of-ten multiplier.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-04-02-04",
+              "prompt": "After reviewing the diagram: What does the third band indicate on a standard four-band resistor?",
+              "options": [
+                "Current direction",
+                "Multiplier"
+              ],
+              "correct_index": 1,
+              "explanation": "The third band sets the power-of-ten multiplier.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.04-03",
+          "title": "Tolerance",
+          "spoken_script": "A 100 Ω resistor with ±5% tolerance has a nominal range of 95 Ω to 105 Ω.",
+          "visual_brief": "Number line from 95 to 105 Ω.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-04-03-01",
+              "prompt": "What is the minimum value of a 100 Ω ±5% resistor?",
+              "options": [
+                "95 Ω",
+                "90 Ω"
+              ],
+              "correct_index": 0,
+              "explanation": "Five percent of 100 is 5; 100 − 5 = 95 Ω.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-04-03-02",
+              "prompt": "Check your understanding: What is the minimum value of a 100 Ω ±5% resistor?",
+              "options": [
+                "90 Ω",
+                "95 Ω"
+              ],
+              "correct_index": 1,
+              "explanation": "Five percent of 100 is 5; 100 − 5 = 95 Ω.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-04-03-03",
+              "prompt": "In a new virtual example: What is the minimum value of a 100 Ω ±5% resistor?",
+              "options": [
+                "95 Ω",
+                "90 Ω"
+              ],
+              "correct_index": 0,
+              "explanation": "Five percent of 100 is 5; 100 − 5 = 95 Ω.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-04-03-04",
+              "prompt": "After reviewing the diagram: What is the minimum value of a 100 Ω ±5% resistor?",
+              "options": [
+                "90 Ω",
+                "95 Ω"
+              ],
+              "correct_index": 1,
+              "explanation": "Five percent of 100 is 5; 100 − 5 = 95 Ω.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.04-04",
+          "title": "Power rating",
+          "spoken_script": "A resistor power rating limits how much power it can dissipate under specified conditions.",
+          "visual_brief": "Compare 0.25 W and 1 W labels.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-04-04-01",
+              "prompt": "Which unit is used for a resistor power rating?",
+              "options": [
+                "Watt (W)",
+                "Volt (V)"
+              ],
+              "correct_index": 0,
+              "explanation": "Resistor power ratings are specified in watts.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-04-04-02",
+              "prompt": "Check your understanding: Which unit is used for a resistor power rating?",
+              "options": [
+                "Volt (V)",
+                "Watt (W)"
+              ],
+              "correct_index": 1,
+              "explanation": "Resistor power ratings are specified in watts.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-04-04-03",
+              "prompt": "In a new virtual example: Which unit is used for a resistor power rating?",
+              "options": [
+                "Watt (W)",
+                "Volt (V)"
+              ],
+              "correct_index": 0,
+              "explanation": "Resistor power ratings are specified in watts.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-04-04-04",
+              "prompt": "After reviewing the diagram: Which unit is used for a resistor power rating?",
+              "options": [
+                "Volt (V)",
+                "Watt (W)"
+              ],
+              "correct_index": 1,
+              "explanation": "Resistor power ratings are specified in watts.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.04-05",
+          "title": "Construction",
+          "spoken_script": "Fixed resistors may use metal film, carbon film or wirewound construction; properties vary by type.",
+          "visual_brief": "Three resistor construction cards.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-04-05-01",
+              "prompt": "Which is a resistor construction type?",
+              "options": [
+                "Metal film",
+                "Photovoltaic cell"
+              ],
+              "correct_index": 0,
+              "explanation": "Metal film is a common fixed-resistor construction.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-04-05-02",
+              "prompt": "Check your understanding: Which is a resistor construction type?",
+              "options": [
+                "Photovoltaic cell",
+                "Metal film"
+              ],
+              "correct_index": 1,
+              "explanation": "Metal film is a common fixed-resistor construction.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-04-05-03",
+              "prompt": "In a new virtual example: Which is a resistor construction type?",
+              "options": [
+                "Metal film",
+                "Photovoltaic cell"
+              ],
+              "correct_index": 0,
+              "explanation": "Metal film is a common fixed-resistor construction.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-04-05-04",
+              "prompt": "After reviewing the diagram: Which is a resistor construction type?",
+              "options": [
+                "Photovoltaic cell",
+                "Metal film"
+              ],
+              "correct_index": 1,
+              "explanation": "Metal film is a common fixed-resistor construction.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        }
+      ],
+      "status": "beta_draft_not_professionally_approved",
+      "prerequisite": "3369.01 mathematics foundations recommended"
+    },
+    {
+      "id": "3369.05",
+      "title": "Basic Electrical Circuits",
+      "lessons": [
+        {
+          "id": "3369.05-01",
+          "title": "Complete path",
+          "spoken_script": "A simple circuit needs an energy source, conducting path and load, with a complete return path for sustained current.",
+          "visual_brief": "Source-switch-lamp loop, open/closed comparison.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-05-01-01",
+              "prompt": "What happens when the only current path opens?",
+              "options": [
+                "Current in that path stops",
+                "Current always doubles"
+              ],
+              "correct_index": 0,
+              "explanation": "An open path interrupts current through that branch.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-05-01-02",
+              "prompt": "Check your understanding: What happens when the only current path opens?",
+              "options": [
+                "Current always doubles",
+                "Current in that path stops"
+              ],
+              "correct_index": 1,
+              "explanation": "An open path interrupts current through that branch.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-05-01-03",
+              "prompt": "In a new virtual example: What happens when the only current path opens?",
+              "options": [
+                "Current in that path stops",
+                "Current always doubles"
+              ],
+              "correct_index": 0,
+              "explanation": "An open path interrupts current through that branch.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-05-01-04",
+              "prompt": "After reviewing the diagram: What happens when the only current path opens?",
+              "options": [
+                "Current always doubles",
+                "Current in that path stops"
+              ],
+              "correct_index": 1,
+              "explanation": "An open path interrupts current through that branch.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.05-02",
+          "title": "Voltage",
+          "spoken_script": "Voltage is electric potential difference between two points. It is measured in volts.",
+          "visual_brief": "Two probe markers across a virtual load.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-05-02-01",
+              "prompt": "Voltage is measured between how many points?",
+              "options": [
+                "Two points",
+                "Only one point"
+              ],
+              "correct_index": 0,
+              "explanation": "Potential difference compares two points.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-05-02-02",
+              "prompt": "Check your understanding: Voltage is measured between how many points?",
+              "options": [
+                "Only one point",
+                "Two points"
+              ],
+              "correct_index": 1,
+              "explanation": "Potential difference compares two points.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-05-02-03",
+              "prompt": "In a new virtual example: Voltage is measured between how many points?",
+              "options": [
+                "Two points",
+                "Only one point"
+              ],
+              "correct_index": 0,
+              "explanation": "Potential difference compares two points.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-05-02-04",
+              "prompt": "After reviewing the diagram: Voltage is measured between how many points?",
+              "options": [
+                "Only one point",
+                "Two points"
+              ],
+              "correct_index": 1,
+              "explanation": "Potential difference compares two points.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.05-03",
+          "title": "Current",
+          "spoken_script": "Electric current is the rate of charge flow. Its SI unit is the ampere.",
+          "visual_brief": "Moving charge dots and A label.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-05-03-01",
+              "prompt": "Which unit measures electric current?",
+              "options": [
+                "Ampere",
+                "Ohm"
+              ],
+              "correct_index": 0,
+              "explanation": "Current is measured in amperes.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-05-03-02",
+              "prompt": "Check your understanding: Which unit measures electric current?",
+              "options": [
+                "Ohm",
+                "Ampere"
+              ],
+              "correct_index": 1,
+              "explanation": "Current is measured in amperes.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-05-03-03",
+              "prompt": "In a new virtual example: Which unit measures electric current?",
+              "options": [
+                "Ampere",
+                "Ohm"
+              ],
+              "correct_index": 0,
+              "explanation": "Current is measured in amperes.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-05-03-04",
+              "prompt": "After reviewing the diagram: Which unit measures electric current?",
+              "options": [
+                "Ohm",
+                "Ampere"
+              ],
+              "correct_index": 1,
+              "explanation": "Current is measured in amperes.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.05-04",
+          "title": "Ohm law",
+          "spoken_script": "For an ideal ohmic resistor, current equals voltage divided by resistance: I = V/R.",
+          "visual_brief": "V, R and I formula tiles.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-05-04-01",
+              "prompt": "An ideal 12 V source across 6 Ω gives what current?",
+              "options": [
+                "2 A",
+                "72 A"
+              ],
+              "correct_index": 0,
+              "explanation": "I = 12/6 = 2 A.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-05-04-02",
+              "prompt": "Check your understanding: An ideal 12 V source across 6 Ω gives what current?",
+              "options": [
+                "72 A",
+                "2 A"
+              ],
+              "correct_index": 1,
+              "explanation": "I = 12/6 = 2 A.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-05-04-03",
+              "prompt": "In a new virtual example: An ideal 12 V source across 6 Ω gives what current?",
+              "options": [
+                "2 A",
+                "72 A"
+              ],
+              "correct_index": 0,
+              "explanation": "I = 12/6 = 2 A.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-05-04-04",
+              "prompt": "After reviewing the diagram: An ideal 12 V source across 6 Ω gives what current?",
+              "options": [
+                "72 A",
+                "2 A"
+              ],
+              "correct_index": 1,
+              "explanation": "I = 12/6 = 2 A.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.05-05",
+          "title": "Power",
+          "spoken_script": "For DC circuits, electrical power is P = V × I.",
+          "visual_brief": "Two quantities entering a watt meter.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-05-05-01",
+              "prompt": "A 6 V virtual load at 2 A consumes what power?",
+              "options": [
+                "12 W",
+                "3 W"
+              ],
+              "correct_index": 0,
+              "explanation": "P = 6 × 2 = 12 W.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-05-05-02",
+              "prompt": "Check your understanding: A 6 V virtual load at 2 A consumes what power?",
+              "options": [
+                "3 W",
+                "12 W"
+              ],
+              "correct_index": 1,
+              "explanation": "P = 6 × 2 = 12 W.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-05-05-03",
+              "prompt": "In a new virtual example: A 6 V virtual load at 2 A consumes what power?",
+              "options": [
+                "12 W",
+                "3 W"
+              ],
+              "correct_index": 0,
+              "explanation": "P = 6 × 2 = 12 W.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-05-05-04",
+              "prompt": "After reviewing the diagram: A 6 V virtual load at 2 A consumes what power?",
+              "options": [
+                "3 W",
+                "12 W"
+              ],
+              "correct_index": 1,
+              "explanation": "P = 6 × 2 = 12 W.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        }
+      ],
+      "status": "beta_draft_not_professionally_approved",
+      "prerequisite": "3369.01 mathematics foundations recommended"
+    },
+    {
+      "id": "3369.06",
+      "title": "DC Circuit Theory",
+      "lessons": [
+        {
+          "id": "3369.06-01",
+          "title": "Series",
+          "spoken_script": "In a series circuit, the same current flows through all components in the single path.",
+          "visual_brief": "Single current path and two resistors.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-06-01-01",
+              "prompt": "Two 4 Ω resistors in series have what total resistance?",
+              "options": [
+                "8 Ω",
+                "2 Ω"
+              ],
+              "correct_index": 0,
+              "explanation": "Series resistances add: 4 + 4 = 8 Ω.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-06-01-02",
+              "prompt": "Check your understanding: Two 4 Ω resistors in series have what total resistance?",
+              "options": [
+                "2 Ω",
+                "8 Ω"
+              ],
+              "correct_index": 1,
+              "explanation": "Series resistances add: 4 + 4 = 8 Ω.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-06-01-03",
+              "prompt": "In a new virtual example: Two 4 Ω resistors in series have what total resistance?",
+              "options": [
+                "8 Ω",
+                "2 Ω"
+              ],
+              "correct_index": 0,
+              "explanation": "Series resistances add: 4 + 4 = 8 Ω.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-06-01-04",
+              "prompt": "After reviewing the diagram: Two 4 Ω resistors in series have what total resistance?",
+              "options": [
+                "2 Ω",
+                "8 Ω"
+              ],
+              "correct_index": 1,
+              "explanation": "Series resistances add: 4 + 4 = 8 Ω.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.06-02",
+          "title": "Parallel",
+          "spoken_script": "In a parallel circuit, each branch has the same voltage across its endpoints.",
+          "visual_brief": "Two branches with matching voltage labels.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-06-02-01",
+              "prompt": "Two 6 Ω resistors in parallel have what equivalent resistance?",
+              "options": [
+                "3 Ω",
+                "12 Ω"
+              ],
+              "correct_index": 0,
+              "explanation": "1/R = 1/6 + 1/6; R = 3 Ω.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-06-02-02",
+              "prompt": "Check your understanding: Two 6 Ω resistors in parallel have what equivalent resistance?",
+              "options": [
+                "12 Ω",
+                "3 Ω"
+              ],
+              "correct_index": 1,
+              "explanation": "1/R = 1/6 + 1/6; R = 3 Ω.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-06-02-03",
+              "prompt": "In a new virtual example: Two 6 Ω resistors in parallel have what equivalent resistance?",
+              "options": [
+                "3 Ω",
+                "12 Ω"
+              ],
+              "correct_index": 0,
+              "explanation": "1/R = 1/6 + 1/6; R = 3 Ω.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-06-02-04",
+              "prompt": "After reviewing the diagram: Two 6 Ω resistors in parallel have what equivalent resistance?",
+              "options": [
+                "12 Ω",
+                "3 Ω"
+              ],
+              "correct_index": 1,
+              "explanation": "1/R = 1/6 + 1/6; R = 3 Ω.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.06-03",
+          "title": "Kirchhoff current law",
+          "spoken_script": "At a junction, total current entering equals total current leaving, reflecting charge conservation.",
+          "visual_brief": "Junction with incoming and outgoing arrows.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-06-03-01",
+              "prompt": "If 5 A enters and 2 A leaves one branch, how much leaves the other?",
+              "options": [
+                "3 A",
+                "7 A"
+              ],
+              "correct_index": 0,
+              "explanation": "5 = 2 + 3 A.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-06-03-02",
+              "prompt": "Check your understanding: If 5 A enters and 2 A leaves one branch, how much leaves the other?",
+              "options": [
+                "7 A",
+                "3 A"
+              ],
+              "correct_index": 1,
+              "explanation": "5 = 2 + 3 A.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-06-03-03",
+              "prompt": "In a new virtual example: If 5 A enters and 2 A leaves one branch, how much leaves the other?",
+              "options": [
+                "3 A",
+                "7 A"
+              ],
+              "correct_index": 0,
+              "explanation": "5 = 2 + 3 A.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-06-03-04",
+              "prompt": "After reviewing the diagram: If 5 A enters and 2 A leaves one branch, how much leaves the other?",
+              "options": [
+                "7 A",
+                "3 A"
+              ],
+              "correct_index": 1,
+              "explanation": "5 = 2 + 3 A.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.06-04",
+          "title": "Kirchhoff voltage law",
+          "spoken_script": "Around a closed loop, the algebraic sum of voltage changes is zero.",
+          "visual_brief": "Loop with 12 V source and voltage drops.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-06-04-01",
+              "prompt": "A 12 V source supplies two series drops; one is 5 V. What is the other?",
+              "options": [
+                "7 V",
+                "17 V"
+              ],
+              "correct_index": 0,
+              "explanation": "12 − 5 − 7 = 0 V.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-06-04-02",
+              "prompt": "Check your understanding: A 12 V source supplies two series drops; one is 5 V. What is the other?",
+              "options": [
+                "17 V",
+                "7 V"
+              ],
+              "correct_index": 1,
+              "explanation": "12 − 5 − 7 = 0 V.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-06-04-03",
+              "prompt": "In a new virtual example: A 12 V source supplies two series drops; one is 5 V. What is the other?",
+              "options": [
+                "7 V",
+                "17 V"
+              ],
+              "correct_index": 0,
+              "explanation": "12 − 5 − 7 = 0 V.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-06-04-04",
+              "prompt": "After reviewing the diagram: A 12 V source supplies two series drops; one is 5 V. What is the other?",
+              "options": [
+                "17 V",
+                "7 V"
+              ],
+              "correct_index": 1,
+              "explanation": "12 − 5 − 7 = 0 V.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.06-05",
+          "title": "Combination and power",
+          "spoken_script": "Series-parallel networks can be reduced in stages. Total supplied power equals total dissipated power in an ideal steady circuit.",
+          "visual_brief": "Nested circuit branches and watt total.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-06-05-01",
+              "prompt": "A 12 V ideal source supplies 2 A. What total power is delivered?",
+              "options": [
+                "24 W",
+                "6 W"
+              ],
+              "correct_index": 0,
+              "explanation": "P = 12 × 2 = 24 W.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-06-05-02",
+              "prompt": "Check your understanding: A 12 V ideal source supplies 2 A. What total power is delivered?",
+              "options": [
+                "6 W",
+                "24 W"
+              ],
+              "correct_index": 1,
+              "explanation": "P = 12 × 2 = 24 W.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-06-05-03",
+              "prompt": "In a new virtual example: A 12 V ideal source supplies 2 A. What total power is delivered?",
+              "options": [
+                "24 W",
+                "6 W"
+              ],
+              "correct_index": 0,
+              "explanation": "P = 12 × 2 = 24 W.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-06-05-04",
+              "prompt": "After reviewing the diagram: A 12 V ideal source supplies 2 A. What total power is delivered?",
+              "options": [
+                "6 W",
+                "24 W"
+              ],
+              "correct_index": 1,
+              "explanation": "P = 12 × 2 = 24 W.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.06-06",
+          "title": "Line loss",
+          "spoken_script": "A resistive distribution line loses power as heat: P_loss = I²R.",
+          "visual_brief": "Virtual line resistance and heat icon.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-06-06-01",
+              "prompt": "At 2 A through a 1 Ω line, what is the loss?",
+              "options": [
+                "4 W",
+                "2 W"
+              ],
+              "correct_index": 0,
+              "explanation": "2² × 1 = 4 W.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 6
+            },
+            {
+              "id": "HE-3369-06-06-02",
+              "prompt": "Check your understanding: At 2 A through a 1 Ω line, what is the loss?",
+              "options": [
+                "2 W",
+                "4 W"
+              ],
+              "correct_index": 1,
+              "explanation": "2² × 1 = 4 W.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 6
+            },
+            {
+              "id": "HE-3369-06-06-03",
+              "prompt": "In a new virtual example: At 2 A through a 1 Ω line, what is the loss?",
+              "options": [
+                "4 W",
+                "2 W"
+              ],
+              "correct_index": 0,
+              "explanation": "2² × 1 = 4 W.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 6
+            },
+            {
+              "id": "HE-3369-06-06-04",
+              "prompt": "After reviewing the diagram: At 2 A through a 1 Ω line, what is the loss?",
+              "options": [
+                "2 W",
+                "4 W"
+              ],
+              "correct_index": 1,
+              "explanation": "2² × 1 = 4 W.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 6
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.06-07",
+          "title": "Efficiency",
+          "spoken_script": "Efficiency equals useful output power divided by input power, multiplied by 100%.",
+          "visual_brief": "Input/output energy bars.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-06-07-01",
+              "prompt": "If 90 W reaches the load from 100 W input, efficiency is?",
+              "options": [
+                "90%",
+                "110%"
+              ],
+              "correct_index": 0,
+              "explanation": "90/100 × 100 = 90%.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 7
+            },
+            {
+              "id": "HE-3369-06-07-02",
+              "prompt": "Check your understanding: If 90 W reaches the load from 100 W input, efficiency is?",
+              "options": [
+                "110%",
+                "90%"
+              ],
+              "correct_index": 1,
+              "explanation": "90/100 × 100 = 90%.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 7
+            },
+            {
+              "id": "HE-3369-06-07-03",
+              "prompt": "In a new virtual example: If 90 W reaches the load from 100 W input, efficiency is?",
+              "options": [
+                "90%",
+                "110%"
+              ],
+              "correct_index": 0,
+              "explanation": "90/100 × 100 = 90%.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 7
+            },
+            {
+              "id": "HE-3369-06-07-04",
+              "prompt": "After reviewing the diagram: If 90 W reaches the load from 100 W input, efficiency is?",
+              "options": [
+                "110%",
+                "90%"
+              ],
+              "correct_index": 1,
+              "explanation": "90/100 × 100 = 90%.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 7
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.06-08",
+          "title": "Balanced and faulted systems",
+          "spoken_script": "Balanced loads share electrical demand symmetrically; unbalanced and faulted conditions require separate analysis. Real faults can be dangerous.",
+          "visual_brief": "Safe simulated three-wire load comparison.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-06-08-01",
+              "prompt": "Should an apprentice create a real fault to test a circuit?",
+              "options": [
+                "No",
+                "Yes"
+              ],
+              "correct_index": 0,
+              "explanation": "Faults must be studied virtually or under approved professional procedures.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 8
+            },
+            {
+              "id": "HE-3369-06-08-02",
+              "prompt": "Check your understanding: Should an apprentice create a real fault to test a circuit?",
+              "options": [
+                "Yes",
+                "No"
+              ],
+              "correct_index": 1,
+              "explanation": "Faults must be studied virtually or under approved professional procedures.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 8
+            },
+            {
+              "id": "HE-3369-06-08-03",
+              "prompt": "In a new virtual example: Should an apprentice create a real fault to test a circuit?",
+              "options": [
+                "No",
+                "Yes"
+              ],
+              "correct_index": 0,
+              "explanation": "Faults must be studied virtually or under approved professional procedures.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 8
+            },
+            {
+              "id": "HE-3369-06-08-04",
+              "prompt": "After reviewing the diagram: Should an apprentice create a real fault to test a circuit?",
+              "options": [
+                "Yes",
+                "No"
+              ],
+              "correct_index": 1,
+              "explanation": "Faults must be studied virtually or under approved professional procedures.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 8
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        }
+      ],
+      "status": "beta_draft_not_professionally_approved",
+      "prerequisite": "3369.01 mathematics foundations recommended"
+    },
+    {
+      "id": "3369.07",
+      "title": "Electrical Measurements",
+      "lessons": [
+        {
+          "id": "3369.07-01",
+          "title": "Voltage measurement",
+          "spoken_script": "Voltage is measured between two points. A voltmeter is connected across the element in a circuit model.",
+          "visual_brief": "Virtual meter across a resistor.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-07-01-01",
+              "prompt": "In a virtual circuit, a voltmeter is placed how?",
+              "options": [
+                "Across two points",
+                "In place of the only conductor"
+              ],
+              "correct_index": 0,
+              "explanation": "A voltmeter measures potential difference between points.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-07-01-02",
+              "prompt": "Check your understanding: In a virtual circuit, a voltmeter is placed how?",
+              "options": [
+                "In place of the only conductor",
+                "Across two points"
+              ],
+              "correct_index": 1,
+              "explanation": "A voltmeter measures potential difference between points.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-07-01-03",
+              "prompt": "In a new virtual example: In a virtual circuit, a voltmeter is placed how?",
+              "options": [
+                "Across two points",
+                "In place of the only conductor"
+              ],
+              "correct_index": 0,
+              "explanation": "A voltmeter measures potential difference between points.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-07-01-04",
+              "prompt": "After reviewing the diagram: In a virtual circuit, a voltmeter is placed how?",
+              "options": [
+                "In place of the only conductor",
+                "Across two points"
+              ],
+              "correct_index": 1,
+              "explanation": "A voltmeter measures potential difference between points.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.07-02",
+          "title": "Current measurement",
+          "spoken_script": "A current measurement requires an appropriate meter configuration in the current path; incorrect setup can create a hazard.",
+          "visual_brief": "Virtual series meter and warning on wrong position.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-07-02-01",
+              "prompt": "Can an ammeter be connected across a supply like a voltmeter?",
+              "options": [
+                "No",
+                "Yes"
+              ],
+              "correct_index": 0,
+              "explanation": "An ammeter may provide a low-resistance path; incorrect connection can be hazardous.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-07-02-02",
+              "prompt": "Check your understanding: Can an ammeter be connected across a supply like a voltmeter?",
+              "options": [
+                "Yes",
+                "No"
+              ],
+              "correct_index": 1,
+              "explanation": "An ammeter may provide a low-resistance path; incorrect connection can be hazardous.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-07-02-03",
+              "prompt": "In a new virtual example: Can an ammeter be connected across a supply like a voltmeter?",
+              "options": [
+                "No",
+                "Yes"
+              ],
+              "correct_index": 0,
+              "explanation": "An ammeter may provide a low-resistance path; incorrect connection can be hazardous.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-07-02-04",
+              "prompt": "After reviewing the diagram: Can an ammeter be connected across a supply like a voltmeter?",
+              "options": [
+                "Yes",
+                "No"
+              ],
+              "correct_index": 1,
+              "explanation": "An ammeter may provide a low-resistance path; incorrect connection can be hazardous.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.07-03",
+          "title": "Resistance measurement",
+          "spoken_script": "Resistance measurement normally requires a de-energized, appropriately isolated circuit and awareness of parallel paths.",
+          "visual_brief": "Meter Ω mode with de-energized indicator.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-07-03-01",
+              "prompt": "Should resistance mode be used on an energized circuit?",
+              "options": [
+                "No",
+                "Yes"
+              ],
+              "correct_index": 0,
+              "explanation": "Resistance testing on energized circuits is unsafe and can damage equipment.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-07-03-02",
+              "prompt": "Check your understanding: Should resistance mode be used on an energized circuit?",
+              "options": [
+                "Yes",
+                "No"
+              ],
+              "correct_index": 1,
+              "explanation": "Resistance testing on energized circuits is unsafe and can damage equipment.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-07-03-03",
+              "prompt": "In a new virtual example: Should resistance mode be used on an energized circuit?",
+              "options": [
+                "No",
+                "Yes"
+              ],
+              "correct_index": 0,
+              "explanation": "Resistance testing on energized circuits is unsafe and can damage equipment.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-07-03-04",
+              "prompt": "After reviewing the diagram: Should resistance mode be used on an energized circuit?",
+              "options": [
+                "Yes",
+                "No"
+              ],
+              "correct_index": 1,
+              "explanation": "Resistance testing on energized circuits is unsafe and can damage equipment.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.07-04",
+          "title": "Units and range",
+          "spoken_script": "Select a suitable instrument, category rating, range and leads following approved procedures.",
+          "visual_brief": "Meter display changing A to mA.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-07-04-01",
+              "prompt": "A reading of 0.5 A equals how many mA?",
+              "options": [
+                "500 mA",
+                "5 mA"
+              ],
+              "correct_index": 0,
+              "explanation": "0.5 × 1000 = 500 mA.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-07-04-02",
+              "prompt": "Check your understanding: A reading of 0.5 A equals how many mA?",
+              "options": [
+                "5 mA",
+                "500 mA"
+              ],
+              "correct_index": 1,
+              "explanation": "0.5 × 1000 = 500 mA.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-07-04-03",
+              "prompt": "In a new virtual example: A reading of 0.5 A equals how many mA?",
+              "options": [
+                "500 mA",
+                "5 mA"
+              ],
+              "correct_index": 0,
+              "explanation": "0.5 × 1000 = 500 mA.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-07-04-04",
+              "prompt": "After reviewing the diagram: A reading of 0.5 A equals how many mA?",
+              "options": [
+                "5 mA",
+                "500 mA"
+              ],
+              "correct_index": 1,
+              "explanation": "0.5 × 1000 = 500 mA.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.07-05",
+          "title": "Power measurement",
+          "spoken_script": "In a virtual DC circuit, power can be calculated from measured voltage and current: P = VI.",
+          "visual_brief": "Voltage and current displays feeding power label.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-07-05-01",
+              "prompt": "A virtual 10 V load draws 3 A. Power is?",
+              "options": [
+                "30 W",
+                "13 W"
+              ],
+              "correct_index": 0,
+              "explanation": "10 × 3 = 30 W.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-07-05-02",
+              "prompt": "Check your understanding: A virtual 10 V load draws 3 A. Power is?",
+              "options": [
+                "13 W",
+                "30 W"
+              ],
+              "correct_index": 1,
+              "explanation": "10 × 3 = 30 W.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-07-05-03",
+              "prompt": "In a new virtual example: A virtual 10 V load draws 3 A. Power is?",
+              "options": [
+                "30 W",
+                "13 W"
+              ],
+              "correct_index": 0,
+              "explanation": "10 × 3 = 30 W.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-07-05-04",
+              "prompt": "After reviewing the diagram: A virtual 10 V load draws 3 A. Power is?",
+              "options": [
+                "13 W",
+                "30 W"
+              ],
+              "correct_index": 1,
+              "explanation": "10 × 3 = 30 W.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        }
+      ],
+      "status": "beta_draft_not_professionally_approved",
+      "prerequisite": "3369.01 mathematics foundations recommended"
+    },
+    {
+      "id": "3369.08",
+      "title": "Circuit Construction",
+      "lessons": [
+        {
+          "id": "3369.08-01",
+          "title": "Identify components",
+          "spoken_script": "Before constructing a virtual circuit, identify the source, load, conductors and switch.",
+          "visual_brief": "Four component tiles with labels.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-08-01-01",
+              "prompt": "Which component supplies electrical energy in a simple circuit?",
+              "options": [
+                "Source",
+                "Open switch"
+              ],
+              "correct_index": 0,
+              "explanation": "The source provides electrical energy.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-08-01-02",
+              "prompt": "Check your understanding: Which component supplies electrical energy in a simple circuit?",
+              "options": [
+                "Open switch",
+                "Source"
+              ],
+              "correct_index": 1,
+              "explanation": "The source provides electrical energy.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-08-01-03",
+              "prompt": "In a new virtual example: Which component supplies electrical energy in a simple circuit?",
+              "options": [
+                "Source",
+                "Open switch"
+              ],
+              "correct_index": 0,
+              "explanation": "The source provides electrical energy.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-08-01-04",
+              "prompt": "After reviewing the diagram: Which component supplies electrical energy in a simple circuit?",
+              "options": [
+                "Open switch",
+                "Source"
+              ],
+              "correct_index": 1,
+              "explanation": "The source provides electrical energy.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.08-02",
+          "title": "Virtual series build",
+          "spoken_script": "Connect virtual resistors in a single path and predict total resistance.",
+          "visual_brief": "Snap-together series circuit.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-08-02-01",
+              "prompt": "Two 3 Ω virtual resistors in series equal?",
+              "options": [
+                "6 Ω",
+                "1.5 Ω"
+              ],
+              "correct_index": 0,
+              "explanation": "3 + 3 = 6 Ω.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-08-02-02",
+              "prompt": "Check your understanding: Two 3 Ω virtual resistors in series equal?",
+              "options": [
+                "1.5 Ω",
+                "6 Ω"
+              ],
+              "correct_index": 1,
+              "explanation": "3 + 3 = 6 Ω.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-08-02-03",
+              "prompt": "In a new virtual example: Two 3 Ω virtual resistors in series equal?",
+              "options": [
+                "6 Ω",
+                "1.5 Ω"
+              ],
+              "correct_index": 0,
+              "explanation": "3 + 3 = 6 Ω.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-08-02-04",
+              "prompt": "After reviewing the diagram: Two 3 Ω virtual resistors in series equal?",
+              "options": [
+                "1.5 Ω",
+                "6 Ω"
+              ],
+              "correct_index": 1,
+              "explanation": "3 + 3 = 6 Ω.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.08-03",
+          "title": "Virtual parallel build",
+          "spoken_script": "Connect virtual resistors between the same two nodes and predict equivalent resistance.",
+          "visual_brief": "Snap-together two-branch circuit.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-08-03-01",
+              "prompt": "Two 4 Ω virtual resistors in parallel equal?",
+              "options": [
+                "2 Ω",
+                "8 Ω"
+              ],
+              "correct_index": 0,
+              "explanation": "1/R = 1/4 + 1/4; R = 2 Ω.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-08-03-02",
+              "prompt": "Check your understanding: Two 4 Ω virtual resistors in parallel equal?",
+              "options": [
+                "8 Ω",
+                "2 Ω"
+              ],
+              "correct_index": 1,
+              "explanation": "1/R = 1/4 + 1/4; R = 2 Ω.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-08-03-03",
+              "prompt": "In a new virtual example: Two 4 Ω virtual resistors in parallel equal?",
+              "options": [
+                "2 Ω",
+                "8 Ω"
+              ],
+              "correct_index": 0,
+              "explanation": "1/R = 1/4 + 1/4; R = 2 Ω.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-08-03-04",
+              "prompt": "After reviewing the diagram: Two 4 Ω virtual resistors in parallel equal?",
+              "options": [
+                "8 Ω",
+                "2 Ω"
+              ],
+              "correct_index": 1,
+              "explanation": "1/R = 1/4 + 1/4; R = 2 Ω.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.08-04",
+          "title": "Virtual combination build",
+          "spoken_script": "Build a simulated series-parallel network, then reduce it one group at a time.",
+          "visual_brief": "Nested branch highlighted then collapsed.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-08-04-01",
+              "prompt": "A 2 Ω resistor in series with two 4 Ω parallel resistors totals?",
+              "options": [
+                "4 Ω",
+                "10 Ω"
+              ],
+              "correct_index": 0,
+              "explanation": "4 Ω || 4 Ω = 2 Ω; plus 2 Ω = 4 Ω.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-08-04-02",
+              "prompt": "Check your understanding: A 2 Ω resistor in series with two 4 Ω parallel resistors totals?",
+              "options": [
+                "10 Ω",
+                "4 Ω"
+              ],
+              "correct_index": 1,
+              "explanation": "4 Ω || 4 Ω = 2 Ω; plus 2 Ω = 4 Ω.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-08-04-03",
+              "prompt": "In a new virtual example: A 2 Ω resistor in series with two 4 Ω parallel resistors totals?",
+              "options": [
+                "4 Ω",
+                "10 Ω"
+              ],
+              "correct_index": 0,
+              "explanation": "4 Ω || 4 Ω = 2 Ω; plus 2 Ω = 4 Ω.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-08-04-04",
+              "prompt": "After reviewing the diagram: A 2 Ω resistor in series with two 4 Ω parallel resistors totals?",
+              "options": [
+                "10 Ω",
+                "4 Ω"
+              ],
+              "correct_index": 1,
+              "explanation": "4 Ω || 4 Ω = 2 Ω; plus 2 Ω = 4 Ω.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.08-05",
+          "title": "Compare prediction and meter",
+          "spoken_script": "In a virtual lab, predict voltage and current, then compare with simulated meter values.",
+          "visual_brief": "Prediction card and virtual meter.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-08-05-01",
+              "prompt": "A 12 V ideal source and 4 Ω total resistance gives what current?",
+              "options": [
+                "3 A",
+                "48 A"
+              ],
+              "correct_index": 0,
+              "explanation": "I = 12/4 = 3 A.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-08-05-02",
+              "prompt": "Check your understanding: A 12 V ideal source and 4 Ω total resistance gives what current?",
+              "options": [
+                "48 A",
+                "3 A"
+              ],
+              "correct_index": 1,
+              "explanation": "I = 12/4 = 3 A.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-08-05-03",
+              "prompt": "In a new virtual example: A 12 V ideal source and 4 Ω total resistance gives what current?",
+              "options": [
+                "3 A",
+                "48 A"
+              ],
+              "correct_index": 0,
+              "explanation": "I = 12/4 = 3 A.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-08-05-04",
+              "prompt": "After reviewing the diagram: A 12 V ideal source and 4 Ω total resistance gives what current?",
+              "options": [
+                "48 A",
+                "3 A"
+              ],
+              "correct_index": 1,
+              "explanation": "I = 12/4 = 3 A.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.08-06",
+          "title": "Physical practice boundaries",
+          "spoken_script": "Real circuit construction and testing require approved equipment, instructor supervision and applicable safe-work procedures.",
+          "visual_brief": "Virtual badge versus supervised practical checklist.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-08-06-01",
+              "prompt": "Does virtual completion certify practical wiring competency?",
+              "options": [
+                "No",
+                "Yes"
+              ],
+              "correct_index": 0,
+              "explanation": "Physical competency must be assessed separately under supervision.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 6
+            },
+            {
+              "id": "HE-3369-08-06-02",
+              "prompt": "Check your understanding: Does virtual completion certify practical wiring competency?",
+              "options": [
+                "Yes",
+                "No"
+              ],
+              "correct_index": 1,
+              "explanation": "Physical competency must be assessed separately under supervision.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 6
+            },
+            {
+              "id": "HE-3369-08-06-03",
+              "prompt": "In a new virtual example: Does virtual completion certify practical wiring competency?",
+              "options": [
+                "No",
+                "Yes"
+              ],
+              "correct_index": 0,
+              "explanation": "Physical competency must be assessed separately under supervision.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 6
+            },
+            {
+              "id": "HE-3369-08-06-04",
+              "prompt": "After reviewing the diagram: Does virtual completion certify practical wiring competency?",
+              "options": [
+                "Yes",
+                "No"
+              ],
+              "correct_index": 1,
+              "explanation": "Physical competency must be assessed separately under supervision.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 6
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        }
+      ],
+      "status": "beta_draft_not_professionally_approved",
+      "prerequisite": "3369.01 mathematics foundations recommended"
+    },
+    {
+      "id": "3369.09",
+      "title": "Work, Power and Energy",
+      "lessons": [
+        {
+          "id": "3369.09-01",
+          "title": "Power and energy",
+          "spoken_script": "Power is energy transferred per unit time. A watt is one joule per second.",
+          "visual_brief": "Energy flow with one-second clock.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-09-01-01",
+              "prompt": "One watt equals what?",
+              "options": [
+                "One joule per second",
+                "One joule per hour"
+              ],
+              "correct_index": 0,
+              "explanation": "1 W = 1 J/s.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-09-01-02",
+              "prompt": "Check your understanding: One watt equals what?",
+              "options": [
+                "One joule per hour",
+                "One joule per second"
+              ],
+              "correct_index": 1,
+              "explanation": "1 W = 1 J/s.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-09-01-03",
+              "prompt": "In a new virtual example: One watt equals what?",
+              "options": [
+                "One joule per second",
+                "One joule per hour"
+              ],
+              "correct_index": 0,
+              "explanation": "1 W = 1 J/s.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            },
+            {
+              "id": "HE-3369-09-01-04",
+              "prompt": "After reviewing the diagram: One watt equals what?",
+              "options": [
+                "One joule per hour",
+                "One joule per second"
+              ],
+              "correct_index": 1,
+              "explanation": "1 W = 1 J/s.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 1
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.09-02",
+          "title": "Watt-hours",
+          "spoken_script": "Energy in watt-hours equals power in watts multiplied by time in hours.",
+          "visual_brief": "Two 100 Wh blocks.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-09-02-01",
+              "prompt": "A 100 W virtual load operates for 2 h. Energy?",
+              "options": [
+                "200 Wh",
+                "50 Wh"
+              ],
+              "correct_index": 0,
+              "explanation": "100 × 2 = 200 Wh.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-09-02-02",
+              "prompt": "Check your understanding: A 100 W virtual load operates for 2 h. Energy?",
+              "options": [
+                "50 Wh",
+                "200 Wh"
+              ],
+              "correct_index": 1,
+              "explanation": "100 × 2 = 200 Wh.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-09-02-03",
+              "prompt": "In a new virtual example: A 100 W virtual load operates for 2 h. Energy?",
+              "options": [
+                "200 Wh",
+                "50 Wh"
+              ],
+              "correct_index": 0,
+              "explanation": "100 × 2 = 200 Wh.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            },
+            {
+              "id": "HE-3369-09-02-04",
+              "prompt": "After reviewing the diagram: A 100 W virtual load operates for 2 h. Energy?",
+              "options": [
+                "50 Wh",
+                "200 Wh"
+              ],
+              "correct_index": 1,
+              "explanation": "100 × 2 = 200 Wh.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 2
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.09-03",
+          "title": "Kilowatt-hours",
+          "spoken_script": "One kilowatt-hour equals 1000 watt-hours or 3.6 million joules.",
+          "visual_brief": "kWh and Wh unit scale.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-09-03-01",
+              "prompt": "2 kWh equals how many Wh?",
+              "options": [
+                "2000 Wh",
+                "200 Wh"
+              ],
+              "correct_index": 0,
+              "explanation": "2 × 1000 = 2000 Wh.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-09-03-02",
+              "prompt": "Check your understanding: 2 kWh equals how many Wh?",
+              "options": [
+                "200 Wh",
+                "2000 Wh"
+              ],
+              "correct_index": 1,
+              "explanation": "2 × 1000 = 2000 Wh.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-09-03-03",
+              "prompt": "In a new virtual example: 2 kWh equals how many Wh?",
+              "options": [
+                "2000 Wh",
+                "200 Wh"
+              ],
+              "correct_index": 0,
+              "explanation": "2 × 1000 = 2000 Wh.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            },
+            {
+              "id": "HE-3369-09-03-04",
+              "prompt": "After reviewing the diagram: 2 kWh equals how many Wh?",
+              "options": [
+                "200 Wh",
+                "2000 Wh"
+              ],
+              "correct_index": 1,
+              "explanation": "2 × 1000 = 2000 Wh.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 3
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.09-04",
+          "title": "Mechanical work",
+          "spoken_script": "Mechanical work for a constant force parallel to displacement is W = Fd.",
+          "visual_brief": "Force arrow and three-metre displacement.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-09-04-01",
+              "prompt": "A 10 N force moves an object 3 m in its direction. Work?",
+              "options": [
+                "30 J",
+                "13 J"
+              ],
+              "correct_index": 0,
+              "explanation": "W = 10 × 3 = 30 J.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-09-04-02",
+              "prompt": "Check your understanding: A 10 N force moves an object 3 m in its direction. Work?",
+              "options": [
+                "13 J",
+                "30 J"
+              ],
+              "correct_index": 1,
+              "explanation": "W = 10 × 3 = 30 J.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-09-04-03",
+              "prompt": "In a new virtual example: A 10 N force moves an object 3 m in its direction. Work?",
+              "options": [
+                "30 J",
+                "13 J"
+              ],
+              "correct_index": 0,
+              "explanation": "W = 10 × 3 = 30 J.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            },
+            {
+              "id": "HE-3369-09-04-04",
+              "prompt": "After reviewing the diagram: A 10 N force moves an object 3 m in its direction. Work?",
+              "options": [
+                "13 J",
+                "30 J"
+              ],
+              "correct_index": 1,
+              "explanation": "W = 10 × 3 = 30 J.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 4
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.09-05",
+          "title": "Energy conversion",
+          "spoken_script": "Energy can change forms. In a resistive heater, electrical energy is converted mainly into thermal energy.",
+          "visual_brief": "Electrical input arrow to heat waves.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-09-05-01",
+              "prompt": "An electric resistance heater primarily produces?",
+              "options": [
+                "Heat",
+                "Chemical fuel"
+              ],
+              "correct_index": 0,
+              "explanation": "Resistive heating converts electrical energy to thermal energy.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-09-05-02",
+              "prompt": "Check your understanding: An electric resistance heater primarily produces?",
+              "options": [
+                "Chemical fuel",
+                "Heat"
+              ],
+              "correct_index": 1,
+              "explanation": "Resistive heating converts electrical energy to thermal energy.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-09-05-03",
+              "prompt": "In a new virtual example: An electric resistance heater primarily produces?",
+              "options": [
+                "Heat",
+                "Chemical fuel"
+              ],
+              "correct_index": 0,
+              "explanation": "Resistive heating converts electrical energy to thermal energy.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            },
+            {
+              "id": "HE-3369-09-05-04",
+              "prompt": "After reviewing the diagram: An electric resistance heater primarily produces?",
+              "options": [
+                "Chemical fuel",
+                "Heat"
+              ],
+              "correct_index": 1,
+              "explanation": "Resistive heating converts electrical energy to thermal energy.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 5
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        },
+        {
+          "id": "3369.09-06",
+          "title": "Efficiency and loss",
+          "spoken_script": "Efficiency compares useful output with input; losses account for energy not delivered as the intended output.",
+          "visual_brief": "100 unit input split into useful and loss.",
+          "practice_context": "virtual only; no energized or physical work instructions",
+          "questions": [
+            {
+              "id": "HE-3369-09-06-01",
+              "prompt": "A device delivers 80 J useful output from 100 J input. Efficiency?",
+              "options": [
+                "80%",
+                "125%"
+              ],
+              "correct_index": 0,
+              "explanation": "80/100 × 100 = 80%.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 6
+            },
+            {
+              "id": "HE-3369-09-06-02",
+              "prompt": "Check your understanding: A device delivers 80 J useful output from 100 J input. Efficiency?",
+              "options": [
+                "125%",
+                "80%"
+              ],
+              "correct_index": 1,
+              "explanation": "80/100 × 100 = 80%.",
+              "mode": "guided",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 6
+            },
+            {
+              "id": "HE-3369-09-06-03",
+              "prompt": "In a new virtual example: A device delivers 80 J useful output from 100 J input. Efficiency?",
+              "options": [
+                "80%",
+                "125%"
+              ],
+              "correct_index": 0,
+              "explanation": "80/100 × 100 = 80%.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 6
+            },
+            {
+              "id": "HE-3369-09-06-04",
+              "prompt": "After reviewing the diagram: A device delivers 80 J useful output from 100 J input. Efficiency?",
+              "options": [
+                "125%",
+                "80%"
+              ],
+              "correct_index": 1,
+              "explanation": "80/100 × 100 = 80%.",
+              "mode": "challenge",
+              "source_status": "draft_source_crosscheck_pending",
+              "visual_skill": 6
+            }
+          ],
+          "steps": [
+            "See and hear",
+            "Guided practice",
+            "Independent challenge",
+            "Review later"
+          ],
+          "source_status": "curriculum_topic_mapped; external_independent_fact_verification_pending"
+        }
+      ],
+      "status": "beta_draft_not_professionally_approved",
+      "prerequisite": "3369.01 mathematics foundations recommended"
+    }
+  ]
+}

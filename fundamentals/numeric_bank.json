@@ -1,0 +1,3259 @@
+{
+  "questions": [
+    {
+      "id": "NUM-001",
+      "outcome": "3369.05",
+      "topic": "Ohm law",
+      "prompt": "Ideal DC resistor: 6 V across 2 Ω. Calculate current.",
+      "answer": {
+        "numerator": 3,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I = 6/2 = 3 A.",
+      "kind": "ohm",
+      "inputs": {
+        "V": 6,
+        "R": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-002",
+      "outcome": "3369.05",
+      "topic": "Ohm law",
+      "prompt": "Ideal DC resistor: 9 V across 3 Ω. Calculate current.",
+      "answer": {
+        "numerator": 3,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I = 9/3 = 3 A.",
+      "kind": "ohm",
+      "inputs": {
+        "V": 9,
+        "R": 3
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-003",
+      "outcome": "3369.05",
+      "topic": "Ohm law",
+      "prompt": "Ideal DC resistor: 12 V across 4 Ω. Calculate current.",
+      "answer": {
+        "numerator": 3,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I = 12/4 = 3 A.",
+      "kind": "ohm",
+      "inputs": {
+        "V": 12,
+        "R": 4
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-004",
+      "outcome": "3369.05",
+      "topic": "Ohm law",
+      "prompt": "Ideal DC resistor: 15 V across 5 Ω. Calculate current.",
+      "answer": {
+        "numerator": 3,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I = 15/5 = 3 A.",
+      "kind": "ohm",
+      "inputs": {
+        "V": 15,
+        "R": 5
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-005",
+      "outcome": "3369.05",
+      "topic": "Ohm law",
+      "prompt": "Ideal DC resistor: 24 V across 6 Ω. Calculate current.",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I = 24/6 = 4 A.",
+      "kind": "ohm",
+      "inputs": {
+        "V": 24,
+        "R": 6
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-006",
+      "outcome": "3369.05",
+      "topic": "Ohm law",
+      "prompt": "Ideal DC resistor: 36 V across 9 Ω. Calculate current.",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I = 36/9 = 4 A.",
+      "kind": "ohm",
+      "inputs": {
+        "V": 36,
+        "R": 9
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-007",
+      "outcome": "3369.05",
+      "topic": "Ohm law",
+      "prompt": "Ideal DC resistor: 48 V across 12 Ω. Calculate current.",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I = 48/12 = 4 A.",
+      "kind": "ohm",
+      "inputs": {
+        "V": 48,
+        "R": 12
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-008",
+      "outcome": "3369.05",
+      "topic": "Ohm law",
+      "prompt": "Ideal DC resistor: 20 V across 8 Ω. Calculate current.",
+      "answer": {
+        "numerator": 5,
+        "denominator": 2
+      },
+      "unit": "A",
+      "working": "I = 20/8 = 5/2 A.",
+      "kind": "ohm",
+      "inputs": {
+        "V": 20,
+        "R": 8
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-009",
+      "outcome": "3369.05",
+      "topic": "Ohm law",
+      "prompt": "Ideal DC resistor: 30 V across 12 Ω. Calculate current.",
+      "answer": {
+        "numerator": 5,
+        "denominator": 2
+      },
+      "unit": "A",
+      "working": "I = 30/12 = 5/2 A.",
+      "kind": "ohm",
+      "inputs": {
+        "V": 30,
+        "R": 12
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-010",
+      "outcome": "3369.05",
+      "topic": "Ohm law",
+      "prompt": "Ideal DC resistor: 18 V across 4 Ω. Calculate current.",
+      "answer": {
+        "numerator": 9,
+        "denominator": 2
+      },
+      "unit": "A",
+      "working": "I = 18/4 = 9/2 A.",
+      "kind": "ohm",
+      "inputs": {
+        "V": 18,
+        "R": 4
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-011",
+      "outcome": "3369.05",
+      "topic": "DC power",
+      "prompt": "Virtual DC load: 3 V and 2 A. Calculate power.",
+      "answer": {
+        "numerator": 6,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "P = 3 × 2 = 6 W.",
+      "kind": "power",
+      "inputs": {
+        "V": 3,
+        "I": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-012",
+      "outcome": "3369.05",
+      "topic": "DC power",
+      "prompt": "Virtual DC load: 6 V and 3 A. Calculate power.",
+      "answer": {
+        "numerator": 18,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "P = 6 × 3 = 18 W.",
+      "kind": "power",
+      "inputs": {
+        "V": 6,
+        "I": 3
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-013",
+      "outcome": "3369.05",
+      "topic": "DC power",
+      "prompt": "Virtual DC load: 9 V and 4 A. Calculate power.",
+      "answer": {
+        "numerator": 36,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "P = 9 × 4 = 36 W.",
+      "kind": "power",
+      "inputs": {
+        "V": 9,
+        "I": 4
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-014",
+      "outcome": "3369.05",
+      "topic": "DC power",
+      "prompt": "Virtual DC load: 12 V and 5 A. Calculate power.",
+      "answer": {
+        "numerator": 60,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "P = 12 × 5 = 60 W.",
+      "kind": "power",
+      "inputs": {
+        "V": 12,
+        "I": 5
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-015",
+      "outcome": "3369.05",
+      "topic": "DC power",
+      "prompt": "Virtual DC load: 24 V and 2 A. Calculate power.",
+      "answer": {
+        "numerator": 48,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "P = 24 × 2 = 48 W.",
+      "kind": "power",
+      "inputs": {
+        "V": 24,
+        "I": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-016",
+      "outcome": "3369.05",
+      "topic": "DC power",
+      "prompt": "Virtual DC load: 15 V and 3 A. Calculate power.",
+      "answer": {
+        "numerator": 45,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "P = 15 × 3 = 45 W.",
+      "kind": "power",
+      "inputs": {
+        "V": 15,
+        "I": 3
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-017",
+      "outcome": "3369.05",
+      "topic": "DC power",
+      "prompt": "Virtual DC load: 18 V and 2 A. Calculate power.",
+      "answer": {
+        "numerator": 36,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "P = 18 × 2 = 36 W.",
+      "kind": "power",
+      "inputs": {
+        "V": 18,
+        "I": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-018",
+      "outcome": "3369.05",
+      "topic": "DC power",
+      "prompt": "Virtual DC load: 10 V and 7 A. Calculate power.",
+      "answer": {
+        "numerator": 70,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "P = 10 × 7 = 70 W.",
+      "kind": "power",
+      "inputs": {
+        "V": 10,
+        "I": 7
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-019",
+      "outcome": "3369.06",
+      "topic": "Series resistance",
+      "prompt": "Series resistors: 2 Ω and 3 Ω. Total?",
+      "answer": {
+        "numerator": 5,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = 2 + 3 = 5 Ω.",
+      "kind": "series",
+      "inputs": {
+        "R1": 2,
+        "R2": 3
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-020",
+      "outcome": "3369.06",
+      "topic": "Series resistance",
+      "prompt": "Series resistors: 4 Ω and 6 Ω. Total?",
+      "answer": {
+        "numerator": 10,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = 4 + 6 = 10 Ω.",
+      "kind": "series",
+      "inputs": {
+        "R1": 4,
+        "R2": 6
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-021",
+      "outcome": "3369.06",
+      "topic": "Series resistance",
+      "prompt": "Series resistors: 5 Ω and 7 Ω. Total?",
+      "answer": {
+        "numerator": 12,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = 5 + 7 = 12 Ω.",
+      "kind": "series",
+      "inputs": {
+        "R1": 5,
+        "R2": 7
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-022",
+      "outcome": "3369.06",
+      "topic": "Series resistance",
+      "prompt": "Series resistors: 8 Ω and 10 Ω. Total?",
+      "answer": {
+        "numerator": 18,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = 8 + 10 = 18 Ω.",
+      "kind": "series",
+      "inputs": {
+        "R1": 8,
+        "R2": 10
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-023",
+      "outcome": "3369.06",
+      "topic": "Series resistance",
+      "prompt": "Series resistors: 3 Ω and 9 Ω. Total?",
+      "answer": {
+        "numerator": 12,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = 3 + 9 = 12 Ω.",
+      "kind": "series",
+      "inputs": {
+        "R1": 3,
+        "R2": 9
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-024",
+      "outcome": "3369.06",
+      "topic": "Series resistance",
+      "prompt": "Series resistors: 12 Ω and 18 Ω. Total?",
+      "answer": {
+        "numerator": 30,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = 12 + 18 = 30 Ω.",
+      "kind": "series",
+      "inputs": {
+        "R1": 12,
+        "R2": 18
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-025",
+      "outcome": "3369.06",
+      "topic": "Series resistance",
+      "prompt": "Series resistors: 7 Ω and 14 Ω. Total?",
+      "answer": {
+        "numerator": 21,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = 7 + 14 = 21 Ω.",
+      "kind": "series",
+      "inputs": {
+        "R1": 7,
+        "R2": 14
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-026",
+      "outcome": "3369.06",
+      "topic": "Series resistance",
+      "prompt": "Series resistors: 6 Ω and 15 Ω. Total?",
+      "answer": {
+        "numerator": 21,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = 6 + 15 = 21 Ω.",
+      "kind": "series",
+      "inputs": {
+        "R1": 6,
+        "R2": 15
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-027",
+      "outcome": "3369.06",
+      "topic": "Parallel resistance",
+      "prompt": "Parallel resistors: 2 Ω and 2 Ω. Equivalent?",
+      "answer": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = (2×2)/(2+2) = 1 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 2,
+        "R2": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-028",
+      "outcome": "3369.06",
+      "topic": "Parallel resistance",
+      "prompt": "Parallel resistors: 3 Ω and 6 Ω. Equivalent?",
+      "answer": {
+        "numerator": 2,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = (3×6)/(3+6) = 2 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 3,
+        "R2": 6
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-029",
+      "outcome": "3369.06",
+      "topic": "Parallel resistance",
+      "prompt": "Parallel resistors: 4 Ω and 4 Ω. Equivalent?",
+      "answer": {
+        "numerator": 2,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = (4×4)/(4+4) = 2 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 4,
+        "R2": 4
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-030",
+      "outcome": "3369.06",
+      "topic": "Parallel resistance",
+      "prompt": "Parallel resistors: 6 Ω and 12 Ω. Equivalent?",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = (6×12)/(6+12) = 4 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 6,
+        "R2": 12
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-031",
+      "outcome": "3369.06",
+      "topic": "Parallel resistance",
+      "prompt": "Parallel resistors: 8 Ω and 8 Ω. Equivalent?",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = (8×8)/(8+8) = 4 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 8,
+        "R2": 8
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-032",
+      "outcome": "3369.06",
+      "topic": "Parallel resistance",
+      "prompt": "Parallel resistors: 10 Ω and 15 Ω. Equivalent?",
+      "answer": {
+        "numerator": 6,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = (10×15)/(10+15) = 6 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 10,
+        "R2": 15
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-033",
+      "outcome": "3369.06",
+      "topic": "Parallel resistance",
+      "prompt": "Parallel resistors: 5 Ω and 20 Ω. Equivalent?",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = (5×20)/(5+20) = 4 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 5,
+        "R2": 20
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-034",
+      "outcome": "3369.06",
+      "topic": "Parallel resistance",
+      "prompt": "Parallel resistors: 12 Ω and 18 Ω. Equivalent?",
+      "answer": {
+        "numerator": 36,
+        "denominator": 5
+      },
+      "unit": "Ω",
+      "working": "R = (12×18)/(12+18) = 36/5 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 12,
+        "R2": 18
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-035",
+      "outcome": "3369.06",
+      "topic": "Parallel resistance",
+      "prompt": "Parallel resistors: 9 Ω and 9 Ω. Equivalent?",
+      "answer": {
+        "numerator": 9,
+        "denominator": 2
+      },
+      "unit": "Ω",
+      "working": "R = (9×9)/(9+9) = 9/2 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 9,
+        "R2": 9
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-036",
+      "outcome": "3369.06",
+      "topic": "Parallel resistance",
+      "prompt": "Parallel resistors: 4 Ω and 12 Ω. Equivalent?",
+      "answer": {
+        "numerator": 3,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "R = (4×12)/(4+12) = 3 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 4,
+        "R2": 12
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-037",
+      "outcome": "3369.06",
+      "topic": "Combination circuit",
+      "prompt": "2 Ω in series with two 4 Ω resistors in parallel. Total?",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "Parallel group = 4/2 = 2 Ω; total = 4 Ω.",
+      "kind": "combination",
+      "inputs": {
+        "Rs": 2,
+        "Rp": 4
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-038",
+      "outcome": "3369.06",
+      "topic": "Combination circuit",
+      "prompt": "3 Ω in series with two 6 Ω resistors in parallel. Total?",
+      "answer": {
+        "numerator": 6,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "Parallel group = 6/2 = 3 Ω; total = 6 Ω.",
+      "kind": "combination",
+      "inputs": {
+        "Rs": 3,
+        "Rp": 6
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-039",
+      "outcome": "3369.06",
+      "topic": "Combination circuit",
+      "prompt": "4 Ω in series with two 8 Ω resistors in parallel. Total?",
+      "answer": {
+        "numerator": 8,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "Parallel group = 8/2 = 4 Ω; total = 8 Ω.",
+      "kind": "combination",
+      "inputs": {
+        "Rs": 4,
+        "Rp": 8
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-040",
+      "outcome": "3369.06",
+      "topic": "Combination circuit",
+      "prompt": "5 Ω in series with two 10 Ω resistors in parallel. Total?",
+      "answer": {
+        "numerator": 10,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "Parallel group = 10/2 = 5 Ω; total = 10 Ω.",
+      "kind": "combination",
+      "inputs": {
+        "Rs": 5,
+        "Rp": 10
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-041",
+      "outcome": "3369.06",
+      "topic": "Combination circuit",
+      "prompt": "6 Ω in series with two 12 Ω resistors in parallel. Total?",
+      "answer": {
+        "numerator": 12,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "Parallel group = 12/2 = 6 Ω; total = 12 Ω.",
+      "kind": "combination",
+      "inputs": {
+        "Rs": 6,
+        "Rp": 12
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-042",
+      "outcome": "3369.06",
+      "topic": "Combination circuit",
+      "prompt": "1 Ω in series with two 8 Ω resistors in parallel. Total?",
+      "answer": {
+        "numerator": 5,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "Parallel group = 8/2 = 4 Ω; total = 5 Ω.",
+      "kind": "combination",
+      "inputs": {
+        "Rs": 1,
+        "Rp": 8
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-043",
+      "outcome": "3369.06",
+      "topic": "Combination circuit",
+      "prompt": "7 Ω in series with two 14 Ω resistors in parallel. Total?",
+      "answer": {
+        "numerator": 14,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "Parallel group = 14/2 = 7 Ω; total = 14 Ω.",
+      "kind": "combination",
+      "inputs": {
+        "Rs": 7,
+        "Rp": 14
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-044",
+      "outcome": "3369.06",
+      "topic": "Combination circuit",
+      "prompt": "9 Ω in series with two 18 Ω resistors in parallel. Total?",
+      "answer": {
+        "numerator": 18,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "Parallel group = 18/2 = 9 Ω; total = 18 Ω.",
+      "kind": "combination",
+      "inputs": {
+        "Rs": 9,
+        "Rp": 18
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-045",
+      "outcome": "3369.06",
+      "topic": "Kirchhoff current law",
+      "prompt": "5 A enters a junction, 2 A leaves one branch. Other branch?",
+      "answer": {
+        "numerator": 3,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "5 - 2 = 3 A.",
+      "kind": "kcl",
+      "inputs": {
+        "incoming": 5,
+        "branch": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-046",
+      "outcome": "3369.06",
+      "topic": "Kirchhoff current law",
+      "prompt": "7 A enters a junction, 3 A leaves one branch. Other branch?",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "7 - 3 = 4 A.",
+      "kind": "kcl",
+      "inputs": {
+        "incoming": 7,
+        "branch": 3
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-047",
+      "outcome": "3369.06",
+      "topic": "Kirchhoff current law",
+      "prompt": "10 A enters a junction, 6 A leaves one branch. Other branch?",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "10 - 6 = 4 A.",
+      "kind": "kcl",
+      "inputs": {
+        "incoming": 10,
+        "branch": 6
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-048",
+      "outcome": "3369.06",
+      "topic": "Kirchhoff current law",
+      "prompt": "12 A enters a junction, 5 A leaves one branch. Other branch?",
+      "answer": {
+        "numerator": 7,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "12 - 5 = 7 A.",
+      "kind": "kcl",
+      "inputs": {
+        "incoming": 12,
+        "branch": 5
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-049",
+      "outcome": "3369.06",
+      "topic": "Kirchhoff current law",
+      "prompt": "9 A enters a junction, 4 A leaves one branch. Other branch?",
+      "answer": {
+        "numerator": 5,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "9 - 4 = 5 A.",
+      "kind": "kcl",
+      "inputs": {
+        "incoming": 9,
+        "branch": 4
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-050",
+      "outcome": "3369.06",
+      "topic": "Kirchhoff current law",
+      "prompt": "20 A enters a junction, 8 A leaves one branch. Other branch?",
+      "answer": {
+        "numerator": 12,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "20 - 8 = 12 A.",
+      "kind": "kcl",
+      "inputs": {
+        "incoming": 20,
+        "branch": 8
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-051",
+      "outcome": "3369.06",
+      "topic": "Kirchhoff voltage law",
+      "prompt": "12 V source, one series drop 5 V. Remaining drop?",
+      "answer": {
+        "numerator": 7,
+        "denominator": 1
+      },
+      "unit": "V",
+      "working": "12 - 5 = 7 V.",
+      "kind": "kvl",
+      "inputs": {
+        "source": 12,
+        "drop": 5
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-052",
+      "outcome": "3369.06",
+      "topic": "Kirchhoff voltage law",
+      "prompt": "18 V source, one series drop 7 V. Remaining drop?",
+      "answer": {
+        "numerator": 11,
+        "denominator": 1
+      },
+      "unit": "V",
+      "working": "18 - 7 = 11 V.",
+      "kind": "kvl",
+      "inputs": {
+        "source": 18,
+        "drop": 7
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-053",
+      "outcome": "3369.06",
+      "topic": "Kirchhoff voltage law",
+      "prompt": "24 V source, one series drop 9 V. Remaining drop?",
+      "answer": {
+        "numerator": 15,
+        "denominator": 1
+      },
+      "unit": "V",
+      "working": "24 - 9 = 15 V.",
+      "kind": "kvl",
+      "inputs": {
+        "source": 24,
+        "drop": 9
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-054",
+      "outcome": "3369.06",
+      "topic": "Kirchhoff voltage law",
+      "prompt": "36 V source, one series drop 16 V. Remaining drop?",
+      "answer": {
+        "numerator": 20,
+        "denominator": 1
+      },
+      "unit": "V",
+      "working": "36 - 16 = 20 V.",
+      "kind": "kvl",
+      "inputs": {
+        "source": 36,
+        "drop": 16
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-055",
+      "outcome": "3369.06",
+      "topic": "Kirchhoff voltage law",
+      "prompt": "48 V source, one series drop 18 V. Remaining drop?",
+      "answer": {
+        "numerator": 30,
+        "denominator": 1
+      },
+      "unit": "V",
+      "working": "48 - 18 = 30 V.",
+      "kind": "kvl",
+      "inputs": {
+        "source": 48,
+        "drop": 18
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-056",
+      "outcome": "3369.06",
+      "topic": "Kirchhoff voltage law",
+      "prompt": "15 V source, one series drop 6 V. Remaining drop?",
+      "answer": {
+        "numerator": 9,
+        "denominator": 1
+      },
+      "unit": "V",
+      "working": "15 - 6 = 9 V.",
+      "kind": "kvl",
+      "inputs": {
+        "source": 15,
+        "drop": 6
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-057",
+      "outcome": "3369.06",
+      "topic": "Line loss",
+      "prompt": "Virtual line carries 2 A through 1 Ω. I²R loss?",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "2² × 1 = 4 W.",
+      "kind": "loss",
+      "inputs": {
+        "I": 2,
+        "R": 1
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-058",
+      "outcome": "3369.06",
+      "topic": "Line loss",
+      "prompt": "Virtual line carries 3 A through 2 Ω. I²R loss?",
+      "answer": {
+        "numerator": 18,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "3² × 2 = 18 W.",
+      "kind": "loss",
+      "inputs": {
+        "I": 3,
+        "R": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-059",
+      "outcome": "3369.06",
+      "topic": "Line loss",
+      "prompt": "Virtual line carries 4 A through 1 Ω. I²R loss?",
+      "answer": {
+        "numerator": 16,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "4² × 1 = 16 W.",
+      "kind": "loss",
+      "inputs": {
+        "I": 4,
+        "R": 1
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-060",
+      "outcome": "3369.06",
+      "topic": "Line loss",
+      "prompt": "Virtual line carries 5 A through 2 Ω. I²R loss?",
+      "answer": {
+        "numerator": 50,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "5² × 2 = 50 W.",
+      "kind": "loss",
+      "inputs": {
+        "I": 5,
+        "R": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-061",
+      "outcome": "3369.06",
+      "topic": "Line loss",
+      "prompt": "Virtual line carries 2 A through 3 Ω. I²R loss?",
+      "answer": {
+        "numerator": 12,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "2² × 3 = 12 W.",
+      "kind": "loss",
+      "inputs": {
+        "I": 2,
+        "R": 3
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-062",
+      "outcome": "3369.06",
+      "topic": "Line loss",
+      "prompt": "Virtual line carries 6 A through 1 Ω. I²R loss?",
+      "answer": {
+        "numerator": 36,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "6² × 1 = 36 W.",
+      "kind": "loss",
+      "inputs": {
+        "I": 6,
+        "R": 1
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-063",
+      "outcome": "3369.06",
+      "topic": "Efficiency",
+      "prompt": "Useful output 80 W, input 100 W. Efficiency?",
+      "answer": {
+        "numerator": 80,
+        "denominator": 1
+      },
+      "unit": "%",
+      "working": "η = 80/100 × 100 = 80%.",
+      "kind": "efficiency",
+      "inputs": {
+        "output": 80,
+        "input": 100
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-064",
+      "outcome": "3369.06",
+      "topic": "Efficiency",
+      "prompt": "Useful output 90 W, input 120 W. Efficiency?",
+      "answer": {
+        "numerator": 75,
+        "denominator": 1
+      },
+      "unit": "%",
+      "working": "η = 90/120 × 100 = 75%.",
+      "kind": "efficiency",
+      "inputs": {
+        "output": 90,
+        "input": 120
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-065",
+      "outcome": "3369.06",
+      "topic": "Efficiency",
+      "prompt": "Useful output 45 W, input 60 W. Efficiency?",
+      "answer": {
+        "numerator": 75,
+        "denominator": 1
+      },
+      "unit": "%",
+      "working": "η = 45/60 × 100 = 75%.",
+      "kind": "efficiency",
+      "inputs": {
+        "output": 45,
+        "input": 60
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-066",
+      "outcome": "3369.06",
+      "topic": "Efficiency",
+      "prompt": "Useful output 60 W, input 80 W. Efficiency?",
+      "answer": {
+        "numerator": 75,
+        "denominator": 1
+      },
+      "unit": "%",
+      "working": "η = 60/80 × 100 = 75%.",
+      "kind": "efficiency",
+      "inputs": {
+        "output": 60,
+        "input": 80
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-067",
+      "outcome": "3369.06",
+      "topic": "Efficiency",
+      "prompt": "Useful output 75 W, input 100 W. Efficiency?",
+      "answer": {
+        "numerator": 75,
+        "denominator": 1
+      },
+      "unit": "%",
+      "working": "η = 75/100 × 100 = 75%.",
+      "kind": "efficiency",
+      "inputs": {
+        "output": 75,
+        "input": 100
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-068",
+      "outcome": "3369.06",
+      "topic": "Efficiency",
+      "prompt": "Useful output 48 W, input 64 W. Efficiency?",
+      "answer": {
+        "numerator": 75,
+        "denominator": 1
+      },
+      "unit": "%",
+      "working": "η = 48/64 × 100 = 75%.",
+      "kind": "efficiency",
+      "inputs": {
+        "output": 48,
+        "input": 64
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-069",
+      "outcome": "3369.07",
+      "topic": "Meter unit conversion",
+      "prompt": "Virtual meter reads 1/4 A. Convert to mA.",
+      "answer": {
+        "numerator": 250,
+        "denominator": 1
+      },
+      "unit": "mA",
+      "working": "1/4 × 1000 = 250 mA.",
+      "kind": "milli",
+      "inputs": {
+        "A": "1/4"
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-070",
+      "outcome": "3369.07",
+      "topic": "Meter unit conversion",
+      "prompt": "Virtual meter reads 1/2 A. Convert to mA.",
+      "answer": {
+        "numerator": 500,
+        "denominator": 1
+      },
+      "unit": "mA",
+      "working": "1/2 × 1000 = 500 mA.",
+      "kind": "milli",
+      "inputs": {
+        "A": "1/2"
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-071",
+      "outcome": "3369.07",
+      "topic": "Meter unit conversion",
+      "prompt": "Virtual meter reads 3/4 A. Convert to mA.",
+      "answer": {
+        "numerator": 750,
+        "denominator": 1
+      },
+      "unit": "mA",
+      "working": "3/4 × 1000 = 750 mA.",
+      "kind": "milli",
+      "inputs": {
+        "A": "3/4"
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-072",
+      "outcome": "3369.07",
+      "topic": "Meter unit conversion",
+      "prompt": "Virtual meter reads 1/5 A. Convert to mA.",
+      "answer": {
+        "numerator": 200,
+        "denominator": 1
+      },
+      "unit": "mA",
+      "working": "1/5 × 1000 = 200 mA.",
+      "kind": "milli",
+      "inputs": {
+        "A": "1/5"
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-073",
+      "outcome": "3369.07",
+      "topic": "Meter unit conversion",
+      "prompt": "Virtual meter reads 5/4 A. Convert to mA.",
+      "answer": {
+        "numerator": 1250,
+        "denominator": 1
+      },
+      "unit": "mA",
+      "working": "5/4 × 1000 = 1250 mA.",
+      "kind": "milli",
+      "inputs": {
+        "A": "5/4"
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-074",
+      "outcome": "3369.07",
+      "topic": "Meter unit conversion",
+      "prompt": "Virtual meter reads 3/2 A. Convert to mA.",
+      "answer": {
+        "numerator": 1500,
+        "denominator": 1
+      },
+      "unit": "mA",
+      "working": "3/2 × 1000 = 1500 mA.",
+      "kind": "milli",
+      "inputs": {
+        "A": "3/2"
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-075",
+      "outcome": "3369.07",
+      "topic": "Meter unit conversion",
+      "prompt": "Virtual meter reads 7/10 A. Convert to mA.",
+      "answer": {
+        "numerator": 700,
+        "denominator": 1
+      },
+      "unit": "mA",
+      "working": "7/10 × 1000 = 700 mA.",
+      "kind": "milli",
+      "inputs": {
+        "A": "7/10"
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-076",
+      "outcome": "3369.07",
+      "topic": "Meter unit conversion",
+      "prompt": "Virtual meter reads 1/20 A. Convert to mA.",
+      "answer": {
+        "numerator": 50,
+        "denominator": 1
+      },
+      "unit": "mA",
+      "working": "1/20 × 1000 = 50 mA.",
+      "kind": "milli",
+      "inputs": {
+        "A": "1/20"
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-077",
+      "outcome": "3369.08",
+      "topic": "Virtual series build",
+      "prompt": "Connect two 2 Ω resistors in series. Total?",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "2 + 2 = 4 Ω.",
+      "kind": "series",
+      "inputs": {
+        "R1": 2,
+        "R2": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-078",
+      "outcome": "3369.08",
+      "topic": "Virtual series build",
+      "prompt": "Connect two 3 Ω resistors in series. Total?",
+      "answer": {
+        "numerator": 6,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "3 + 3 = 6 Ω.",
+      "kind": "series",
+      "inputs": {
+        "R1": 3,
+        "R2": 3
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-079",
+      "outcome": "3369.08",
+      "topic": "Virtual series build",
+      "prompt": "Connect two 4 Ω resistors in series. Total?",
+      "answer": {
+        "numerator": 8,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "4 + 4 = 8 Ω.",
+      "kind": "series",
+      "inputs": {
+        "R1": 4,
+        "R2": 4
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-080",
+      "outcome": "3369.08",
+      "topic": "Virtual series build",
+      "prompt": "Connect two 6 Ω resistors in series. Total?",
+      "answer": {
+        "numerator": 12,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "6 + 6 = 12 Ω.",
+      "kind": "series",
+      "inputs": {
+        "R1": 6,
+        "R2": 6
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-081",
+      "outcome": "3369.08",
+      "topic": "Virtual series build",
+      "prompt": "Connect two 8 Ω resistors in series. Total?",
+      "answer": {
+        "numerator": 16,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "8 + 8 = 16 Ω.",
+      "kind": "series",
+      "inputs": {
+        "R1": 8,
+        "R2": 8
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-082",
+      "outcome": "3369.08",
+      "topic": "Virtual series build",
+      "prompt": "Connect two 10 Ω resistors in series. Total?",
+      "answer": {
+        "numerator": 20,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "10 + 10 = 20 Ω.",
+      "kind": "series",
+      "inputs": {
+        "R1": 10,
+        "R2": 10
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-083",
+      "outcome": "3369.08",
+      "topic": "Virtual parallel build",
+      "prompt": "Connect two 4 Ω resistors in parallel. Total?",
+      "answer": {
+        "numerator": 2,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "4/2 = 2 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 4,
+        "R2": 4
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-084",
+      "outcome": "3369.08",
+      "topic": "Virtual parallel build",
+      "prompt": "Connect two 6 Ω resistors in parallel. Total?",
+      "answer": {
+        "numerator": 3,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "6/2 = 3 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 6,
+        "R2": 6
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-085",
+      "outcome": "3369.08",
+      "topic": "Virtual parallel build",
+      "prompt": "Connect two 8 Ω resistors in parallel. Total?",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "8/2 = 4 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 8,
+        "R2": 8
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-086",
+      "outcome": "3369.08",
+      "topic": "Virtual parallel build",
+      "prompt": "Connect two 10 Ω resistors in parallel. Total?",
+      "answer": {
+        "numerator": 5,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "10/2 = 5 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 10,
+        "R2": 10
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-087",
+      "outcome": "3369.08",
+      "topic": "Virtual parallel build",
+      "prompt": "Connect two 12 Ω resistors in parallel. Total?",
+      "answer": {
+        "numerator": 6,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "12/2 = 6 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 12,
+        "R2": 12
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-088",
+      "outcome": "3369.08",
+      "topic": "Virtual parallel build",
+      "prompt": "Connect two 20 Ω resistors in parallel. Total?",
+      "answer": {
+        "numerator": 10,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "20/2 = 10 Ω.",
+      "kind": "parallel",
+      "inputs": {
+        "R1": 20,
+        "R2": 20
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-089",
+      "outcome": "3369.09",
+      "topic": "Watt-hours",
+      "prompt": "40 W virtual load operates for 2 hours. Energy?",
+      "answer": {
+        "numerator": 80,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "E = 40 × 2 = 80 Wh.",
+      "kind": "energy",
+      "inputs": {
+        "P": 40,
+        "hours": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-090",
+      "outcome": "3369.09",
+      "topic": "Watt-hours",
+      "prompt": "60 W virtual load operates for 3 hours. Energy?",
+      "answer": {
+        "numerator": 180,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "E = 60 × 3 = 180 Wh.",
+      "kind": "energy",
+      "inputs": {
+        "P": 60,
+        "hours": 3
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-091",
+      "outcome": "3369.09",
+      "topic": "Watt-hours",
+      "prompt": "75 W virtual load operates for 4 hours. Energy?",
+      "answer": {
+        "numerator": 300,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "E = 75 × 4 = 300 Wh.",
+      "kind": "energy",
+      "inputs": {
+        "P": 75,
+        "hours": 4
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-092",
+      "outcome": "3369.09",
+      "topic": "Watt-hours",
+      "prompt": "100 W virtual load operates for 2 hours. Energy?",
+      "answer": {
+        "numerator": 200,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "E = 100 × 2 = 200 Wh.",
+      "kind": "energy",
+      "inputs": {
+        "P": 100,
+        "hours": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-093",
+      "outcome": "3369.09",
+      "topic": "Watt-hours",
+      "prompt": "120 W virtual load operates for 5 hours. Energy?",
+      "answer": {
+        "numerator": 600,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "E = 120 × 5 = 600 Wh.",
+      "kind": "energy",
+      "inputs": {
+        "P": 120,
+        "hours": 5
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-094",
+      "outcome": "3369.09",
+      "topic": "Watt-hours",
+      "prompt": "150 W virtual load operates for 3 hours. Energy?",
+      "answer": {
+        "numerator": 450,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "E = 150 × 3 = 450 Wh.",
+      "kind": "energy",
+      "inputs": {
+        "P": 150,
+        "hours": 3
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-095",
+      "outcome": "3369.09",
+      "topic": "Watt-hours",
+      "prompt": "25 W virtual load operates for 8 hours. Energy?",
+      "answer": {
+        "numerator": 200,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "E = 25 × 8 = 200 Wh.",
+      "kind": "energy",
+      "inputs": {
+        "P": 25,
+        "hours": 8
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-096",
+      "outcome": "3369.09",
+      "topic": "Watt-hours",
+      "prompt": "80 W virtual load operates for 6 hours. Energy?",
+      "answer": {
+        "numerator": 480,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "E = 80 × 6 = 480 Wh.",
+      "kind": "energy",
+      "inputs": {
+        "P": 80,
+        "hours": 6
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-097",
+      "outcome": "3369.09",
+      "topic": "Watt-hours",
+      "prompt": "200 W virtual load operates for 2 hours. Energy?",
+      "answer": {
+        "numerator": 400,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "E = 200 × 2 = 400 Wh.",
+      "kind": "energy",
+      "inputs": {
+        "P": 200,
+        "hours": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-098",
+      "outcome": "3369.09",
+      "topic": "Watt-hours",
+      "prompt": "45 W virtual load operates for 7 hours. Energy?",
+      "answer": {
+        "numerator": 315,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "E = 45 × 7 = 315 Wh.",
+      "kind": "energy",
+      "inputs": {
+        "P": 45,
+        "hours": 7
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-099",
+      "outcome": "3369.09",
+      "topic": "Mechanical work",
+      "prompt": "Constant 5 N force moves an object 3 m in its direction. Work?",
+      "answer": {
+        "numerator": 15,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "W = 5 × 3 = 15 J.",
+      "kind": "work",
+      "inputs": {
+        "F": 5,
+        "d": 3
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-100",
+      "outcome": "3369.09",
+      "topic": "Mechanical work",
+      "prompt": "Constant 10 N force moves an object 4 m in its direction. Work?",
+      "answer": {
+        "numerator": 40,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "W = 10 × 4 = 40 J.",
+      "kind": "work",
+      "inputs": {
+        "F": 10,
+        "d": 4
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-101",
+      "outcome": "3369.09",
+      "topic": "Mechanical work",
+      "prompt": "Constant 12 N force moves an object 2 m in its direction. Work?",
+      "answer": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "W = 12 × 2 = 24 J.",
+      "kind": "work",
+      "inputs": {
+        "F": 12,
+        "d": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-102",
+      "outcome": "3369.09",
+      "topic": "Mechanical work",
+      "prompt": "Constant 20 N force moves an object 5 m in its direction. Work?",
+      "answer": {
+        "numerator": 100,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "W = 20 × 5 = 100 J.",
+      "kind": "work",
+      "inputs": {
+        "F": 20,
+        "d": 5
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-103",
+      "outcome": "3369.09",
+      "topic": "Mechanical work",
+      "prompt": "Constant 8 N force moves an object 6 m in its direction. Work?",
+      "answer": {
+        "numerator": 48,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "W = 8 × 6 = 48 J.",
+      "kind": "work",
+      "inputs": {
+        "F": 8,
+        "d": 6
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-104",
+      "outcome": "3369.09",
+      "topic": "Mechanical work",
+      "prompt": "Constant 15 N force moves an object 3 m in its direction. Work?",
+      "answer": {
+        "numerator": 45,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "W = 15 × 3 = 45 J.",
+      "kind": "work",
+      "inputs": {
+        "F": 15,
+        "d": 3
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-105",
+      "outcome": "3369.09",
+      "topic": "Mechanical work",
+      "prompt": "Constant 25 N force moves an object 2 m in its direction. Work?",
+      "answer": {
+        "numerator": 50,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "W = 25 × 2 = 50 J.",
+      "kind": "work",
+      "inputs": {
+        "F": 25,
+        "d": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-106",
+      "outcome": "3369.09",
+      "topic": "Mechanical work",
+      "prompt": "Constant 6 N force moves an object 7 m in its direction. Work?",
+      "answer": {
+        "numerator": 42,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "W = 6 × 7 = 42 J.",
+      "kind": "work",
+      "inputs": {
+        "F": 6,
+        "d": 7
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-107",
+      "outcome": "3369.09",
+      "topic": "Wh to kWh",
+      "prompt": "100 W for 3 h. Energy in kWh?",
+      "answer": {
+        "numerator": 3,
+        "denominator": 10
+      },
+      "unit": "kWh",
+      "working": "100 × 3/1000 = 3/10 kWh.",
+      "kind": "kwh",
+      "inputs": {
+        "P": 100,
+        "hours": 3
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-108",
+      "outcome": "3369.09",
+      "topic": "Wh to kWh",
+      "prompt": "200 W for 5 h. Energy in kWh?",
+      "answer": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "unit": "kWh",
+      "working": "200 × 5/1000 = 1 kWh.",
+      "kind": "kwh",
+      "inputs": {
+        "P": 200,
+        "hours": 5
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-109",
+      "outcome": "3369.09",
+      "topic": "Wh to kWh",
+      "prompt": "500 W for 2 h. Energy in kWh?",
+      "answer": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "unit": "kWh",
+      "working": "500 × 2/1000 = 1 kWh.",
+      "kind": "kwh",
+      "inputs": {
+        "P": 500,
+        "hours": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-110",
+      "outcome": "3369.09",
+      "topic": "Wh to kWh",
+      "prompt": "250 W for 4 h. Energy in kWh?",
+      "answer": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "unit": "kWh",
+      "working": "250 × 4/1000 = 1 kWh.",
+      "kind": "kwh",
+      "inputs": {
+        "P": 250,
+        "hours": 4
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-111",
+      "outcome": "3369.09",
+      "topic": "Wh to kWh",
+      "prompt": "50 W for 10 h. Energy in kWh?",
+      "answer": {
+        "numerator": 1,
+        "denominator": 2
+      },
+      "unit": "kWh",
+      "working": "50 × 10/1000 = 1/2 kWh.",
+      "kind": "kwh",
+      "inputs": {
+        "P": 50,
+        "hours": 10
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-112",
+      "outcome": "3369.09",
+      "topic": "Wh to kWh",
+      "prompt": "125 W for 8 h. Energy in kWh?",
+      "answer": {
+        "numerator": 1,
+        "denominator": 1
+      },
+      "unit": "kWh",
+      "working": "125 × 8/1000 = 1 kWh.",
+      "kind": "kwh",
+      "inputs": {
+        "P": 125,
+        "hours": 8
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-113",
+      "outcome": "3369.04",
+      "topic": "Resistor tolerance minimum",
+      "prompt": "100 Ω resistor ±5% tolerance. Minimum?",
+      "answer": {
+        "numerator": 95,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "100 × (1 - 5/100) = 95 Ω.",
+      "kind": "tolerance",
+      "inputs": {
+        "nominal": 100,
+        "pct": 5
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-114",
+      "outcome": "3369.04",
+      "topic": "Resistor tolerance minimum",
+      "prompt": "200 Ω resistor ±5% tolerance. Minimum?",
+      "answer": {
+        "numerator": 190,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "200 × (1 - 5/100) = 190 Ω.",
+      "kind": "tolerance",
+      "inputs": {
+        "nominal": 200,
+        "pct": 5
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-115",
+      "outcome": "3369.04",
+      "topic": "Resistor tolerance minimum",
+      "prompt": "470 Ω resistor ±10% tolerance. Minimum?",
+      "answer": {
+        "numerator": 423,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "470 × (1 - 10/100) = 423 Ω.",
+      "kind": "tolerance",
+      "inputs": {
+        "nominal": 470,
+        "pct": 10
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-116",
+      "outcome": "3369.04",
+      "topic": "Resistor tolerance minimum",
+      "prompt": "1000 Ω resistor ±5% tolerance. Minimum?",
+      "answer": {
+        "numerator": 950,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "1000 × (1 - 5/100) = 950 Ω.",
+      "kind": "tolerance",
+      "inputs": {
+        "nominal": 1000,
+        "pct": 5
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-117",
+      "outcome": "3369.04",
+      "topic": "Resistor tolerance minimum",
+      "prompt": "2200 Ω resistor ±10% tolerance. Minimum?",
+      "answer": {
+        "numerator": 1980,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "2200 × (1 - 10/100) = 1980 Ω.",
+      "kind": "tolerance",
+      "inputs": {
+        "nominal": 2200,
+        "pct": 10
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-118",
+      "outcome": "3369.04",
+      "topic": "Resistor tolerance minimum",
+      "prompt": "330 Ω resistor ±5% tolerance. Minimum?",
+      "answer": {
+        "numerator": 627,
+        "denominator": 2
+      },
+      "unit": "Ω",
+      "working": "330 × (1 - 5/100) = 627/2 Ω.",
+      "kind": "tolerance",
+      "inputs": {
+        "nominal": 330,
+        "pct": 5
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-119",
+      "outcome": "3369.04",
+      "topic": "Resistor tolerance minimum",
+      "prompt": "680 Ω resistor ±10% tolerance. Minimum?",
+      "answer": {
+        "numerator": 612,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "680 × (1 - 10/100) = 612 Ω.",
+      "kind": "tolerance",
+      "inputs": {
+        "nominal": 680,
+        "pct": 10
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-120",
+      "outcome": "3369.04",
+      "topic": "Resistor tolerance minimum",
+      "prompt": "1500 Ω resistor ±5% tolerance. Minimum?",
+      "answer": {
+        "numerator": 1425,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "1500 × (1 - 5/100) = 1425 Ω.",
+      "kind": "tolerance",
+      "inputs": {
+        "nominal": 1500,
+        "pct": 5
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-121",
+      "outcome": "3369.03",
+      "topic": "Ideal battery energy",
+      "prompt": "Ideal 6 V battery rated 2 Ah. Nominal energy estimate?",
+      "answer": {
+        "numerator": 12,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "6 × 2 = 12 Wh; actual usable energy depends on conditions.",
+      "kind": "battery",
+      "inputs": {
+        "V": 6,
+        "Ah": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-122",
+      "outcome": "3369.03",
+      "topic": "Ideal battery energy",
+      "prompt": "Ideal 12 V battery rated 4 Ah. Nominal energy estimate?",
+      "answer": {
+        "numerator": 48,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "12 × 4 = 48 Wh; actual usable energy depends on conditions.",
+      "kind": "battery",
+      "inputs": {
+        "V": 12,
+        "Ah": 4
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-123",
+      "outcome": "3369.03",
+      "topic": "Ideal battery energy",
+      "prompt": "Ideal 9 V battery rated 3 Ah. Nominal energy estimate?",
+      "answer": {
+        "numerator": 27,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "9 × 3 = 27 Wh; actual usable energy depends on conditions.",
+      "kind": "battery",
+      "inputs": {
+        "V": 9,
+        "Ah": 3
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-124",
+      "outcome": "3369.03",
+      "topic": "Ideal battery energy",
+      "prompt": "Ideal 24 V battery rated 2 Ah. Nominal energy estimate?",
+      "answer": {
+        "numerator": 48,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "24 × 2 = 48 Wh; actual usable energy depends on conditions.",
+      "kind": "battery",
+      "inputs": {
+        "V": 24,
+        "Ah": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-125",
+      "outcome": "3369.03",
+      "topic": "Ideal battery energy",
+      "prompt": "Ideal 5 V battery rated 5 Ah. Nominal energy estimate?",
+      "answer": {
+        "numerator": 25,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "5 × 5 = 25 Wh; actual usable energy depends on conditions.",
+      "kind": "battery",
+      "inputs": {
+        "V": 5,
+        "Ah": 5
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-126",
+      "outcome": "3369.03",
+      "topic": "Ideal battery energy",
+      "prompt": "Ideal 3 V battery rated 8 Ah. Nominal energy estimate?",
+      "answer": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "unit": "Wh",
+      "working": "3 × 8 = 24 Wh; actual usable energy depends on conditions.",
+      "kind": "battery",
+      "inputs": {
+        "V": 3,
+        "Ah": 8
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-127",
+      "outcome": "3369.02",
+      "topic": "Charge count",
+      "prompt": "1 electrons each carry one elementary negative charge. Total charge in units of e?",
+      "answer": {
+        "numerator": -1,
+        "denominator": 1
+      },
+      "unit": "e",
+      "working": "1 × (-1 e) = -1 e.",
+      "kind": "charge",
+      "inputs": {
+        "electrons": 1
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-128",
+      "outcome": "3369.02",
+      "topic": "Charge count",
+      "prompt": "2 electrons each carry one elementary negative charge. Total charge in units of e?",
+      "answer": {
+        "numerator": -2,
+        "denominator": 1
+      },
+      "unit": "e",
+      "working": "2 × (-1 e) = -2 e.",
+      "kind": "charge",
+      "inputs": {
+        "electrons": 2
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-129",
+      "outcome": "3369.02",
+      "topic": "Charge count",
+      "prompt": "3 electrons each carry one elementary negative charge. Total charge in units of e?",
+      "answer": {
+        "numerator": -3,
+        "denominator": 1
+      },
+      "unit": "e",
+      "working": "3 × (-1 e) = -3 e.",
+      "kind": "charge",
+      "inputs": {
+        "electrons": 3
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-130",
+      "outcome": "3369.02",
+      "topic": "Charge count",
+      "prompt": "4 electrons each carry one elementary negative charge. Total charge in units of e?",
+      "answer": {
+        "numerator": -4,
+        "denominator": 1
+      },
+      "unit": "e",
+      "working": "4 × (-1 e) = -4 e.",
+      "kind": "charge",
+      "inputs": {
+        "electrons": 4
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-131",
+      "outcome": "3369.02",
+      "topic": "Charge count",
+      "prompt": "5 electrons each carry one elementary negative charge. Total charge in units of e?",
+      "answer": {
+        "numerator": -5,
+        "denominator": 1
+      },
+      "unit": "e",
+      "working": "5 × (-1 e) = -5 e.",
+      "kind": "charge",
+      "inputs": {
+        "electrons": 5
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-132",
+      "outcome": "3369.02",
+      "topic": "Charge count",
+      "prompt": "6 electrons each carry one elementary negative charge. Total charge in units of e?",
+      "answer": {
+        "numerator": -6,
+        "denominator": 1
+      },
+      "unit": "e",
+      "working": "6 × (-1 e) = -6 e.",
+      "kind": "charge",
+      "inputs": {
+        "electrons": 6
+      },
+      "review_status": "formula_recomputed_exactly; published_source_review_pending"
+    },
+    {
+      "id": "NUM-133",
+      "outcome": "3369.06",
+      "topic": "Two-leg neutral imbalance",
+      "prompt": "Ideal centre-tapped 120/240 V model: two 120 V resistive loads of 10 Ω and 10 Ω on opposite legs. Neutral current magnitude?",
+      "answer": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I1=120/10=12 A; I2=120/10=12 A; |I1−I2|=0 A. Assumes ideal opposite-phase resistive loads.",
+      "kind": "neutral",
+      "inputs": {
+        "r1": 10,
+        "r2": 10
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-134",
+      "outcome": "3369.06",
+      "topic": "Two-leg neutral imbalance",
+      "prompt": "Ideal centre-tapped 120/240 V model: two 120 V resistive loads of 12 Ω and 12 Ω on opposite legs. Neutral current magnitude?",
+      "answer": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I1=120/12=10 A; I2=120/12=10 A; |I1−I2|=0 A. Assumes ideal opposite-phase resistive loads.",
+      "kind": "neutral",
+      "inputs": {
+        "r1": 12,
+        "r2": 12
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-135",
+      "outcome": "3369.06",
+      "topic": "Two-leg neutral imbalance",
+      "prompt": "Ideal centre-tapped 120/240 V model: two 120 V resistive loads of 15 Ω and 15 Ω on opposite legs. Neutral current magnitude?",
+      "answer": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I1=120/15=8 A; I2=120/15=8 A; |I1−I2|=0 A. Assumes ideal opposite-phase resistive loads.",
+      "kind": "neutral",
+      "inputs": {
+        "r1": 15,
+        "r2": 15
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-136",
+      "outcome": "3369.06",
+      "topic": "Two-leg neutral imbalance",
+      "prompt": "Ideal centre-tapped 120/240 V model: two 120 V resistive loads of 20 Ω and 20 Ω on opposite legs. Neutral current magnitude?",
+      "answer": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I1=120/20=6 A; I2=120/20=6 A; |I1−I2|=0 A. Assumes ideal opposite-phase resistive loads.",
+      "kind": "neutral",
+      "inputs": {
+        "r1": 20,
+        "r2": 20
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-137",
+      "outcome": "3369.06",
+      "topic": "Two-leg neutral imbalance",
+      "prompt": "Ideal centre-tapped 120/240 V model: two 120 V resistive loads of 10 Ω and 20 Ω on opposite legs. Neutral current magnitude?",
+      "answer": {
+        "numerator": 6,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I1=120/10=12 A; I2=120/20=6 A; |I1−I2|=6 A. Assumes ideal opposite-phase resistive loads.",
+      "kind": "neutral",
+      "inputs": {
+        "r1": 10,
+        "r2": 20
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-138",
+      "outcome": "3369.06",
+      "topic": "Two-leg neutral imbalance",
+      "prompt": "Ideal centre-tapped 120/240 V model: two 120 V resistive loads of 12 Ω and 24 Ω on opposite legs. Neutral current magnitude?",
+      "answer": {
+        "numerator": 5,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I1=120/12=10 A; I2=120/24=5 A; |I1−I2|=5 A. Assumes ideal opposite-phase resistive loads.",
+      "kind": "neutral",
+      "inputs": {
+        "r1": 12,
+        "r2": 24
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-139",
+      "outcome": "3369.06",
+      "topic": "Two-leg neutral imbalance",
+      "prompt": "Ideal centre-tapped 120/240 V model: two 120 V resistive loads of 20 Ω and 10 Ω on opposite legs. Neutral current magnitude?",
+      "answer": {
+        "numerator": 6,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I1=120/20=6 A; I2=120/10=12 A; |I1−I2|=6 A. Assumes ideal opposite-phase resistive loads.",
+      "kind": "neutral",
+      "inputs": {
+        "r1": 20,
+        "r2": 10
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-140",
+      "outcome": "3369.06",
+      "topic": "Two-leg neutral imbalance",
+      "prompt": "Ideal centre-tapped 120/240 V model: two 120 V resistive loads of 24 Ω and 12 Ω on opposite legs. Neutral current magnitude?",
+      "answer": {
+        "numerator": 5,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I1=120/24=5 A; I2=120/12=10 A; |I1−I2|=5 A. Assumes ideal opposite-phase resistive loads.",
+      "kind": "neutral",
+      "inputs": {
+        "r1": 24,
+        "r2": 12
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-141",
+      "outcome": "3369.06",
+      "topic": "Two-leg neutral imbalance",
+      "prompt": "Ideal centre-tapped 120/240 V model: two 120 V resistive loads of 30 Ω and 15 Ω on opposite legs. Neutral current magnitude?",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I1=120/30=4 A; I2=120/15=8 A; |I1−I2|=4 A. Assumes ideal opposite-phase resistive loads.",
+      "kind": "neutral",
+      "inputs": {
+        "r1": 30,
+        "r2": 15
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-142",
+      "outcome": "3369.06",
+      "topic": "Two-leg neutral imbalance",
+      "prompt": "Ideal centre-tapped 120/240 V model: two 120 V resistive loads of 15 Ω and 30 Ω on opposite legs. Neutral current magnitude?",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I1=120/15=8 A; I2=120/30=4 A; |I1−I2|=4 A. Assumes ideal opposite-phase resistive loads.",
+      "kind": "neutral",
+      "inputs": {
+        "r1": 15,
+        "r2": 30
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-143",
+      "outcome": "3369.06",
+      "topic": "Two-wire line loss",
+      "prompt": "Ideal 120 V resistive load 10 Ω. Each of two conductors has 0.1 Ω resistance. Approximate line loss using load-only current?",
+      "answer": {
+        "numerator": 144,
+        "denominator": 5
+      },
+      "unit": "W",
+      "working": "I≈120/10 A; two conductors total 0.2 Ω; P≈I²×0.2 W. Approximation neglects voltage drop.",
+      "kind": "two_wire",
+      "inputs": {
+        "r": 10
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-144",
+      "outcome": "3369.06",
+      "topic": "Two-wire line loss",
+      "prompt": "Ideal 120 V resistive load 12 Ω. Each of two conductors has 0.1 Ω resistance. Approximate line loss using load-only current?",
+      "answer": {
+        "numerator": 20,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "I≈120/12 A; two conductors total 0.2 Ω; P≈I²×0.2 W. Approximation neglects voltage drop.",
+      "kind": "two_wire",
+      "inputs": {
+        "r": 12
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-145",
+      "outcome": "3369.06",
+      "topic": "Two-wire line loss",
+      "prompt": "Ideal 120 V resistive load 15 Ω. Each of two conductors has 0.1 Ω resistance. Approximate line loss using load-only current?",
+      "answer": {
+        "numerator": 64,
+        "denominator": 5
+      },
+      "unit": "W",
+      "working": "I≈120/15 A; two conductors total 0.2 Ω; P≈I²×0.2 W. Approximation neglects voltage drop.",
+      "kind": "two_wire",
+      "inputs": {
+        "r": 15
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-146",
+      "outcome": "3369.06",
+      "topic": "Two-wire line loss",
+      "prompt": "Ideal 120 V resistive load 20 Ω. Each of two conductors has 0.1 Ω resistance. Approximate line loss using load-only current?",
+      "answer": {
+        "numerator": 36,
+        "denominator": 5
+      },
+      "unit": "W",
+      "working": "I≈120/20 A; two conductors total 0.2 Ω; P≈I²×0.2 W. Approximation neglects voltage drop.",
+      "kind": "two_wire",
+      "inputs": {
+        "r": 20
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-147",
+      "outcome": "3369.06",
+      "topic": "Two-wire line loss",
+      "prompt": "Ideal 120 V resistive load 24 Ω. Each of two conductors has 0.1 Ω resistance. Approximate line loss using load-only current?",
+      "answer": {
+        "numerator": 5,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "I≈120/24 A; two conductors total 0.2 Ω; P≈I²×0.2 W. Approximation neglects voltage drop.",
+      "kind": "two_wire",
+      "inputs": {
+        "r": 24
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-148",
+      "outcome": "3369.06",
+      "topic": "Two-wire line loss",
+      "prompt": "Ideal 120 V resistive load 30 Ω. Each of two conductors has 0.1 Ω resistance. Approximate line loss using load-only current?",
+      "answer": {
+        "numerator": 16,
+        "denominator": 5
+      },
+      "unit": "W",
+      "working": "I≈120/30 A; two conductors total 0.2 Ω; P≈I²×0.2 W. Approximation neglects voltage drop.",
+      "kind": "two_wire",
+      "inputs": {
+        "r": 30
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-149",
+      "outcome": "3369.09",
+      "topic": "Wh to joules",
+      "prompt": "Convert 1 Wh into joules.",
+      "answer": {
+        "numerator": 3600,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "1×3600=3600 J.",
+      "kind": "wh_j",
+      "inputs": {
+        "wh": 1
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-150",
+      "outcome": "3369.09",
+      "topic": "Wh to joules",
+      "prompt": "Convert 5 Wh into joules.",
+      "answer": {
+        "numerator": 18000,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "5×3600=18000 J.",
+      "kind": "wh_j",
+      "inputs": {
+        "wh": 5
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-151",
+      "outcome": "3369.09",
+      "topic": "Wh to joules",
+      "prompt": "Convert 10 Wh into joules.",
+      "answer": {
+        "numerator": 36000,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "10×3600=36000 J.",
+      "kind": "wh_j",
+      "inputs": {
+        "wh": 10
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-152",
+      "outcome": "3369.09",
+      "topic": "Wh to joules",
+      "prompt": "Convert 50 Wh into joules.",
+      "answer": {
+        "numerator": 180000,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "50×3600=180000 J.",
+      "kind": "wh_j",
+      "inputs": {
+        "wh": 50
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-153",
+      "outcome": "3369.09",
+      "topic": "Wh to joules",
+      "prompt": "Convert 100 Wh into joules.",
+      "answer": {
+        "numerator": 360000,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "100×3600=360000 J.",
+      "kind": "wh_j",
+      "inputs": {
+        "wh": 100
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-154",
+      "outcome": "3369.09",
+      "topic": "Wh to joules",
+      "prompt": "Convert 250 Wh into joules.",
+      "answer": {
+        "numerator": 900000,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "250×3600=900000 J.",
+      "kind": "wh_j",
+      "inputs": {
+        "wh": 250
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-155",
+      "outcome": "3369.09",
+      "topic": "Wh to joules",
+      "prompt": "Convert 500 Wh into joules.",
+      "answer": {
+        "numerator": 1800000,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "500×3600=1800000 J.",
+      "kind": "wh_j",
+      "inputs": {
+        "wh": 500
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-156",
+      "outcome": "3369.09",
+      "topic": "Wh to joules",
+      "prompt": "Convert 1000 Wh into joules.",
+      "answer": {
+        "numerator": 3600000,
+        "denominator": 1
+      },
+      "unit": "J",
+      "working": "1000×3600=3600000 J.",
+      "kind": "wh_j",
+      "inputs": {
+        "wh": 1000
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-157",
+      "outcome": "3369.09",
+      "topic": "Mechanical horsepower",
+      "prompt": "Using mechanical horsepower 1 hp ≈ 745.7 W, convert 1 hp to watts.",
+      "answer": {
+        "numerator": 7457,
+        "denominator": 10
+      },
+      "unit": "W",
+      "working": "1×745.7=7457/10 W (mechanical hp approximation).",
+      "kind": "hp",
+      "inputs": {
+        "hp": 1
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-158",
+      "outcome": "3369.09",
+      "topic": "Mechanical horsepower",
+      "prompt": "Using mechanical horsepower 1 hp ≈ 745.7 W, convert 2 hp to watts.",
+      "answer": {
+        "numerator": 7457,
+        "denominator": 5
+      },
+      "unit": "W",
+      "working": "2×745.7=7457/5 W (mechanical hp approximation).",
+      "kind": "hp",
+      "inputs": {
+        "hp": 2
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-159",
+      "outcome": "3369.09",
+      "topic": "Mechanical horsepower",
+      "prompt": "Using mechanical horsepower 1 hp ≈ 745.7 W, convert 3 hp to watts.",
+      "answer": {
+        "numerator": 22371,
+        "denominator": 10
+      },
+      "unit": "W",
+      "working": "3×745.7=22371/10 W (mechanical hp approximation).",
+      "kind": "hp",
+      "inputs": {
+        "hp": 3
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-160",
+      "outcome": "3369.09",
+      "topic": "Mechanical horsepower",
+      "prompt": "Using mechanical horsepower 1 hp ≈ 745.7 W, convert 5 hp to watts.",
+      "answer": {
+        "numerator": 7457,
+        "denominator": 2
+      },
+      "unit": "W",
+      "working": "5×745.7=7457/2 W (mechanical hp approximation).",
+      "kind": "hp",
+      "inputs": {
+        "hp": 5
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-161",
+      "outcome": "3369.09",
+      "topic": "Mechanical horsepower",
+      "prompt": "Using mechanical horsepower 1 hp ≈ 745.7 W, convert 10 hp to watts.",
+      "answer": {
+        "numerator": 7457,
+        "denominator": 1
+      },
+      "unit": "W",
+      "working": "10×745.7=7457 W (mechanical hp approximation).",
+      "kind": "hp",
+      "inputs": {
+        "hp": 10
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-162",
+      "outcome": "3369.04",
+      "topic": "Tolerance maximum",
+      "prompt": "220 Ω resistor ±5%: maximum resistance?",
+      "answer": {
+        "numerator": 231,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "220×(1+5/100)=231 Ω.",
+      "kind": "tolmax",
+      "inputs": {
+        "nom": 220,
+        "pct": 5
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-163",
+      "outcome": "3369.04",
+      "topic": "Tolerance maximum",
+      "prompt": "330 Ω resistor ±10%: maximum resistance?",
+      "answer": {
+        "numerator": 363,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "330×(1+10/100)=363 Ω.",
+      "kind": "tolmax",
+      "inputs": {
+        "nom": 330,
+        "pct": 10
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-164",
+      "outcome": "3369.04",
+      "topic": "Tolerance maximum",
+      "prompt": "470 Ω resistor ±5%: maximum resistance?",
+      "answer": {
+        "numerator": 987,
+        "denominator": 2
+      },
+      "unit": "Ω",
+      "working": "470×(1+5/100)=987/2 Ω.",
+      "kind": "tolmax",
+      "inputs": {
+        "nom": 470,
+        "pct": 5
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-165",
+      "outcome": "3369.04",
+      "topic": "Tolerance maximum",
+      "prompt": "680 Ω resistor ±5%: maximum resistance?",
+      "answer": {
+        "numerator": 714,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "680×(1+5/100)=714 Ω.",
+      "kind": "tolmax",
+      "inputs": {
+        "nom": 680,
+        "pct": 5
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-166",
+      "outcome": "3369.04",
+      "topic": "Tolerance maximum",
+      "prompt": "1000 Ω resistor ±10%: maximum resistance?",
+      "answer": {
+        "numerator": 1100,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "1000×(1+10/100)=1100 Ω.",
+      "kind": "tolmax",
+      "inputs": {
+        "nom": 1000,
+        "pct": 10
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-167",
+      "outcome": "3369.04",
+      "topic": "Tolerance maximum",
+      "prompt": "2200 Ω resistor ±5%: maximum resistance?",
+      "answer": {
+        "numerator": 2310,
+        "denominator": 1
+      },
+      "unit": "Ω",
+      "working": "2200×(1+5/100)=2310 Ω.",
+      "kind": "tolmax",
+      "inputs": {
+        "nom": 2200,
+        "pct": 5
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-168",
+      "outcome": "3369.07",
+      "topic": "mV to V",
+      "prompt": "Virtual voltmeter reads 25 mV. Convert to volts.",
+      "answer": {
+        "numerator": 1,
+        "denominator": 40
+      },
+      "unit": "V",
+      "working": "25/1000=1/40 V.",
+      "kind": "mv",
+      "inputs": {
+        "mv": 25
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-169",
+      "outcome": "3369.07",
+      "topic": "mV to V",
+      "prompt": "Virtual voltmeter reads 50 mV. Convert to volts.",
+      "answer": {
+        "numerator": 1,
+        "denominator": 20
+      },
+      "unit": "V",
+      "working": "50/1000=1/20 V.",
+      "kind": "mv",
+      "inputs": {
+        "mv": 50
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-170",
+      "outcome": "3369.07",
+      "topic": "mV to V",
+      "prompt": "Virtual voltmeter reads 125 mV. Convert to volts.",
+      "answer": {
+        "numerator": 1,
+        "denominator": 8
+      },
+      "unit": "V",
+      "working": "125/1000=1/8 V.",
+      "kind": "mv",
+      "inputs": {
+        "mv": 125
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-171",
+      "outcome": "3369.07",
+      "topic": "mV to V",
+      "prompt": "Virtual voltmeter reads 250 mV. Convert to volts.",
+      "answer": {
+        "numerator": 1,
+        "denominator": 4
+      },
+      "unit": "V",
+      "working": "250/1000=1/4 V.",
+      "kind": "mv",
+      "inputs": {
+        "mv": 250
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-172",
+      "outcome": "3369.07",
+      "topic": "mV to V",
+      "prompt": "Virtual voltmeter reads 500 mV. Convert to volts.",
+      "answer": {
+        "numerator": 1,
+        "denominator": 2
+      },
+      "unit": "V",
+      "working": "500/1000=1/2 V.",
+      "kind": "mv",
+      "inputs": {
+        "mv": 500
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-173",
+      "outcome": "3369.07",
+      "topic": "mV to V",
+      "prompt": "Virtual voltmeter reads 750 mV. Convert to volts.",
+      "answer": {
+        "numerator": 3,
+        "denominator": 4
+      },
+      "unit": "V",
+      "working": "750/1000=3/4 V.",
+      "kind": "mv",
+      "inputs": {
+        "mv": 750
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-174",
+      "outcome": "3369.07",
+      "topic": "mV to V",
+      "prompt": "Virtual voltmeter reads 1500 mV. Convert to volts.",
+      "answer": {
+        "numerator": 3,
+        "denominator": 2
+      },
+      "unit": "V",
+      "working": "1500/1000=3/2 V.",
+      "kind": "mv",
+      "inputs": {
+        "mv": 1500
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-175",
+      "outcome": "3369.07",
+      "topic": "mV to V",
+      "prompt": "Virtual voltmeter reads 2400 mV. Convert to volts.",
+      "answer": {
+        "numerator": 12,
+        "denominator": 5
+      },
+      "unit": "V",
+      "working": "2400/1000=12/5 V.",
+      "kind": "mv",
+      "inputs": {
+        "mv": 2400
+      },
+      "review_status": "exact arithmetic checked; independent publication pending"
+    },
+    {
+      "id": "NUM-176",
+      "outcome": "3369.06",
+      "topic": "Virtual fault-path calculation",
+      "prompt": "Fictional isolated 12 V DC model with a fault-path resistance of 2 Ω. Calculate current using I=V/R. Not a real installation fault-current estimate.",
+      "answer": {
+        "numerator": 6,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I=12/2=6 A. Actual faults require source impedance and protection analysis.",
+      "kind": "ideal_fault",
+      "inputs": {
+        "V": 12,
+        "R": 2
+      },
+      "review_status": "exact arithmetic checked; real-world use prohibited"
+    },
+    {
+      "id": "NUM-177",
+      "outcome": "3369.06",
+      "topic": "Virtual fault-path calculation",
+      "prompt": "Fictional isolated 12 V DC model with a fault-path resistance of 3 Ω. Calculate current using I=V/R. Not a real installation fault-current estimate.",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I=12/3=4 A. Actual faults require source impedance and protection analysis.",
+      "kind": "ideal_fault",
+      "inputs": {
+        "V": 12,
+        "R": 3
+      },
+      "review_status": "exact arithmetic checked; real-world use prohibited"
+    },
+    {
+      "id": "NUM-178",
+      "outcome": "3369.06",
+      "topic": "Virtual fault-path calculation",
+      "prompt": "Fictional isolated 18 V DC model with a fault-path resistance of 3 Ω. Calculate current using I=V/R. Not a real installation fault-current estimate.",
+      "answer": {
+        "numerator": 6,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I=18/3=6 A. Actual faults require source impedance and protection analysis.",
+      "kind": "ideal_fault",
+      "inputs": {
+        "V": 18,
+        "R": 3
+      },
+      "review_status": "exact arithmetic checked; real-world use prohibited"
+    },
+    {
+      "id": "NUM-179",
+      "outcome": "3369.06",
+      "topic": "Virtual fault-path calculation",
+      "prompt": "Fictional isolated 24 V DC model with a fault-path resistance of 4 Ω. Calculate current using I=V/R. Not a real installation fault-current estimate.",
+      "answer": {
+        "numerator": 6,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I=24/4=6 A. Actual faults require source impedance and protection analysis.",
+      "kind": "ideal_fault",
+      "inputs": {
+        "V": 24,
+        "R": 4
+      },
+      "review_status": "exact arithmetic checked; real-world use prohibited"
+    },
+    {
+      "id": "NUM-180",
+      "outcome": "3369.06",
+      "topic": "Virtual fault-path calculation",
+      "prompt": "Fictional isolated 24 V DC model with a fault-path resistance of 6 Ω. Calculate current using I=V/R. Not a real installation fault-current estimate.",
+      "answer": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I=24/6=4 A. Actual faults require source impedance and protection analysis.",
+      "kind": "ideal_fault",
+      "inputs": {
+        "V": 24,
+        "R": 6
+      },
+      "review_status": "exact arithmetic checked; real-world use prohibited"
+    },
+    {
+      "id": "NUM-181",
+      "outcome": "3369.06",
+      "topic": "Virtual fault-path calculation",
+      "prompt": "Fictional isolated 30 V DC model with a fault-path resistance of 5 Ω. Calculate current using I=V/R. Not a real installation fault-current estimate.",
+      "answer": {
+        "numerator": 6,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I=30/5=6 A. Actual faults require source impedance and protection analysis.",
+      "kind": "ideal_fault",
+      "inputs": {
+        "V": 30,
+        "R": 5
+      },
+      "review_status": "exact arithmetic checked; real-world use prohibited"
+    },
+    {
+      "id": "NUM-182",
+      "outcome": "3369.06",
+      "topic": "Virtual fault-path calculation",
+      "prompt": "Fictional isolated 36 V DC model with a fault-path resistance of 6 Ω. Calculate current using I=V/R. Not a real installation fault-current estimate.",
+      "answer": {
+        "numerator": 6,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I=36/6=6 A. Actual faults require source impedance and protection analysis.",
+      "kind": "ideal_fault",
+      "inputs": {
+        "V": 36,
+        "R": 6
+      },
+      "review_status": "exact arithmetic checked; real-world use prohibited"
+    },
+    {
+      "id": "NUM-183",
+      "outcome": "3369.06",
+      "topic": "Virtual fault-path calculation",
+      "prompt": "Fictional isolated 48 V DC model with a fault-path resistance of 8 Ω. Calculate current using I=V/R. Not a real installation fault-current estimate.",
+      "answer": {
+        "numerator": 6,
+        "denominator": 1
+      },
+      "unit": "A",
+      "working": "I=48/8=6 A. Actual faults require source impedance and protection analysis.",
+      "kind": "ideal_fault",
+      "inputs": {
+        "V": 48,
+        "R": 8
+      },
+      "review_status": "exact arithmetic checked; real-world use prohibited"
+    }
+  ],
+  "scope": "virtual conceptual practice",
+  "verification": "all exact arithmetic recomputed from inputs"
+}
