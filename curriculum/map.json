@@ -215,50 +215,50 @@
             {
               "id": "3369.02",
               "topic": "Atomic theory and conductivity",
-              "status": "not_yet_available",
-              "lesson_url": null
+              "status": "beta_available",
+              "lesson_url": "/fundamentals/"
             },
             {
               "id": "3369.03",
               "topic": "Sources of electricity",
-              "status": "not_yet_available",
-              "lesson_url": null
+              "status": "beta_available",
+              "lesson_url": "/fundamentals/"
             },
             {
               "id": "3369.04",
               "topic": "Resistors and colour coding",
-              "status": "not_yet_available",
-              "lesson_url": null
+              "status": "beta_available",
+              "lesson_url": "/fundamentals/"
             },
             {
               "id": "3369.05",
               "topic": "Basic electrical circuits",
-              "status": "not_yet_available",
-              "lesson_url": null
+              "status": "beta_available",
+              "lesson_url": "/fundamentals/"
             },
             {
               "id": "3369.06",
               "topic": "DC circuit laws",
-              "status": "not_yet_available",
-              "lesson_url": null
+              "status": "beta_available",
+              "lesson_url": "/fundamentals/"
             },
             {
               "id": "3369.07",
               "topic": "Measure circuit parameters",
-              "status": "not_yet_available",
-              "lesson_url": null
+              "status": "beta_available",
+              "lesson_url": "/fundamentals/"
             },
             {
               "id": "3369.08",
               "topic": "Build and measure DC circuits",
-              "status": "not_yet_available",
-              "lesson_url": null
+              "status": "beta_available",
+              "lesson_url": "/fundamentals/"
             },
             {
               "id": "3369.09",
               "topic": "Work, power and energy",
-              "status": "not_yet_available",
-              "lesson_url": null
+              "status": "beta_available",
+              "lesson_url": "/fundamentals/"
             }
           ],
           "detail_status": "outcome_map"
