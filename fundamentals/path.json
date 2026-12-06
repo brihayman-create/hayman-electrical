@@ -45,7 +45,11 @@
         "application": "Electrical current in metals involves the collective drift of mobile electrons, not atoms travelling down a wire.",
         "pitfall": "Do not assume every material is always a perfect conductor or insulator. Moisture, temperature, voltage and material condition can change behaviour.",
         "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Count the protons first. Their total charge is positive. Count the electrons next; their total is negative. Subtract the two counts to obtain net charge.",
+        "reflection": "Before continuing, explain in your own words: atoms and charge. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -93,7 +97,11 @@
         "application": "Insulation is not an absolute barrier under all voltages or damage conditions; its rating and condition matter.",
         "pitfall": "Do not assume every material is always a perfect conductor or insulator. Moisture, temperature, voltage and material condition can change behaviour.",
         "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Distinguish the metal core from the surrounding jacket. In copper, electrons are mobile; in suitable insulation, charge movement is greatly restricted. The jacket separates the current path from its surroundings.",
+        "reflection": "Before continuing, explain in your own words: conductor and insulator. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -141,7 +149,11 @@
         "application": "A semiconductor is neither simply a bad metal nor an ideal insulator.",
         "pitfall": "Do not assume every material is always a perfect conductor or insulator. Moisture, temperature, voltage and material condition can change behaviour.",
         "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Doping changes the number and type of mobile carriers. A diode junction responds differently to forward and reverse bias; that is why semiconductor behaviour cannot be reduced to a fixed resistance.",
+        "reflection": "Before continuing, explain in your own words: semiconductors. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -189,7 +201,11 @@
         "application": "Use conventional current consistently in circuit calculations unless electron motion is specifically requested.",
         "pitfall": "Do not assume every material is always a perfect conductor or insulator. Moisture, temperature, voltage and material condition can change behaviour.",
         "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Mark the polarity of the source and choose a current arrow. Conventional current uses positive-charge direction; electron drift in metal is opposite. Both descriptions refer to the same circuit.",
+        "reflection": "Before continuing, explain in your own words: current directions. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -237,7 +253,11 @@
         "application": "A material’s conductivity cannot be inferred from its symbol alone; composition and physical conditions also matter.",
         "pitfall": "Do not assume every material is always a perfect conductor or insulator. Moisture, temperature, voltage and material condition can change behaviour.",
         "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Read the chemical symbol and atomic number. The symbol identifies the element; the atomic number counts protons. Neither alone specifies the conductivity of an alloy or compound.",
+        "reflection": "Before continuing, explain in your own words: periodic table. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -285,7 +305,11 @@
         "application": "Battery voltage, capacity and maximum safe current are different ratings.",
         "pitfall": "A source does not create energy from nothing. Batteries store chemical energy; generators convert motion; solar cells convert incident light.",
         "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Identify the chemical energy stored in the cell. A potential difference exists across its terminals; a closed external circuit lets energy reach the load. Voltage and ampere-hour capacity answer different questions.",
+        "reflection": "Before continuing, explain in your own words: batteries. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -333,7 +357,11 @@
         "application": "Generators do not create energy, and output power is limited by mechanical input and losses.",
         "pitfall": "A source does not create energy from nothing. Batteries store chemical energy; generators convert motion; solar cells convert incident light.",
         "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Start with the mechanical motion. Rotation changes magnetic flux through coils, inducing voltage. Electrical output requires mechanical input and is reduced by losses.",
+        "reflection": "Before continuing, explain in your own words: generators. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -381,7 +409,11 @@
         "application": "Solar panels require light, not necessarily high temperature; heat can reduce performance.",
         "pitfall": "A source does not create energy from nothing. Batteries store chemical energy; generators convert motion; solar cells convert incident light.",
         "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Start with incident light. Photons create charge carriers in a semiconductor junction, and the device separates them to produce electrical output. Shading reduces available light energy.",
+        "reflection": "Before continuing, explain in your own words: photovoltaics. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -429,7 +461,11 @@
         "application": "Heat alone is not enough: the device requires a temperature difference.",
         "pitfall": "A source does not create energy from nothing. Batteries store chemical energy; generators convert motion; solar cells convert incident light.",
         "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Locate the hot and cold junctions. A temperature difference produces the thermoelectric voltage; without a difference, the intended driving effect disappears.",
+        "reflection": "Before continuing, explain in your own words: thermoelectric sources. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -477,7 +513,11 @@
         "application": "A piezoelectric pulse is not a continuous power source without changing mechanical input.",
         "pitfall": "A source does not create energy from nothing. Batteries store chemical energy; generators convert motion; solar cells convert incident light.",
         "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Identify the mechanical stress applied to the crystal. The stress produces charge separation, so a sensor can report changing force without acting like a conventional battery.",
+        "reflection": "Before continuing, explain in your own words: piezoelectric sources. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -525,7 +565,11 @@
         "application": "Resistance is a component property; it is not the same quantity as current.",
         "pitfall": "A colour-coded value does not tell you the safe operating power. Check dissipation separately using P=I²R or P=V²/R.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Write V=IR and isolate the unknown. Divide volts by ohms to obtain amperes. Check by multiplying the calculated current by resistance to recover the applied voltage.",
+        "reflection": "Before continuing, explain in your own words: resistance. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -573,7 +617,11 @@
         "application": "Read the band orientation carefully; five-band resistors use a different digit arrangement.",
         "pitfall": "A colour-coded value does not tell you the safe operating power. Check dissipation separately using P=I²R or P=V²/R.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Read the two significant digits, then multiply by the third band. Apply the fourth band as a percentage range, not as another digit.",
+        "reflection": "Before continuing, explain in your own words: colour bands. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -638,7 +686,11 @@
         "application": "Tolerance does not guarantee a value stays fixed under every temperature or operating condition.",
         "pitfall": "A colour-coded value does not tell you the safe operating power. Check dissipation separately using P=I²R or P=V²/R.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Calculate the tolerance amount: nominal × percentage/100. Subtract it for the lower limit and add it for the upper limit.",
+        "reflection": "Before continuing, explain in your own words: tolerance. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -686,7 +738,11 @@
         "application": "A correct resistance value alone does not mean the component is safe for the power.",
         "pitfall": "A colour-coded value does not tell you the safe operating power. Check dissipation separately using P=I²R or P=V²/R.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Use P=I²R for a known current. Square current first, multiply by resistance, then compare watts to the component rating under its stated conditions.",
+        "reflection": "Before continuing, explain in your own words: power rating. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -734,7 +790,11 @@
         "application": "Choose a resistor by resistance, tolerance, power and operating conditions, not appearance alone.",
         "pitfall": "A colour-coded value does not tell you the safe operating power. Check dissipation separately using P=I²R or P=V²/R.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Identify the resistive element and how it is manufactured. Different constructions affect temperature stability, noise, inductance and power capability.",
+        "reflection": "Before continuing, explain in your own words: construction. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -782,7 +842,11 @@
         "application": "A source alone does not guarantee current: the path must be complete.",
         "pitfall": "Voltage is between two points; current flows through a path. Never interchange volts, amperes, ohms and watts.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Trace from one source terminal through the load and back to the other terminal. An open switch breaks that route, so the ideal steady-state current stops.",
+        "reflection": "Before continuing, explain in your own words: complete path. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -830,7 +894,11 @@
         "application": "Never describe voltage as flowing; current flows, while voltage is measured between points.",
         "pitfall": "Voltage is between two points; current flows through a path. Never interchange volts, amperes, ohms and watts.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Choose the two measurement points and a polarity. The reading is their potential difference; reversing meter leads reverses the sign.",
+        "reflection": "Before continuing, explain in your own words: voltage. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -878,7 +946,11 @@
         "application": "Current is not consumed by a resistor in a single series loop.",
         "pitfall": "Voltage is between two points; current flows through a path. Never interchange volts, amperes, ohms and watts.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Define a cross-section of the conductor. Current is the amount of charge crossing per second. In a series path, the same steady current crosses every section.",
+        "reflection": "Before continuing, explain in your own words: current. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -943,7 +1015,11 @@
         "application": "Ohm’s law is not a universal model for nonlinear devices such as diodes.",
         "pitfall": "Voltage is between two points; current flows through a path. Never interchange volts, amperes, ohms and watts.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Write the known voltage and resistance with units. Divide V by R for I; substitute the answer into V=IR as a check.",
+        "reflection": "Before continuing, explain in your own words: ohm law. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1008,7 +1084,11 @@
         "application": "Power in watts is not the same as energy in watt-hours.",
         "pitfall": "Voltage is between two points; current flows through a path. Never interchange volts, amperes, ohms and watts.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Multiply the voltage across the load by the current through it. If time is given, multiply watts by hours to find energy in Wh.",
+        "reflection": "Before continuing, explain in your own words: power. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1073,7 +1153,11 @@
         "application": "Adding branch currents is not a series-circuit method.",
         "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
         "lab_url": "/hayman-electrical/fundamentals/distribution.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Add resistances because the same current flows through each element. Calculate I from the total, then find each voltage drop and check their sum against the source.",
+        "reflection": "Before continuing, explain in your own words: series. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1138,7 +1222,11 @@
         "application": "Parallel resistance is less than either positive branch resistance.",
         "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
         "lab_url": "/hayman-electrical/fundamentals/distribution.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Each branch has the same node-to-node voltage. Find each branch current with I=V/R, add the currents and calculate equivalent resistance.",
+        "reflection": "Before continuing, explain in your own words: parallel. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1203,7 +1291,11 @@
         "application": "Choose consistent directions and signs before adding currents.",
         "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
         "lab_url": "/hayman-electrical/fundamentals/distribution.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Draw arrows into and out of the node. Sum entering currents, sum leaving currents, then solve for the unknown so the two totals agree.",
+        "reflection": "Before continuing, explain in your own words: kirchhoff current law. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1268,7 +1360,11 @@
         "application": "Voltage drops must be assigned a consistent loop direction and polarity.",
         "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
         "lab_url": "/hayman-electrical/fundamentals/distribution.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Choose a loop direction and record each source rise and component drop with a sign. Their signed sum must equal zero.",
+        "reflection": "Before continuing, explain in your own words: kirchhoff voltage law. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1316,7 +1412,11 @@
         "application": "Do not assume all visible resistors can be added directly.",
         "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
         "lab_url": "/hayman-electrical/fundamentals/distribution.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Simplify the parallel group before adding any series resistance. Calculate total current and power; expand back into branches to check currents and voltages.",
+        "reflection": "Before continuing, explain in your own words: combination and power. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1381,7 +1481,11 @@
         "application": "A load-only current estimate ignores the feedback of line drop on actual load current.",
         "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
         "lab_url": "/hayman-electrical/fundamentals/distribution.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Combine outgoing and return conductor resistances. Compute line drop as I×Rline and conductor heating as I²Rline; check how this changes load voltage.",
+        "reflection": "Before continuing, explain in your own words: line loss. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1446,7 +1550,11 @@
         "application": "Always define the system boundary before calculating efficiency.",
         "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
         "lab_url": "/hayman-electrical/fundamentals/distribution.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Choose useful output and total input. Divide output by input and multiply by 100; calculate losses as input minus output.",
+        "reflection": "Before continuing, explain in your own words: efficiency. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1511,7 +1619,11 @@
         "application": "Do not use the virtual fault examples to predict real short-circuit current, protective-device operation or safe work practices.",
         "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
         "lab_url": "/hayman-electrical/fundamentals/distribution.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Identify the source arrangement, neutral and each load. Solve ideal leg currents before finding their difference. Treat open-neutral and fault examples as separate hypothetical models with explicit assumptions.",
+        "reflection": "Before continuing, explain in your own words: balanced and faulted systems. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1575,7 +1687,11 @@
         "application": "Physical meter category, leads, isolation and safe procedure require supervised training.",
         "pitfall": "Resistance mode must not be applied to an energized circuit. Virtual meter knowledge does not qualify someone to perform live electrical testing.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Choose two nodes on the virtual schematic and read their potential difference. Compare it with the calculated resistor drop, including units and polarity.",
+        "reflection": "Before continuing, explain in your own words: voltage measurement. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1623,7 +1739,11 @@
         "application": "Incorrect real-world ammeter connections can create a hazardous short circuit.",
         "pitfall": "Resistance mode must not be applied to an energized circuit. Virtual meter knowledge does not qualify someone to perform live electrical testing.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Locate the current path in the virtual circuit. Compare the virtual ammeter value to I=V/R. Physical ammeter connections require supervised instruction.",
+        "reflection": "Before continuing, explain in your own words: current measurement. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1671,7 +1791,11 @@
         "application": "Never use resistance mode on energized equipment; isolate and verify de-energization under qualified supervision.",
         "pitfall": "Resistance mode must not be applied to an energized circuit. Virtual meter knowledge does not qualify someone to perform live electrical testing.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Confirm the virtual circuit is isolated. The resistance display reflects the test instrument’s model, not a reading that can safely be taken on energized equipment.",
+        "reflection": "Before continuing, explain in your own words: resistance measurement. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1735,7 +1859,11 @@
         "application": "Check both the numeric value and the unit prefix before comparing readings.",
         "pitfall": "Resistance mode must not be applied to an energized circuit. Virtual meter knowledge does not qualify someone to perform live electrical testing.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Convert to a common unit before comparing. Multiply amperes by 1000 for milliamperes and millivolts by 0.001 for volts.",
+        "reflection": "Before continuing, explain in your own words: units and range. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1783,7 +1911,11 @@
         "application": "For AC or non-resistive loads, multiplying RMS voltage and current gives apparent power, not necessarily real watts.",
         "pitfall": "Resistance mode must not be applied to an energized circuit. Virtual meter knowledge does not qualify someone to perform live electrical testing.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "For ideal DC, multiply the load voltage by current to find watts. For AC, distinguish apparent power from real power when phase angle matters.",
+        "reflection": "Before continuing, explain in your own words: power measurement. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1831,7 +1963,11 @@
         "application": "A diagram is a logical representation, not a substitute for physical inspection.",
         "pitfall": "Two branches sharing the same two nodes are parallel. A virtual construction is not evidence of physical wiring competency.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Identify each node, component and conducting path. Check that the load has a return path before predicting any current.",
+        "reflection": "Before continuing, explain in your own words: identify components. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1896,7 +2032,11 @@
         "application": "A wire that bypasses a resistor changes the topology and can invalidate the model.",
         "pitfall": "Two branches sharing the same two nodes are parallel. A virtual construction is not evidence of physical wiring competency.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Connect resistors in a single conceptual path. Add resistance, calculate current, and predict each drop before inspecting the virtual meter.",
+        "reflection": "Before continuing, explain in your own words: virtual series build. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -1961,7 +2101,11 @@
         "application": "Two components merely drawn beside each other are not necessarily parallel.",
         "pitfall": "Two branches sharing the same two nodes are parallel. A virtual construction is not evidence of physical wiring competency.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Confirm both branch endpoints share the same pair of nodes. Calculate branch currents separately and add them at the source.",
+        "reflection": "Before continuing, explain in your own words: virtual parallel build. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -2009,7 +2153,11 @@
         "application": "Verify node connections instead of relying on visual proximity.",
         "pitfall": "Two branches sharing the same two nodes are parallel. A virtual construction is not evidence of physical wiring competency.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Identify the parallel group by common nodes. Reduce it, add the series portion, then check the expanded branch voltages.",
+        "reflection": "Before continuing, explain in your own words: virtual combination build. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -2057,7 +2205,11 @@
         "application": "Agreement with a simulation is not proof of correct physical assembly.",
         "pitfall": "Two branches sharing the same two nodes are parallel. A virtual construction is not evidence of physical wiring competency.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Write the prediction with units before looking at the meter. Subtract predicted from displayed value and explain any discrepancy in model, units or connection.",
+        "reflection": "Before continuing, explain in your own words: compare prediction and meter. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -2105,7 +2257,11 @@
         "application": "Never treat a completed virtual quiz as authorization to work on energized equipment.",
         "pitfall": "Two branches sharing the same two nodes are parallel. A virtual construction is not evidence of physical wiring competency.",
         "lab_url": "/hayman-electrical/fundamentals/simulator.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Separate theoretical understanding from supervised work. Explain the virtual circuit, then record that physical competency requires observed construction and measurement.",
+        "reflection": "Before continuing, explain in your own words: physical practice boundaries. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -2153,7 +2309,11 @@
         "application": "Energy and power answer different questions: how much versus how quickly.",
         "pitfall": "Watts are not watt-hours. A 100 W load running two hours uses 200 Wh, not 200 W of energy.",
         "lab_url": "/hayman-electrical/fundamentals/calculations.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Divide energy in joules by elapsed seconds to obtain average watts. Multiply the result by seconds to check the original joules.",
+        "reflection": "Before continuing, explain in your own words: power and energy. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -2218,7 +2378,11 @@
         "application": "Do not confuse 300 Wh with 300 W.",
         "pitfall": "Watts are not watt-hours. A 100 W load running two hours uses 200 Wh, not 200 W of energy.",
         "lab_url": "/hayman-electrical/fundamentals/calculations.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Multiply steady power in watts by elapsed hours. To convert Wh to joules, multiply by 3600.",
+        "reflection": "Before continuing, explain in your own words: watt-hours. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -2283,7 +2447,11 @@
         "application": "A kWh is an energy unit, despite containing the word watt.",
         "pitfall": "Watts are not watt-hours. A 100 W load running two hours uses 200 Wh, not 200 W of energy.",
         "lab_url": "/hayman-electrical/fundamentals/calculations.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Convert kWh to Wh by multiplying by 1000; to joules, multiply by 3,600,000.",
+        "reflection": "Before continuing, explain in your own words: kilowatt-hours. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -2348,7 +2516,11 @@
         "application": "If force and displacement are not aligned, use the force component along displacement.",
         "pitfall": "Watts are not watt-hours. A 100 W load running two hours uses 200 Wh, not 200 W of energy.",
         "lab_url": "/hayman-electrical/fundamentals/calculations.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Multiply force by displacement only when the force acts along that displacement. Otherwise use the component of force along motion.",
+        "reflection": "Before continuing, explain in your own words: mechanical work. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -2412,7 +2584,11 @@
         "application": "No real conversion device is perfectly efficient.",
         "pitfall": "Watts are not watt-hours. A 100 W load running two hours uses 200 Wh, not 200 W of energy.",
         "lab_url": "/hayman-electrical/fundamentals/calculations.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Name the input energy and useful output form. Identify other forms, such as heat and sound, to account for losses.",
+        "reflection": "Before continuing, explain in your own words: energy conversion. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     },
     {
@@ -2460,7 +2636,11 @@
         "application": "Energy is conserved; “lost” energy is transferred into other forms, not destroyed.",
         "pitfall": "Watts are not watt-hours. A 100 W load running two hours uses 200 Wh, not 200 W of energy.",
         "lab_url": "/hayman-electrical/fundamentals/calculations.html",
-        "status": "individual instructional explanation and worked example; expert review pending"
+        "status": "individual instructional explanation and worked example; expert review pending",
+        "reasoning_steps": "Divide useful output by input. Multiply by 100 for percentage, then subtract useful output from input to identify the energy not delivered usefully.",
+        "reflection": "Before continuing, explain in your own words: efficiency and loss. What would change if one of the conditions in the example changed?",
+        "assumptions": "Examples use simplified introductory electrical models. Real equipment ratings, protective devices, and physical work require qualified supervision.",
+        "prerequisite": "Review the previous lesson if the terms, units or relationships in this example are unfamiliar."
       }
     }
   ],
