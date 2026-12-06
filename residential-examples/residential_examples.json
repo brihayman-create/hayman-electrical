@@ -1,0 +1,410 @@
+{
+  "examples": [
+    {
+      "id": "3369.02-01",
+      "outcome": "3369.02",
+      "scene": "A homeowner asks why a copper wire can carry electricity but the plastic covering cannot.",
+      "school": "Use an atom model to distinguish positive protons, negative electrons and net charge. Explain why mobile charge carriers matter in metals.",
+      "problem": "A homeowner asks why a copper wire can carry electricity but the plastic covering cannot.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.02-02",
+      "outcome": "3369.02",
+      "scene": "A residential cable has a copper conductor surrounded by a polymer jacket. The jacket is damaged before installation.",
+      "school": "Compare conductors and insulators, identify the purpose of insulation and explain why ratings and condition matter.",
+      "problem": "A residential cable has a copper conductor surrounded by a polymer jacket. The jacket is damaged before installation.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.02-03",
+      "outcome": "3369.02",
+      "scene": "A modern dimmer or electronic thermostat contains semiconductor components rather than a simple mechanical switch.",
+      "school": "Explain how doping and semiconductor junctions make controlled electrical behaviour possible.",
+      "problem": "A modern dimmer or electronic thermostat contains semiconductor components rather than a simple mechanical switch.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.02-04",
+      "outcome": "3369.02",
+      "scene": "A diagram of a battery-powered doorbell shows arrows for current while the class discusses electrons moving in copper.",
+      "school": "Distinguish conventional current from electron drift and apply one consistent direction to circuit diagrams.",
+      "problem": "A diagram of a battery-powered doorbell shows arrows for current while the class discusses electrons moving in copper.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.02-05",
+      "outcome": "3369.02",
+      "scene": "An apprentice reads copper, aluminum and silicon in a material specification for home electrical equipment.",
+      "school": "Identify element symbols and atomic numbers, then explain why material selection requires more than a chemical symbol.",
+      "problem": "An apprentice reads copper, aluminum and silicon in a material specification for home electrical equipment.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.03-01",
+      "outcome": "3369.03",
+      "scene": "A home has a battery-backed smoke alarm and a rechargeable emergency light.",
+      "school": "Explain stored chemical energy, terminal voltage and how a closed load circuit transfers energy.",
+      "problem": "A home has a battery-backed smoke alarm and a rechargeable emergency light.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.03-02",
+      "outcome": "3369.03",
+      "scene": "A standby generator supplies a house during an outage through approved transfer equipment.",
+      "school": "Trace mechanical input through electromagnetic induction to electrical output and identify conversion losses.",
+      "problem": "A standby generator supplies a house during an outage through approved transfer equipment.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.03-03",
+      "outcome": "3369.03",
+      "scene": "Solar panels on a residential roof produce less energy when a tree shades part of the array.",
+      "school": "Explain photovoltaic conversion, incident light, and the distinction between voltage, current and energy.",
+      "problem": "Solar panels on a residential roof produce less energy when a tree shades part of the array.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.03-04",
+      "outcome": "3369.03",
+      "scene": "A gas appliance or remote sensor uses a temperature-sensitive electrical device.",
+      "school": "Explain the Seebeck effect and why a temperature difference, rather than temperature alone, matters.",
+      "problem": "A gas appliance or remote sensor uses a temperature-sensitive electrical device.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.03-05",
+      "outcome": "3369.03",
+      "scene": "A door or window sensor uses a material that responds electrically to pressure or vibration.",
+      "school": "Describe the piezoelectric effect and distinguish a transient sensor signal from a sustained power supply.",
+      "problem": "A door or window sensor uses a material that responds electrically to pressure or vibration.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.04-01",
+      "outcome": "3369.04",
+      "scene": "An electronic doorbell control board contains resistors that limit current through small components.",
+      "school": "Define resistance, use V=IR and describe the limits of the ideal-resistor model.",
+      "problem": "An electronic doorbell control board contains resistors that limit current through small components.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.04-02",
+      "outcome": "3369.04",
+      "scene": "A technician identifies a colour-banded resistor on a low-voltage control board.",
+      "school": "Read significant digits, multiplier and tolerance bands, and calculate the nominal value.",
+      "problem": "A technician identifies a colour-banded resistor on a low-voltage control board.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.04-03",
+      "outcome": "3369.04",
+      "scene": "Two nominally identical resistors from a box measure slightly different values.",
+      "school": "Calculate minimum and maximum resistance from nominal value and tolerance.",
+      "problem": "Two nominally identical resistors from a box measure slightly different values.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.04-04",
+      "outcome": "3369.04",
+      "scene": "A small resistor on a low-voltage board overheats because its power rating is too low.",
+      "school": "Calculate P=I²R and compare the result with the rated dissipation under stated conditions.",
+      "problem": "A hypothetical 12 V low-voltage control circuit has a 24 Ω resistor across the source. Find current and resistor heating.",
+      "steps": "I=V/R=12/24=0.5 A. P=VI=12×0.5=6 W. Check: I²R=0.5²×24=6 W.",
+      "meaning": "The resistor would dissipate 6 W in this ideal model. A small 0.25 W resistor would not have an adequate rating; actual selection requires datasheet and thermal conditions."
+    },
+    {
+      "id": "3369.04-05",
+      "outcome": "3369.04",
+      "scene": "A replacement resistor must be selected for a residential electronic control module.",
+      "school": "Compare metal-film and wirewound construction, and identify value, tolerance and power as separate specifications.",
+      "problem": "A replacement resistor must be selected for a residential electronic control module.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.05-01",
+      "outcome": "3369.05",
+      "scene": "A porch light stops illuminating when its switch opens the circuit.",
+      "school": "Identify source, conductors, load, switch and a complete return path.",
+      "problem": "A porch light stops illuminating when its switch opens the circuit.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.05-02",
+      "outcome": "3369.05",
+      "scene": "A low-voltage doorbell transformer provides a potential difference to its load.",
+      "school": "Define voltage between two points and use correct meter polarity in a virtual model.",
+      "problem": "A low-voltage doorbell transformer provides a potential difference to its load.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.05-03",
+      "outcome": "3369.05",
+      "scene": "Two lamps are on one branch circuit, but the current through each branch differs.",
+      "school": "Define current and distinguish series-path current from branch currents.",
+      "problem": "Two lamps are on one branch circuit, but the current through each branch differs.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.05-04",
+      "outcome": "3369.05",
+      "scene": "A low-voltage landscape light is represented by an ideal 12 V source and 6 Ω load.",
+      "school": "Rearrange V=IR to solve current, resistance or voltage and check units.",
+      "problem": "A low-voltage landscape light is represented by an ideal 12 V source and 6 Ω load.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.05-05",
+      "outcome": "3369.05",
+      "scene": "A 120 V resistive heater has a nameplate wattage that relates to the current it draws.",
+      "school": "Use P=VI for a specified ideal resistive load and distinguish watts from watt-hours.",
+      "problem": "A hypothetical 120 V purely resistive heater is rated 1,500 W. Estimate steady current and energy for two hours.",
+      "steps": "I=P/V=1500/120=12.5 A. E=Pt=1.5 kW×2 h=3 kWh.",
+      "meaning": "This is a classroom steady-state example, not circuit sizing or installation advice. Distinguish 12.5 A from 3 kWh."
+    },
+    {
+      "id": "3369.06-01",
+      "outcome": "3369.06",
+      "scene": "A string of old-style decorative lights is represented by two ideal series resistors.",
+      "school": "Find total series resistance, shared current and voltage drops; verify Kirchhoff voltage law.",
+      "problem": "A classroom model of two decorative-light resistors has 4 Ω and 8 Ω in series on 12 V. Find all drops and power.",
+      "steps": "Rtotal=4+8=12 Ω. I=12/12=1 A. V1=1×4=4 V; V2=1×8=8 V. P1=1²×4=4 W; P2=1²×8=8 W.",
+      "meaning": "Check: 4+8=12 V and 4+8=12 W=VI. This ideal series model is not a representation of typical modern residential lamp wiring."
+    },
+    {
+      "id": "3369.06-02",
+      "outcome": "3369.06",
+      "scene": "Two independent lighting loads are supplied by the same nominal 120 V branch.",
+      "school": "Recognize parallel branches, calculate branch currents and total current.",
+      "problem": "Two hypothetical 120 V resistive lighting loads draw 60 W and 120 W on separate parallel branches. Find branch and source currents.",
+      "steps": "I1=60/120=0.5 A. I2=120/120=1 A. Itotal=0.5+1=1.5 A. Ptotal=60+120=180 W.",
+      "meaning": "Each branch sees 120 V in the ideal model; source current is the sum. Actual lamps can have nonlinear drivers or starting currents."
+    },
+    {
+      "id": "3369.06-03",
+      "outcome": "3369.06",
+      "scene": "A junction box diagram shows one incoming branch current dividing between two lighting loads.",
+      "school": "Use Kirchhoff current law to balance incoming and outgoing currents.",
+      "problem": "A classroom junction model shows 7 A entering and 2 A leaving one branch. Find the other outgoing current.",
+      "steps": "Kirchhoff current law: 7 A=2 A+Iunknown, so Iunknown=5 A.",
+      "meaning": "The same result follows from conservation of charge. Assign current-arrow directions before applying signs."
+    },
+    {
+      "id": "3369.06-04",
+      "outcome": "3369.06",
+      "scene": "A classroom model of a porch-light circuit includes a source and two resistive voltage drops.",
+      "school": "Use Kirchhoff voltage law to balance a closed-loop source and drops.",
+      "problem": "A 24 V low-voltage training loop has two known drops of 9 V and 6 V. Find the remaining drop.",
+      "steps": "+24−9−6−Vunknown=0, therefore Vunknown=9 V. Check: 9+6+9=24 V.",
+      "meaning": "The loop balance checks the calculation but does not determine whether a real circuit is safely installed."
+    },
+    {
+      "id": "3369.06-05",
+      "outcome": "3369.06",
+      "scene": "A low-voltage home-control circuit contains one series resistor and two parallel loads.",
+      "school": "Reduce a combination circuit and check branch voltage, current and power.",
+      "problem": "A hypothetical 12 V controller has a 3 Ω series resistor followed by two 6 Ω parallel resistors. Find total and branch currents.",
+      "steps": "Rparallel=(6×6)/(6+6)=3 Ω; Rtotal=3+3=6 Ω; Isource=12/6=2 A. Series drop=2×3=6 V. Each branch has 6 V and draws 1 A.",
+      "meaning": "Check KCL: 1+1=2 A. Source power=24 W; series loss=12 W and branches dissipate 6 W each."
+    },
+    {
+      "id": "3369.06-06",
+      "outcome": "3369.06",
+      "scene": "A long low-voltage garden-light cable causes a lower voltage at the lamp than at the source.",
+      "school": "Calculate two-conductor voltage drop and I²R line loss under explicit assumptions.",
+      "problem": "A 12 V hypothetical garden-light model uses a 10 Ω lamp and 0.5 Ω in each of the outgoing and return conductors. Find current and lamp voltage.",
+      "steps": "Rtotal=10+0.5+0.5=11 Ω. I=12/11≈1.091 A. Vlamp=I×10≈10.91 V. Combined cable drop=I×1≈1.09 V. Cable loss=I²×1≈1.19 W.",
+      "meaning": "Check: 10.91+1.09≈12 V. Current is not 12/10 A because conductor resistance also affects it."
+    },
+    {
+      "id": "3369.06-07",
+      "outcome": "3369.06",
+      "scene": "A residential low-voltage lighting system delivers less useful power than it receives.",
+      "school": "Define the system boundary, calculate efficiency and account for conductor losses.",
+      "problem": "A low-voltage lighting source supplies 100 W; useful lamp power is 92 W. Find line-loss power and efficiency.",
+      "steps": "Ploss=100−92=8 W. Efficiency=(92/100)×100=92%.",
+      "meaning": "The 8 W is dissipated or transferred elsewhere within the chosen boundary. Efficiency is not the same as power factor."
+    },
+    {
+      "id": "3369.06-08",
+      "outcome": "3369.06",
+      "scene": "A 120/240 V residential panel supplies unequal resistive loads on opposite legs; an open neutral is discussed as a hazard.",
+      "school": "Explain ideal leg and neutral currents, voltage division with an open neutral, and why fault equivalents are not field predictions.",
+      "problem": "An ideal centre-tapped 120/240 V model has one 120 V leg drawing 12 A and the opposite leg drawing 7 A through resistive loads. Find neutral-current magnitude and total load power.",
+      "steps": "Ineutral=|12−7|=5 A for opposite-phase resistive legs with an ideal intact neutral. Ptotal=120×12+120×7=2,280 W.",
+      "meaning": "The difference formula depends on the stated split-phase, resistive, intact-neutral assumptions. Do not apply it blindly to harmonics, open-neutral conditions or faults."
+    },
+    {
+      "id": "3369.07-01",
+      "outcome": "3369.07",
+      "scene": "A qualified electrician demonstrates a voltage reading across a de-energized training-board source model and a simulated receptacle load.",
+      "school": "Identify voltage measurement points, polarity and the need for supervised safe procedures.",
+      "problem": "A qualified electrician demonstrates a voltage reading across a de-energized training-board source model and a simulated receptacle load.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.07-02",
+      "outcome": "3369.07",
+      "scene": "A virtual ammeter displays the current supplied to a resistive lighting load.",
+      "school": "Explain series current measurement conceptually and why incorrect physical connections are hazardous.",
+      "problem": "A virtual ammeter displays the current supplied to a resistive lighting load.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.07-03",
+      "outcome": "3369.07",
+      "scene": "A disconnected, isolated component from a residential control board is checked in a supervised training lab.",
+      "school": "Explain resistance mode and why the circuit must be isolated and verified de-energized.",
+      "problem": "A disconnected, isolated component from a residential control board is checked in a supervised training lab.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.07-04",
+      "outcome": "3369.07",
+      "scene": "A meter shows 0.075 A for a small residential electronic load.",
+      "school": "Convert between A and mA, V and mV, and interpret display ranges.",
+      "problem": "A low-voltage sensor draws 0.075 A and its documentation gives current in milliamperes. Convert the reading.",
+      "steps": "0.075 A×1000 mA/A=75 mA. Check: 75 mA÷1000=0.075 A.",
+      "meaning": "The numeric value changes with the prefix; the physical current does not."
+    },
+    {
+      "id": "3369.07-05",
+      "outcome": "3369.07",
+      "scene": "A virtual meter shows 120 V and 5 A for a purely resistive training load.",
+      "school": "Calculate DC or unity-power-factor resistive power and distinguish AC real from apparent power.",
+      "problem": "An ideal 120 V resistive training load draws 5 A. Find real power under the unity-power-factor assumption.",
+      "steps": "P=VI=120×5=600 W. For a general AC load, apparent power is 600 VA and real watts also depend on power factor.",
+      "meaning": "Do not call 600 VA automatically 600 W unless the stated assumptions justify it."
+    },
+    {
+      "id": "3369.08-01",
+      "outcome": "3369.08",
+      "scene": "A house-lighting schematic shows a supply, a switch, a lamp and return conductors.",
+      "school": "Identify the components and nodes before predicting the circuit state.",
+      "problem": "A house-lighting schematic shows a supply, a switch, a lamp and return conductors.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.08-02",
+      "outcome": "3369.08",
+      "scene": "An apprentice builds a low-voltage series circuit on a classroom simulator, not household wiring.",
+      "school": "Predict total resistance, current and voltage drops before using virtual instruments.",
+      "problem": "An apprentice builds a low-voltage series circuit on a classroom simulator, not household wiring.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.08-03",
+      "outcome": "3369.08",
+      "scene": "A classroom model represents two residential lamps on separate parallel branches.",
+      "school": "Identify common nodes and calculate each branch current and the total.",
+      "problem": "A virtual residential-lighting model has two 10 Ω branches across an ideal 10 V training supply. Find each branch current.",
+      "steps": "I1=10/10=1 A; I2=10/10=1 A; Itotal=2 A. Equivalent R=V/I=10/2=5 Ω.",
+      "meaning": "This virtual example teaches parallel nodes; it is not a physical household wiring exercise."
+    },
+    {
+      "id": "3369.08-04",
+      "outcome": "3369.08",
+      "scene": "A simulated control board combines a series resistor with two parallel loads.",
+      "school": "Reduce the combination and compare predicted readings with virtual meters.",
+      "problem": "A simulated control board combines a series resistor with two parallel loads.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.08-05",
+      "outcome": "3369.08",
+      "scene": "A simulated residential lighting load produces a meter reading different from the initial prediction.",
+      "school": "Check model assumptions, units, nodes and component values before changing a calculation.",
+      "problem": "A simulated residential lighting load produces a meter reading different from the initial prediction.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.08-06",
+      "outcome": "3369.08",
+      "scene": "A learner can solve a virtual lighting circuit but has not constructed a real circuit under supervision.",
+      "school": "Distinguish theoretical proficiency from observed practical trade competency.",
+      "problem": "A learner can solve a virtual lighting circuit but has not constructed a real circuit under supervision.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.09-01",
+      "outcome": "3369.09",
+      "scene": "A residential electric heater transfers electrical energy into heat at a specified rate.",
+      "school": "Distinguish watts from joules and calculate average power from energy and time.",
+      "problem": "A residential electric heater transfers electrical energy into heat at a specified rate.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.09-02",
+      "outcome": "3369.09",
+      "scene": "A 60 W lamp operates for five hours in a home.",
+      "school": "Calculate watt-hours from constant power and elapsed time.",
+      "problem": "A 60 W lamp is used for 5 hours. Calculate electrical energy in Wh and joules.",
+      "steps": "E=60 W×5 h=300 Wh. In joules: 300×3600=1,080,000 J.",
+      "meaning": "The lamp rating is a power, while 300 Wh describes energy over five hours."
+    },
+    {
+      "id": "3369.09-03",
+      "outcome": "3369.09",
+      "scene": "A household electricity bill lists energy consumption in kilowatt-hours.",
+      "school": "Convert between kWh, Wh and joules, and interpret energy use.",
+      "problem": "A household appliance uses 0.75 kWh. Convert that energy to Wh and joules.",
+      "steps": "0.75×1000=750 Wh. 0.75×3,600,000=2,700,000 J.",
+      "meaning": "kWh is an energy unit and is the common basis for residential energy billing."
+    },
+    {
+      "id": "3369.09-04",
+      "outcome": "3369.09",
+      "scene": "An electric garage-door opener lifts a load through a specified distance.",
+      "school": "Calculate ideal mechanical work from force and displacement along the same direction.",
+      "problem": "An electric garage-door opener lifts a load through a specified distance.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.09-05",
+      "outcome": "3369.09",
+      "scene": "A residential ventilation fan converts electrical input into rotating mechanical output.",
+      "school": "Identify useful mechanical output and heat or sound losses.",
+      "problem": "A residential ventilation fan converts electrical input into rotating mechanical output.",
+      "steps": "Identify the electrical components, what is known, and the principle that explains the situation. Describe the relationship in your own words before selecting a formula.",
+      "meaning": "Connect the observation to the electrical principle. A residential observation alone does not prove that a circuit is safe or correctly installed."
+    },
+    {
+      "id": "3369.09-06",
+      "outcome": "3369.09",
+      "scene": "A residential appliance receives more electrical energy than the useful work it delivers.",
+      "school": "Calculate efficiency and account for losses without implying energy disappears.",
+      "problem": "A hypothetical motor takes 500 J electrical input and delivers 350 J useful mechanical work. Find efficiency and other energy transfers.",
+      "steps": "Efficiency=350/500×100=70%. Difference=500−350=150 J transferred into other forms such as heat or sound.",
+      "meaning": "Energy is conserved; the 150 J is not destroyed. The useful-output definition determines the efficiency calculation."
+    }
+  ],
+  "status": "instructional beta; instructor review pending"
+}
