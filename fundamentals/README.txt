@@ -1,3 +1,2 @@
-INTEGRATION: upload residential_intro.js and residential_examples.json into fundamentals/. In the existing fundamentals/index.html add exactly this line immediately before </body>:
-<script type="module" src="/hayman-electrical/fundamentals/residential_intro.js"></script>
-The matching residential scene appears before the existing lesson content on each new lesson index. Existing path.js, path.json, questions and saved progress remain unchanged. Test in browser before use.
+COMPLETE REPLACEMENT LEARNING FRONTEND
+Upload index.html, lesson_app.js and lessons.json into the existing fundamentals/ folder on test-v2.5. This replaces the fundamentals landing page but does not delete existing path.js, path.json, simulators, labs, assessments or progress data. It shows definitions before residential examples. The existing quiz flow is not integrated into this new lesson page; it remains in the existing files. Classroom beta, not professionally approved.
