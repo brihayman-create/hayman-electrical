@@ -35,7 +35,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Electrical behaviour starts with charge and materials. Metals contain mobile electrons; insulation limits unwanted current paths. Material choice is about electrical properties and conditions, not appearance.",
+        "concept": "An atom has a positively charged nucleus and negatively charged electrons. Neutral means equal proton and electron counts, not an absence of charged particles.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A neutral atom with 11 protons has 11 electrons. If it gains one electron, its net charge is −1 elementary charge.",
+        "worked_reason": "Electrical current in metals involves the collective drift of mobile electrons, not atoms travelling down a wire.",
+        "application": "Electrical current in metals involves the collective drift of mobile electrons, not atoms travelling down a wire.",
+        "pitfall": "Do not assume every material is always a perfect conductor or insulator. Moisture, temperature, voltage and material condition can change behaviour.",
+        "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.02-02",
@@ -72,7 +83,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Electrical behaviour starts with charge and materials. Metals contain mobile electrons; insulation limits unwanted current paths. Material choice is about electrical properties and conditions, not appearance.",
+        "concept": "Copper has many mobile charge carriers, allowing current to pass with relatively low resistance. A suitable insulating jacket greatly restricts charge movement under its rated conditions.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "Imagine a copper conductor enclosed by intact PVC insulation: current travels in the copper path while the jacket separates that conductor from nearby objects.",
+        "worked_reason": "Insulation is not an absolute barrier under all voltages or damage conditions; its rating and condition matter.",
+        "application": "Insulation is not an absolute barrier under all voltages or damage conditions; its rating and condition matter.",
+        "pitfall": "Do not assume every material is always a perfect conductor or insulator. Moisture, temperature, voltage and material condition can change behaviour.",
+        "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.02-03",
@@ -109,7 +131,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Electrical behaviour starts with charge and materials. Metals contain mobile electrons; insulation limits unwanted current paths. Material choice is about electrical properties and conditions, not appearance.",
+        "concept": "Silicon is a semiconductor: its conductivity can be controlled by adding small amounts of impurities (doping) and by electric fields. This enables diodes and transistors.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A diode made from semiconductor junctions can allow current preferentially in one direction under appropriate bias.",
+        "worked_reason": "A semiconductor is neither simply a bad metal nor an ideal insulator.",
+        "application": "A semiconductor is neither simply a bad metal nor an ideal insulator.",
+        "pitfall": "Do not assume every material is always a perfect conductor or insulator. Moisture, temperature, voltage and material condition can change behaviour.",
+        "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.02-04",
@@ -146,7 +179,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Electrical behaviour starts with charge and materials. Metals contain mobile electrons; insulation limits unwanted current paths. Material choice is about electrical properties and conditions, not appearance.",
+        "concept": "Conventional current is defined as flowing from higher to lower potential through an external resistive path. In metals, negatively charged electrons drift in the opposite direction.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "Draw a DC battery with conventional current clockwise; the electron drift in the copper wires is counterclockwise.",
+        "worked_reason": "Use conventional current consistently in circuit calculations unless electron motion is specifically requested.",
+        "application": "Use conventional current consistently in circuit calculations unless electron motion is specifically requested.",
+        "pitfall": "Do not assume every material is always a perfect conductor or insulator. Moisture, temperature, voltage and material condition can change behaviour.",
+        "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.02-05",
@@ -183,7 +227,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Electrical behaviour starts with charge and materials. Metals contain mobile electrons; insulation limits unwanted current paths. Material choice is about electrical properties and conditions, not appearance.",
+        "concept": "The periodic table identifies elements by symbols and atomic numbers. Atomic number is the number of protons in an atom of that element.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "Cu identifies copper, Al identifies aluminum and Si identifies silicon; each has different electrical applications.",
+        "worked_reason": "A material’s conductivity cannot be inferred from its symbol alone; composition and physical conditions also matter.",
+        "application": "A material’s conductivity cannot be inferred from its symbol alone; composition and physical conditions also matter.",
+        "pitfall": "Do not assume every material is always a perfect conductor or insulator. Moisture, temperature, voltage and material condition can change behaviour.",
+        "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.03-01",
@@ -220,7 +275,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Electricity is supplied by converting another form of energy. Identify the input energy, the conversion mechanism and the electrical output before comparing sources.",
+        "concept": "A battery stores energy chemically. A cell’s electrochemical reactions establish a potential difference; a closed external circuit allows energy transfer.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A 12 V battery connected to an appropriate 6 Ω ideal resistor produces I=12/6=2 A; the battery is a source, not a resistor.",
+        "worked_reason": "Battery voltage, capacity and maximum safe current are different ratings.",
+        "application": "Battery voltage, capacity and maximum safe current are different ratings.",
+        "pitfall": "A source does not create energy from nothing. Batteries store chemical energy; generators convert motion; solar cells convert incident light.",
+        "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.03-02",
@@ -257,7 +323,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Electricity is supplied by converting another form of energy. Identify the input energy, the conversion mechanism and the electrical output before comparing sources.",
+        "concept": "A generator converts mechanical input into electrical output by electromagnetic induction: changing magnetic flux through a conductor induces voltage.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A turbine rotates a generator; motion is the energy input and electrical output depends on the generator and connected load.",
+        "worked_reason": "Generators do not create energy, and output power is limited by mechanical input and losses.",
+        "application": "Generators do not create energy, and output power is limited by mechanical input and losses.",
+        "pitfall": "A source does not create energy from nothing. Batteries store chemical energy; generators convert motion; solar cells convert incident light.",
+        "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.03-03",
@@ -294,7 +371,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Electricity is supplied by converting another form of energy. Identify the input energy, the conversion mechanism and the electrical output before comparing sources.",
+        "concept": "A photovoltaic cell converts incident light energy directly to electrical energy using semiconductor junctions.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "Shade a virtual panel and its available output typically decreases; connecting cells changes voltage and current capability.",
+        "worked_reason": "Solar panels require light, not necessarily high temperature; heat can reduce performance.",
+        "application": "Solar panels require light, not necessarily high temperature; heat can reduce performance.",
+        "pitfall": "A source does not create energy from nothing. Batteries store chemical energy; generators convert motion; solar cells convert incident light.",
+        "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.03-04",
@@ -331,7 +419,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Electricity is supplied by converting another form of energy. Identify the input energy, the conversion mechanism and the electrical output before comparing sources.",
+        "concept": "A thermoelectric generator can create a voltage from a temperature difference through the Seebeck effect.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "Place two junctions at different temperatures in a thermoelectric model; a measurable voltage may appear even without moving parts.",
+        "worked_reason": "Heat alone is not enough: the device requires a temperature difference.",
+        "application": "Heat alone is not enough: the device requires a temperature difference.",
+        "pitfall": "A source does not create energy from nothing. Batteries store chemical energy; generators convert motion; solar cells convert incident light.",
+        "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.03-05",
@@ -368,7 +467,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Electricity is supplied by converting another form of energy. Identify the input energy, the conversion mechanism and the electrical output before comparing sources.",
+        "concept": "Piezoelectric materials develop electric charge when mechanically stressed. They are useful for sensing force, pressure and vibration.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "Compress a piezoelectric sensor in a conceptual model and observe a charge signal that depends on applied stress.",
+        "worked_reason": "A piezoelectric pulse is not a continuous power source without changing mechanical input.",
+        "application": "A piezoelectric pulse is not a continuous power source without changing mechanical input.",
+        "pitfall": "A source does not create energy from nothing. Batteries store chemical energy; generators convert motion; solar cells convert incident light.",
+        "lab_url": "/hayman-electrical/fundamentals/topic_labs.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.04-01",
@@ -405,7 +515,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "A resistor limits current in a circuit model and converts electrical energy to heat. Read the value, tolerance and power rating as separate properties.",
+        "concept": "Resistance measures opposition to current, in ohms (Ω). For an ideal resistor at fixed temperature, V=IR.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "With 12 V across 4 Ω, current is 3 A. Doubling resistance at the same voltage halves current.",
+        "worked_reason": "Resistance is a component property; it is not the same quantity as current.",
+        "application": "Resistance is a component property; it is not the same quantity as current.",
+        "pitfall": "A colour-coded value does not tell you the safe operating power. Check dissipation separately using P=I²R or P=V²/R.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.04-02",
@@ -442,7 +563,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "A resistor limits current in a circuit model and converts electrical energy to heat. Read the value, tolerance and power rating as separate properties.",
+        "concept": "For a four-band resistor, the first two bands give digits, the third gives a multiplier, and the fourth indicates tolerance.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "Red-red-brown-gold: 2, 2, ×10, ±5%, giving 220 Ω ±5%. The range is 209–231 Ω.",
+        "worked_reason": "Read the band orientation carefully; five-band resistors use a different digit arrangement.",
+        "application": "Read the band orientation carefully; five-band resistors use a different digit arrangement.",
+        "pitfall": "A colour-coded value does not tell you the safe operating power. Check dissipation separately using P=I²R or P=V²/R.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.04-03",
@@ -496,7 +628,18 @@
         "review_status": "exact arithmetic checked; independent publication pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "A resistor limits current in a circuit model and converts electrical energy to heat. Read the value, tolerance and power rating as separate properties.",
+        "concept": "Tolerance is the permitted deviation from nominal resistance, often expressed as a percentage.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A 1000 Ω ±5% resistor can be 950–1050 Ω within its stated tolerance.",
+        "worked_reason": "Tolerance does not guarantee a value stays fixed under every temperature or operating condition.",
+        "application": "Tolerance does not guarantee a value stays fixed under every temperature or operating condition.",
+        "pitfall": "A colour-coded value does not tell you the safe operating power. Check dissipation separately using P=I²R or P=V²/R.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.04-04",
@@ -533,7 +676,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "A resistor limits current in a circuit model and converts electrical energy to heat. Read the value, tolerance and power rating as separate properties.",
+        "concept": "Resistors dissipate electrical energy as heat. Power rating is a limit under specified environmental and mounting conditions.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A 10 Ω resistor carrying 2 A dissipates I²R=4×10=40 W, so a 0.25 W part is clearly unsuitable.",
+        "worked_reason": "A correct resistance value alone does not mean the component is safe for the power.",
+        "application": "A correct resistance value alone does not mean the component is safe for the power.",
+        "pitfall": "A colour-coded value does not tell you the safe operating power. Check dissipation separately using P=I²R or P=V²/R.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.04-05",
@@ -570,7 +724,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "A resistor limits current in a circuit model and converts electrical energy to heat. Read the value, tolerance and power rating as separate properties.",
+        "concept": "Resistors may be carbon film, metal film, wirewound or other constructions, with different stability, noise and power characteristics.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A wirewound resistor uses resistive wire; a metal-film resistor uses a deposited resistive layer.",
+        "worked_reason": "Choose a resistor by resistance, tolerance, power and operating conditions, not appearance alone.",
+        "application": "Choose a resistor by resistance, tolerance, power and operating conditions, not appearance alone.",
+        "pitfall": "A colour-coded value does not tell you the safe operating power. Check dissipation separately using P=I²R or P=V²/R.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.05-01",
@@ -607,7 +772,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Start with a complete current path, then identify the two points defining voltage, the current through a component and the resistance or power relationship.",
+        "concept": "A functioning simple circuit needs a source, conducting path and load, with a closed return path.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A battery, switch and lamp in one loop: when the switch opens, the ideal steady-state current becomes zero.",
+        "worked_reason": "A source alone does not guarantee current: the path must be complete.",
+        "application": "A source alone does not guarantee current: the path must be complete.",
+        "pitfall": "Voltage is between two points; current flows through a path. Never interchange volts, amperes, ohms and watts.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.05-02",
@@ -644,7 +820,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Start with a complete current path, then identify the two points defining voltage, the current through a component and the resistance or power relationship.",
+        "concept": "Voltage is electric potential difference between two points, measured in volts.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "Across a 9 V ideal battery, a voltmeter measures 9 V between its terminals with the stated polarity.",
+        "worked_reason": "Never describe voltage as flowing; current flows, while voltage is measured between points.",
+        "application": "Never describe voltage as flowing; current flows, while voltage is measured between points.",
+        "pitfall": "Voltage is between two points; current flows through a path. Never interchange volts, amperes, ohms and watts.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.05-03",
@@ -681,7 +868,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Start with a complete current path, then identify the two points defining voltage, the current through a component and the resistance or power relationship.",
+        "concept": "Current is the rate of electric charge flow, measured in amperes: 1 A = 1 coulomb per second.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A steady 2 A current corresponds to 2 coulombs of charge passing a cross-section each second.",
+        "worked_reason": "Current is not consumed by a resistor in a single series loop.",
+        "application": "Current is not consumed by a resistor in a single series loop.",
+        "pitfall": "Voltage is between two points; current flows through a path. Never interchange volts, amperes, ohms and watts.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.05-04",
@@ -735,7 +933,18 @@
         "review_status": "formula_recomputed_exactly; published_source_review_pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Start with a complete current path, then identify the two points defining voltage, the current through a component and the resistance or power relationship.",
+        "concept": "Ohm’s law for an ideal resistor is V=IR. Rearrange to I=V/R or R=V/I, with consistent units.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "An 18 V source across 9 Ω produces I=2 A. Check: 2 A × 9 Ω = 18 V.",
+        "worked_reason": "Ohm’s law is not a universal model for nonlinear devices such as diodes.",
+        "application": "Ohm’s law is not a universal model for nonlinear devices such as diodes.",
+        "pitfall": "Voltage is between two points; current flows through a path. Never interchange volts, amperes, ohms and watts.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.05-05",
@@ -789,7 +998,18 @@
         "review_status": "formula_recomputed_exactly; published_source_review_pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Start with a complete current path, then identify the two points defining voltage, the current through a component and the resistance or power relationship.",
+        "concept": "Electrical power is the rate of energy transfer: P=VI. For resistors, P=I²R=V²/R.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A 12 V load drawing 2 A consumes 24 W; over one hour it uses 24 Wh.",
+        "worked_reason": "Power in watts is not the same as energy in watt-hours.",
+        "application": "Power in watts is not the same as energy in watt-hours.",
+        "pitfall": "Voltage is between two points; current flows through a path. Never interchange volts, amperes, ohms and watts.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.06-01",
@@ -843,7 +1063,18 @@
         "review_status": "formula_recomputed_exactly; published_source_review_pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "First draw the ideal circuit relationships. Decide which elements are in series or parallel, apply Ohm’s law, then use Kirchhoff’s current and voltage balances to check the answer.",
+        "concept": "In series, components carry the same current and their voltage drops add. Resistances add for ideal resistors.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "Two resistors of 4 Ω and 8 Ω on 12 V total 12 Ω and carry 1 A; their drops are 4 V and 8 V.",
+        "worked_reason": "Adding branch currents is not a series-circuit method.",
+        "application": "Adding branch currents is not a series-circuit method.",
+        "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
+        "lab_url": "/hayman-electrical/fundamentals/distribution.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.06-02",
@@ -897,7 +1128,18 @@
         "review_status": "formula_recomputed_exactly; published_source_review_pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "First draw the ideal circuit relationships. Decide which elements are in series or parallel, apply Ohm’s law, then use Kirchhoff’s current and voltage balances to check the answer.",
+        "concept": "Parallel branches share the same two nodes and therefore the same voltage. Their currents add at the junction.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "Two 6 Ω resistors in parallel on 12 V each draw 2 A, giving 4 A total and 3 Ω equivalent.",
+        "worked_reason": "Parallel resistance is less than either positive branch resistance.",
+        "application": "Parallel resistance is less than either positive branch resistance.",
+        "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
+        "lab_url": "/hayman-electrical/fundamentals/distribution.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.06-03",
@@ -951,7 +1193,18 @@
         "review_status": "formula_recomputed_exactly; published_source_review_pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "First draw the ideal circuit relationships. Decide which elements are in series or parallel, apply Ohm’s law, then use Kirchhoff’s current and voltage balances to check the answer.",
+        "concept": "Kirchhoff’s current law follows charge conservation: total current entering a node equals total current leaving.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "At a junction, 8 A enters and 3 A leaves one branch; the other branch carries 5 A out.",
+        "worked_reason": "Choose consistent directions and signs before adding currents.",
+        "application": "Choose consistent directions and signs before adding currents.",
+        "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
+        "lab_url": "/hayman-electrical/fundamentals/distribution.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.06-04",
@@ -1005,7 +1258,18 @@
         "review_status": "formula_recomputed_exactly; published_source_review_pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "First draw the ideal circuit relationships. Decide which elements are in series or parallel, apply Ohm’s law, then use Kirchhoff’s current and voltage balances to check the answer.",
+        "concept": "Kirchhoff’s voltage law states that the signed sum of potential rises and drops around a closed loop is zero.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A 24 V source and two drops of 10 V and 14 V balance: +24−10−14=0.",
+        "worked_reason": "Voltage drops must be assigned a consistent loop direction and polarity.",
+        "application": "Voltage drops must be assigned a consistent loop direction and polarity.",
+        "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
+        "lab_url": "/hayman-electrical/fundamentals/distribution.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.06-05",
@@ -1042,7 +1306,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "First draw the ideal circuit relationships. Decide which elements are in series or parallel, apply Ohm’s law, then use Kirchhoff’s current and voltage balances to check the answer.",
+        "concept": "Combination circuits contain series and parallel groups. Simplify one valid group at a time, then calculate power.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A 3 Ω resistor in series with two 6 Ω parallel resistors gives 3+3=6 Ω; at 12 V the total current is 2 A and input power 24 W.",
+        "worked_reason": "Do not assume all visible resistors can be added directly.",
+        "application": "Do not assume all visible resistors can be added directly.",
+        "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
+        "lab_url": "/hayman-electrical/fundamentals/distribution.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.06-06",
@@ -1096,7 +1371,18 @@
         "review_status": "formula_recomputed_exactly; published_source_review_pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "First draw the ideal circuit relationships. Decide which elements are in series or parallel, apply Ohm’s law, then use Kirchhoff’s current and voltage balances to check the answer.",
+        "concept": "Real conductors have resistance and therefore cause voltage drop and I²R heating.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A 5 A current through a combined 0.2 Ω outgoing-and-return resistance loses 1 V and dissipates 5 W.",
+        "worked_reason": "A load-only current estimate ignores the feedback of line drop on actual load current.",
+        "application": "A load-only current estimate ignores the feedback of line drop on actual load current.",
+        "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
+        "lab_url": "/hayman-electrical/fundamentals/distribution.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.06-07",
@@ -1150,7 +1436,18 @@
         "review_status": "formula_recomputed_exactly; published_source_review_pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "First draw the ideal circuit relationships. Decide which elements are in series or parallel, apply Ohm’s law, then use Kirchhoff’s current and voltage balances to check the answer.",
+        "concept": "Efficiency compares useful output power to input power: η=100×Pout/Pin.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "If 90 W reaches the useful load from 100 W input, efficiency is 90% and losses are 10 W.",
+        "worked_reason": "Always define the system boundary before calculating efficiency.",
+        "application": "Always define the system boundary before calculating efficiency.",
+        "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
+        "lab_url": "/hayman-electrical/fundamentals/distribution.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.06-08",
@@ -1204,7 +1501,18 @@
         "review_status": "exact arithmetic checked; real-world use prohibited"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "First draw the ideal circuit relationships. Decide which elements are in series or parallel, apply Ohm’s law, then use Kirchhoff’s current and voltage balances to check the answer.",
+        "concept": "In an ideal split-phase three-wire resistive model, opposite-leg currents partially cancel in the neutral. An open neutral can shift load voltages; fault equivalents require explicit source and return-path assumptions.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "Two 120 V resistive legs drawing 12 A and 6 A produce 6 A neutral magnitude in the ideal model. With an open neutral, unequal loads can divide 240 V unequally.",
+        "worked_reason": "Do not use the virtual fault examples to predict real short-circuit current, protective-device operation or safe work practices.",
+        "application": "Do not use the virtual fault examples to predict real short-circuit current, protective-device operation or safe work practices.",
+        "pitfall": "Do not apply a series formula to parallel branches. Distribution and fault models have explicit assumptions and cannot predict actual protective-device operation.",
+        "lab_url": "/hayman-electrical/fundamentals/distribution.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.07-01",
@@ -1257,7 +1565,18 @@
         "review_status": "exact arithmetic checked; independent publication pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "A meter reading has meaning only when the correct electrical quantity, units and measurement points are understood. Learn with the virtual meter before any supervised practical work.",
+        "concept": "Voltage is measured between two points; a virtual voltmeter displays the potential difference across a component.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "In an ideal 12 V loop with 4 Ω and 8 Ω in series, the 8 Ω resistor has an 8 V drop.",
+        "worked_reason": "Physical meter category, leads, isolation and safe procedure require supervised training.",
+        "application": "Physical meter category, leads, isolation and safe procedure require supervised training.",
+        "pitfall": "Resistance mode must not be applied to an energized circuit. Virtual meter knowledge does not qualify someone to perform live electrical testing.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.07-02",
@@ -1294,7 +1613,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "A meter reading has meaning only when the correct electrical quantity, units and measurement points are understood. Learn with the virtual meter before any supervised practical work.",
+        "concept": "Current is measured through a path, not as a voltage across two arbitrary points.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A virtual series loop with 12 V and 6 Ω shows 2 A through every series element.",
+        "worked_reason": "Incorrect real-world ammeter connections can create a hazardous short circuit.",
+        "application": "Incorrect real-world ammeter connections can create a hazardous short circuit.",
+        "pitfall": "Resistance mode must not be applied to an energized circuit. Virtual meter knowledge does not qualify someone to perform live electrical testing.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.07-03",
@@ -1331,7 +1661,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "A meter reading has meaning only when the correct electrical quantity, units and measurement points are understood. Learn with the virtual meter before any supervised practical work.",
+        "concept": "Resistance measurements characterize a component or path with an instrument’s internal test source.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A virtual isolated 100 Ω resistor gives a 100 Ω reading within the model.",
+        "worked_reason": "Never use resistance mode on energized equipment; isolate and verify de-energization under qualified supervision.",
+        "application": "Never use resistance mode on energized equipment; isolate and verify de-energization under qualified supervision.",
+        "pitfall": "Resistance mode must not be applied to an energized circuit. Virtual meter knowledge does not qualify someone to perform live electrical testing.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.07-04",
@@ -1384,7 +1725,18 @@
         "review_status": "formula_recomputed_exactly; published_source_review_pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "A meter reading has meaning only when the correct electrical quantity, units and measurement points are understood. Learn with the virtual meter before any supervised practical work.",
+        "concept": "Metric prefixes scale units: milli means 10⁻³ and kilo means 10³. A range changes how a measurement is displayed, not its physical meaning.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "250 mV is 0.250 V; 0.075 A is 75 mA.",
+        "worked_reason": "Check both the numeric value and the unit prefix before comparing readings.",
+        "application": "Check both the numeric value and the unit prefix before comparing readings.",
+        "pitfall": "Resistance mode must not be applied to an energized circuit. Virtual meter knowledge does not qualify someone to perform live electrical testing.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.07-05",
@@ -1421,7 +1773,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "A meter reading has meaning only when the correct electrical quantity, units and measurement points are understood. Learn with the virtual meter before any supervised practical work.",
+        "concept": "Electrical power can be calculated from measured voltage and current when their relationship and measurement conditions are understood.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "An ideal DC load at 8 V and 0.5 A uses 4 W.",
+        "worked_reason": "For AC or non-resistive loads, multiplying RMS voltage and current gives apparent power, not necessarily real watts.",
+        "application": "For AC or non-resistive loads, multiplying RMS voltage and current gives apparent power, not necessarily real watts.",
+        "pitfall": "Resistance mode must not be applied to an energized circuit. Virtual meter knowledge does not qualify someone to perform live electrical testing.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.08-01",
@@ -1458,7 +1821,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Build a circuit mentally before using the virtual builder: identify the source, path, components, nodes and expected readings. Compare the result to your prediction.",
+        "concept": "Before building a virtual circuit, identify the source, load, switch, conducting paths and connection nodes.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A virtual battery, closed switch and lamp form a loop; removing the return conductor opens it.",
+        "worked_reason": "A diagram is a logical representation, not a substitute for physical inspection.",
+        "application": "A diagram is a logical representation, not a substitute for physical inspection.",
+        "pitfall": "Two branches sharing the same two nodes are parallel. A virtual construction is not evidence of physical wiring competency.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.08-02",
@@ -1512,7 +1886,18 @@
         "review_status": "formula_recomputed_exactly; published_source_review_pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Build a circuit mentally before using the virtual builder: identify the source, path, components, nodes and expected readings. Compare the result to your prediction.",
+        "concept": "Series circuits have a single current path. Each resistor contributes to the total voltage drop.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A virtual 7 Ω and 5 Ω series pair totals 12 Ω; with 12 V it carries 1 A.",
+        "worked_reason": "A wire that bypasses a resistor changes the topology and can invalidate the model.",
+        "application": "A wire that bypasses a resistor changes the topology and can invalidate the model.",
+        "pitfall": "Two branches sharing the same two nodes are parallel. A virtual construction is not evidence of physical wiring competency.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.08-03",
@@ -1566,7 +1951,18 @@
         "review_status": "formula_recomputed_exactly; published_source_review_pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Build a circuit mentally before using the virtual builder: identify the source, path, components, nodes and expected readings. Compare the result to your prediction.",
+        "concept": "Parallel branches connect between the same two nodes, so each branch has the same voltage.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "Two 10 Ω parallel loads at 10 V each draw 1 A; the source provides 2 A total.",
+        "worked_reason": "Two components merely drawn beside each other are not necessarily parallel.",
+        "application": "Two components merely drawn beside each other are not necessarily parallel.",
+        "pitfall": "Two branches sharing the same two nodes are parallel. A virtual construction is not evidence of physical wiring competency.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.08-04",
@@ -1603,7 +1999,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Build a circuit mentally before using the virtual builder: identify the source, path, components, nodes and expected readings. Compare the result to your prediction.",
+        "concept": "Combination circuits require identifying the series and parallel portions before simplifying.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A 4 Ω series resistor plus two 8 Ω parallel resistors gives 4+4=8 Ω total.",
+        "worked_reason": "Verify node connections instead of relying on visual proximity.",
+        "application": "Verify node connections instead of relying on visual proximity.",
+        "pitfall": "Two branches sharing the same two nodes are parallel. A virtual construction is not evidence of physical wiring competency.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.08-05",
@@ -1640,7 +2047,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Build a circuit mentally before using the virtual builder: identify the source, path, components, nodes and expected readings. Compare the result to your prediction.",
+        "concept": "Predicted values come from the circuit model. A virtual meter then provides a comparison; differences require checking assumptions and units.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "If Ipredicted=4 A and Ivirtual=4 A, the difference is 0 A; a nonzero difference would prompt a model or setup check.",
+        "worked_reason": "Agreement with a simulation is not proof of correct physical assembly.",
+        "application": "Agreement with a simulation is not proof of correct physical assembly.",
+        "pitfall": "Two branches sharing the same two nodes are parallel. A virtual construction is not evidence of physical wiring competency.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.08-06",
@@ -1677,7 +2095,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Build a circuit mentally before using the virtual builder: identify the source, path, components, nodes and expected readings. Compare the result to your prediction.",
+        "concept": "A virtual activity can teach topology and calculations, but physical wiring and instrument skills require approved equipment and observation.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A learner can explain a series circuit virtually, then separately demonstrate construction and measurement to a qualified supervisor.",
+        "worked_reason": "Never treat a completed virtual quiz as authorization to work on energized equipment.",
+        "application": "Never treat a completed virtual quiz as authorization to work on energized equipment.",
+        "pitfall": "Two branches sharing the same two nodes are parallel. A virtual construction is not evidence of physical wiring competency.",
+        "lab_url": "/hayman-electrical/fundamentals/simulator.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.09-01",
@@ -1714,7 +2143,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Power tells how quickly energy is transferred; energy depends on both power and time. Keep units consistent before calculating.",
+        "concept": "Power is energy transfer per unit time: 1 W = 1 J/s. Energy is power multiplied by time.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A device transferring 600 J in 3 s has average power 200 W.",
+        "worked_reason": "Energy and power answer different questions: how much versus how quickly.",
+        "application": "Energy and power answer different questions: how much versus how quickly.",
+        "pitfall": "Watts are not watt-hours. A 100 W load running two hours uses 200 Wh, not 200 W of energy.",
+        "lab_url": "/hayman-electrical/fundamentals/calculations.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.09-02",
@@ -1768,7 +2208,18 @@
         "review_status": "formula_recomputed_exactly; published_source_review_pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Power tells how quickly energy is transferred; energy depends on both power and time. Keep units consistent before calculating.",
+        "concept": "Watt-hours measure energy. Multiply watts by hours for constant power.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A 60 W lamp running 5 hours uses 300 Wh = 1,080,000 J.",
+        "worked_reason": "Do not confuse 300 Wh with 300 W.",
+        "application": "Do not confuse 300 Wh with 300 W.",
+        "pitfall": "Watts are not watt-hours. A 100 W load running two hours uses 200 Wh, not 200 W of energy.",
+        "lab_url": "/hayman-electrical/fundamentals/calculations.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.09-03",
@@ -1822,7 +2273,18 @@
         "review_status": "formula_recomputed_exactly; published_source_review_pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Power tells how quickly energy is transferred; energy depends on both power and time. Keep units consistent before calculating.",
+        "concept": "One kilowatt-hour is 1000 watt-hours or 3.6 million joules.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "0.75 kWh equals 750 Wh and 2,700,000 J.",
+        "worked_reason": "A kWh is an energy unit, despite containing the word watt.",
+        "application": "A kWh is an energy unit, despite containing the word watt.",
+        "pitfall": "Watts are not watt-hours. A 100 W load running two hours uses 200 Wh, not 200 W of energy.",
+        "lab_url": "/hayman-electrical/fundamentals/calculations.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.09-04",
@@ -1876,7 +2338,18 @@
         "review_status": "formula_recomputed_exactly; published_source_review_pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Power tells how quickly energy is transferred; energy depends on both power and time. Keep units consistent before calculating.",
+        "concept": "Mechanical work is force times displacement in the force direction: W=Fd for a constant aligned force.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A 20 N force moving an object 4 m along its direction does 80 J of work.",
+        "worked_reason": "If force and displacement are not aligned, use the force component along displacement.",
+        "application": "If force and displacement are not aligned, use the force component along displacement.",
+        "pitfall": "Watts are not watt-hours. A 100 W load running two hours uses 200 Wh, not 200 W of energy.",
+        "lab_url": "/hayman-electrical/fundamentals/calculations.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.09-05",
@@ -1929,7 +2402,18 @@
         "review_status": "exact arithmetic checked; independent publication pending"
       },
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Power tells how quickly energy is transferred; energy depends on both power and time. Keep units consistent before calculating.",
+        "concept": "Energy conversion changes form; losses usually appear as heat, sound or other non-useful outputs.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "An ideal motor converts electrical input mainly to mechanical motion, with some losses in a real motor.",
+        "worked_reason": "No real conversion device is perfectly efficient.",
+        "application": "No real conversion device is perfectly efficient.",
+        "pitfall": "Watts are not watt-hours. A 100 W load running two hours uses 200 Wh, not 200 W of energy.",
+        "lab_url": "/hayman-electrical/fundamentals/calculations.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     },
     {
       "id": "3369.09-06",
@@ -1966,7 +2450,18 @@
       },
       "numeric": null,
       "visual_status": "text description, not verified technical diagram",
-      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery"
+      "assessment_status": "new transfer scenario distinct from guided prompt and answer; one item is not proof of long-term mastery",
+      "teaching": {
+        "foundation": "Power tells how quickly energy is transferred; energy depends on both power and time. Keep units consistent before calculating.",
+        "concept": "Efficiency is useful output divided by input, expressed as a fraction or percentage. Loss is the difference between input and useful output.",
+        "worked_question": "Worked electrical example",
+        "worked_answer": "A machine receiving 500 J and delivering 350 J useful work is 70% efficient, with 150 J not delivered as useful work.",
+        "worked_reason": "Energy is conserved; “lost” energy is transferred into other forms, not destroyed.",
+        "application": "Energy is conserved; “lost” energy is transferred into other forms, not destroyed.",
+        "pitfall": "Watts are not watt-hours. A 100 W load running two hours uses 200 Wh, not 200 W of energy.",
+        "lab_url": "/hayman-electrical/fundamentals/calculations.html",
+        "status": "individual instructional explanation and worked example; expert review pending"
+      }
     }
   ],
   "practical_gate": [
