@@ -1,0 +1,12 @@
+// Loads the matching residential example before each existing lesson's theory/questions.
+const KEY='hayman-fundamentals-guided-v2';
+const examples=await fetch('./residential_examples.json').then(r=>{if(!r.ok)throw Error('Residential examples missing');return r.json()});
+const lessons=await fetch('./path.json').then(r=>r.json());
+const byId=new Map(examples.examples.map(e=>[e.id,e]));
+const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let lastIndex=null,acknowledged=new Set(),busy=false;
+const layer=document.createElement('div');layer.id='residential-intro';layer.setAttribute('role','dialog');layer.setAttribute('aria-modal','true');layer.setAttribute('aria-label','Residential example before the lesson');layer.style.cssText='position:fixed;inset:0;background:#081322f5;z-index:1000;overflow:auto;padding:18px;color:#eef5ff;font-family:system-ui';document.body.append(layer);layer.hidden=true;
+const style=document.createElement('style');style.textContent='#residential-intro[hidden]{display:none!important}#residential-intro .panel{max-width:720px;margin:20px auto;background:#142338;border:1px solid #4b7599;border-radius:18px;padding:22px}#residential-intro p{line-height:1.55}#residential-intro button{background:#25b8ef;color:#061622;border:0;border-radius:12px;padding:16px;width:100%;font-weight:800;font-size:17px}';document.head.append(style);
+function current(){try{return JSON.parse(localStorage.getItem(KEY)||'{}').index??0}catch{return 0}}
+function check(){if(busy||!layer.hidden)return;let i=current();if(i===lastIndex)return;lastIndex=i;const l=lessons.lessons[i];if(!l||acknowledged.has(l.id))return;const e=byId.get(l.id);if(!e)return;busy=true;layer.hidden=false;layer.innerHTML=`<section class="panel"><p style="color:#74d4ff;font-weight:800">${safe(l.outcome)} · Before the lesson</p><h1>First, picture a residential job</h1><p>${safe(e.scene)}</p><h2>What this example teaches</h2><p>${safe(e.problem)}</p><p>${safe(e.steps)}</p><p><strong>Why it matters:</strong> ${safe(e.meaning)}</p><h2>What Jack needs to learn at trade school</h2><p>${safe(e.school)}</p><p style="font-size:13px">Classroom model only. No live testing, wiring changes or fault creation.</p><button id="residential-continue">Continue to the theory →</button></section>`;layer.querySelector('button').onclick=()=>{acknowledged.add(l.id);layer.hidden=true;layer.innerHTML='';busy=false;};layer.querySelector('button').focus()}
+setInterval(check,400);check();
